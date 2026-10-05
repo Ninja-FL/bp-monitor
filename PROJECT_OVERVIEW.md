@@ -1,20 +1,20 @@
 # BHI 2026 Cuffless Blood Pressure Project
 
 > Living project overview, decision record and progress tracker.
-> Last updated: **2026-10-02** (Europe/London).
-> Competition information reflects sources reviewed on 1-2 October 2026; recheck rules before submission.
+> Last updated: **2026-10-05** (Europe/London).
+> Competition information reflects sources reviewed on 1-2 October 2026, with the conference page and Track 1 source study revisited on 5 October; recheck rules before submission.
 
 ## 1. Purpose and current status
 
-Develop and evaluate an AI model for **one** of the two BHI 2026 Kaggle competitions. Both tracks are documented below to support selection; the team does **not** currently intend to enter both.
+Develop and evaluate an AI model for **Track 1** of the BHI 2026 Kaggle competitions, selected by the team on 5 October 2026. Track 2 material is retained as background; it is outside the active project scope.
 
 | Item | Current position |
 |---|---|
 | Team | Two researchers; collaboration planning assumes equal skills and computing resources. |
-| Selected competition | **Undecided:** Track 1 or Track 2. |
-| Phase | Problem definition, track selection and experimental planning. |
+| Selected competition | **Track 1 — confirmed 2026-10-05.** |
+| Phase | Data understanding, literature review and experimental planning. Initial structural audit and methods survey complete. |
 | Materials available | Both dataset archives and extracted directories are present locally, with official baseline scripts, loaders and sample submissions. A participant guide is also present. |
-| Experimental status | No project experiment results, reproduced baselines or submissions have been recorded in this overview. Dataset completeness has not yet been audited. |
+| Experimental status | All 1,000 Track 1 MAT files audited for structure, channel lengths, finite values and submission alignment. Descriptive training-label statistics recorded; no model training, reproduced baseline or submission yet. Full physiological signal-quality assessment remains open. |
 | Application interests | Private, efficient, offline BP estimation; possible collaborative training on personal devices. |
 | Proposed priority | Establish reliable predictive performance and reproducibility, then investigate compact local inference. Federated training is a possible later research extension. |
 
@@ -32,7 +32,7 @@ Both tracks predict **systolic BP (SBP)** and **diastolic BP (DBP)** in mmHg fro
 | Dataset              | MISSION1BP-GMU-KIME; advertised population of 1,000 adults.                                                        | Microsoft Aurora-BP ambulatory BP monitoring subset; advertised source population of 525 participants.                          |
 | Signals supplied     | Sixteen PPG channels: four detector positions across infrared, red, green and blue; ECG; three-axis accelerometry. | Single-channel PPG.                                                                                                             |
 | Record duration      | One minute. PPG/ECG: 500 Hz; accelerometry: 100 Hz.                                                                | Five seconds, 50 Hz, 250 PPG samples. Already baseline-corrected, bandpass-filtered and z-score-normalised.                     |
-| Metadata             | Age, sex, antihypertensive medication status and subject ID.                                                       | Baseline SBP/DBP, age, height, weight, gender, subject ID and timestamp.                                                        |
+| Metadata             | Locally verified: age, sex, height, weight, medication history/today/type and administrative fields. Medication type is mostly empty. | Baseline SBP/DBP, age, height, weight, gender, subject ID and timestamp.                                                        |
 | Targets              | Average of cuff readings immediately before and after each signal recording. Approximately 4-5 rounds per subject. | Current ambulatory cuff SBP/DBP associated with each record.                                                                    |
 | Published split      | 900 training subjects and 100 test subjects; one MATLAB file per subject.                                          | Separate training, validation and test subjects; JSON records organised by subject. Exact released counts remain to be audited. |
 | Required predictions | One SBP/DBP pair per record.                                                                                       | One SBP/DBP pair per record. Period means and dipping are derived from those predictions.                                       |
@@ -75,6 +75,31 @@ The intended application is user-operated BP estimation without a specialist or 
 
 These are dataset-generating research devices, not hardware the team must purchase. Competition accuracy does not by itself establish clinical readiness or compatibility with arbitrary commercial smartwatches.
 
+### 2.4 Track 1 local data audit and interpretation — 5 October 2026
+
+The downloaded release contains **900 training subjects / 3,620 recordings** (880 subjects with four rounds, 20 with five) and **100 test subjects / 401 recordings** (95 with four rounds, four with five, one with one). There are no overlapping subject filenames. All 401 sample-submission IDs match the supplied loader's expected IDs and order. Every test file omits `sbpdbp`.
+
+Each recording has 16 PPG channels (`PPG_{IR,R,G,B}_{1,2,3,4}`) and ECG, each with 30,000 samples, plus `Acc_x`, `Acc_y`, `Acc_z`, each with 6,000 samples. The official loader specifies 500 Hz for PPG/ECG and 100 Hz for acceleration, giving one minute for each modality. All expected channels are present with the expected lengths and finite values. **Twelve training recordings have all three acceleration axes entirely zero**; treat these as unavailable/invalid motion information pending clarification. A structural pass does not establish clean waveforms or calibrated physical units.
+
+Training files contain `data`, `DemoInfo` and `sbpdbp`. For each subject, the cuff matrix has one more row than signal recordings. Its columns are **[SBP, DBP]**. Following the official loader, recording ordinal `i` uses the mean of cuff rows `i-1` and `i` with zero-based row indexing. The returned model target is **[DBP, SBP]**, while the submission columns are **ID, Predicted_SBP, Predicted_DBP**. Cast raw cuff integers to floating point before averaging to avoid unsigned-integer overflow. Use the loader's sorted-round and enumerated-ID convention; some round names have timestamp/status suffixes. All leading round numbers are consecutive and the official sort agrees with their order in this release.
+
+Age, height, weight, sex and medication-history/today fields are populated for all subjects. Training ages range from 18 to 93 (median 32). `medicationType` is empty for 888 of 900 training subjects and needs a codebook before interpretation; `testCount` is uniformly 1. An additional `testArm` field occurs in 783 training and 82 test files, but is omitted by the supplied loader. The minimum recorded training height is 100 cm; review unusual entries against source documentation without assuming they are errors.
+
+| Training recording targets (mmHg) | Mean | Population SD | Minimum | Maximum |
+|---|---:|---:|---:|---:|
+| SBP | 115.96 | 14.91 | 86.0 | 178.0 |
+| DBP | 75.62 | 9.25 | 43.5 | 107.0 |
+
+The mean of subjects' within-subject target SDs is only 2.02 mmHg for SBP and 1.33 for DBP. Adjacent targets also share a cuff reading. Therefore, recordings and subwindows from one person are not independent: create development splits by subject **before** cropping signals. These cuff-pair averages are sparse reference labels, not beat-by-beat arterial pressure or proven exact averages of pressure throughout the minute.
+
+PPG measures optical changes related to pulsatile blood volume; its shape can carry information about vascular compliance, pulse propagation and reflections, but also sensor contact, tissue optics and motion. ECG provides electrical timing: the interval from an ECG R wave to a peripheral pulse is pulse arrival time (PAT), which includes both pre-ejection delay and pulse transit time. It is not a direct pressure measurement. Acceleration mainly supplies motion/quality context. Demographics may help account for population differences; identifiers are for grouping and alignment. [PAT study][pat-study], [contact-pressure experiment][ppg-contact]
+
+As descriptive training-cohort observations, Pearson correlations between age and each subject's mean BP are 0.60 for SBP and 0.25 for DBP; weight correlations are approximately 0.39 for both. These are confounded associations, not causal effects or held-out predictive results. A metadata-only baseline is needed to test whether waveforms add information. No feature-to-BP waveform correlations have yet been estimated.
+
+**Supplied-code findings:** the local `Baseline.py` implements a CNN–BiLSTM with age/sex/height/weight features. Its default 17 waveform channels exclude accelerometry. The loader's generic length-fixing function pads accelerometry if added directly; use a separate branch or explicit time-aligned resampling. Its default validation dataset points to the unlabelled test dataset, so establish a labelled, subject-held-out split from training subjects before model selection. Refit target normalisation inside each training fold instead of borrowing the baseline's full-training-set constants.
+
+Artifacts: [aggregate audit report][t1-profile], [reproducible audit script][t1-audit-script], [example waveform figure][t1-signal-figure], [figure script][t1-plot-script]. Original competition files were not modified. No model was trained during this inspection.
+
 ## 3. Judging, deliverables and unresolved requirements
 
 ### 3.1 What is explicitly rewarded
@@ -99,6 +124,8 @@ The reviewed Kaggle rules require reproducible use of official training data, pr
 | Submission procedure | Reconcile the guide's ZIP packaging instruction with current Kaggle upload requirements and required report/code contents. |
 
 Sources: [Track 2 overview][t2], [data][t2-data], [rules][t2-rules], [conference][conference], [local guide][guide]. The guide's illustrative screenshots are not authoritative evidence of current deadlines or dataset versions.
+
+Since Track 1 is selected, the Track 2-specific questions above are retained for reference and do not block current work.
 
 ## 4. On-device inference and training
 
@@ -129,7 +156,7 @@ The BP-specific learning bottleneck is **reference labels**. More PPG does not a
 
 The following plans apply to **one chosen track**. Researcher A/B are placeholders, not assigned names or seniority. Both own scientific work and participate in final integration.
 
-### 5.1 If the team chooses Track 1
+### 5.1 Track 1 — active track; collaboration plan still open
 
 | Candidate plan                                     | Researcher A                                                                       | Researcher B                                                                      | Trade-off                                                                                |
 | -------------------------------------------------- | ---------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
@@ -139,7 +166,9 @@ The following plans apply to **one chosen track**. Researcher A/B are placeholde
 
 For T1-A, jointly test whether learned waveforms add information beyond engineered features, which channels matter, and whether blending improves held-out predictions. Personal calibration remains excluded.
 
-### 5.2 If the team chooses Track 2
+The [Track 1 methods survey][methods-survey] (5 October 2026) supports this complementary approach. It compares analytical features, boosting, temporal CNNs, recurrent models, hybrid attention, self-supervised encoders and newer physical/state-space approaches, while separating calibration and participant-split protocols. The proposed first shortlist is feature boosting, a compact multichannel CNN, the supplied CNN–BiLSTM and a feature/waveform hybrid. External pretrained weights remain conditional on competition eligibility. These are research proposals, not a selected final model or reported project results.
+
+### 5.2 Track 2 — retained alternatives, outside active scope
 
 | Candidate plan | Researcher A | Researcher B | Trade-off |
 |---|---|---|---|
@@ -171,9 +200,12 @@ Use brief asynchronous progress updates and two short decision meetings per week
 | Summarise both tracks and application scenarios | Complete | Sections 2-4; linked sources. |
 | Document collaboration alternatives | Complete | Section 5; selection remains open. |
 | Locate supplied materials | Complete | Both archives/extracted directories, baseline scripts, loaders, sample submissions and guide observed locally. |
-| Choose one track and collaboration plan | Open | Joint team decision. |
+| Choose one track | Complete | Team selected Track 1 on 2026-10-05. |
+| Choose collaboration plan and assign owners | Open | Select from Section 5.1 or adapt jointly. |
 | Resolve organiser questions | Open | Section 3.2. |
-| Audit selected dataset and establish a compliant baseline | Not started in this project record | Check counts, schema, labels, subject separation and official script defaults; use permitted training data for development folds. |
+| Initial Track 1 dataset audit | Complete | Section 2.4 and aggregate report; full waveform-quality assessment remains open. |
+| Initial Track 1 methods survey | Complete | [Survey and primary references][methods-survey]; evidence gaps and a proposed experiment sequence recorded. |
+| Establish a compliant baseline | Not started | Use training subjects for development folds; correct validation defaults and fit fold-specific preprocessing. |
 | Freeze internal evaluation protocol | Open | Subject-held-out folds from permitted training data; verified scorer. |
 | Run comparative experiments | No results recorded | Use the run register below. |
 | Select and independently reproduce final model | Pending | Requires experimental evidence. |
@@ -184,9 +216,11 @@ Use brief asynchronous progress updates and two short decision meetings per week
 | Recorded date | Decision / proposal | Status |
 |---|---|---|
 | 2026-10-02 | Two researchers will collaborate on one competition, not split across both. | Confirmed scope |
-| 2026-10-02 | Select Track 1 or Track 2. | Open |
+| 2026-10-02 | Select Track 1 or Track 2. | Resolved 2026-10-05 |
 | 2026-10-02 | Start with complementary feature-based and waveform models for the selected track. | Proposed |
 | 2026-10-02 | Prioritise predictive validation, then compact local inference; defer federated training unless made an explicit research objective. | Proposed |
+| 2026-10-05 | Focus the project on Track 1. Retain Track 2 notes as background only. | Confirmed team decision |
+| 2026-10-05 | Compare engineered-feature boosting and compact waveform models before hybrid fusion; consider self-supervised encoders if eligible. | Proposed, supported by literature survey |
 
 ### 6.3 Experiment register
 
@@ -197,10 +231,15 @@ No experiments recorded yet. Add one row per completed or abandoned run; link de
 
 ### 6.4 Immediate next actions
 
-- [ ] Select the track and candidate collaboration plan; assign named owners.
+- [x] Select the track: Track 1, confirmed 2026-10-05.
+- [ ] Select the candidate collaboration plan and assign named owners.
 - [ ] Confirm team registration and access for the selected competition.
-- [ ] Resolve scoring, validation-label and submission ambiguities with organisers.
-- [ ] Audit the selected local dataset and inspect official baseline/loader defaults. Run the baseline using subject-held-out folds from permitted training data pending rule clarification. Document any changes to the supplied setup and label the result as an adapted baseline rather than an exact reproduction when appropriate.
+- [ ] Resolve Track 1 submission and final judging requirements; archived Track 2 questions are outside current scope.
+- [x] Audit Track 1 file structure, labels, signal shapes and official baseline/loader defaults.
+- [x] Survey relevant analytical and learning methods, separating calibrated results from unseen-participant evaluation.
+- [ ] Agree the first model shortlist and obtain missing methodological supplements or external-pretraining clarification where needed.
+- [ ] Assess signal quality, synchronization and physical-unit metadata; review zero acceleration and unusual demographic values without silently correcting them.
+- [ ] Run the baseline using subject-held-out folds from permitted training data. Document changes to the supplied setup and label the result as an adapted baseline rather than an exact reproduction when appropriate.
 - [ ] Agree on development folds, experiment budgets and criteria for promoting candidates.
 - [ ] Set an internal completion date before the official cut-off, including report and reproduction time.
 
@@ -215,6 +254,8 @@ No experiments recorded yet. Add one row per completed or abandoned run; link de
 | Date | Change |
 |---|---|
 | 2026-10-02 | Initial overview distilled from project discussions; local materials and participant guide checked. No model training or deployment performed as part of this documentation task. |
+| 2026-10-05 | Recorded Track 1 selection; audited all Track 1 MAT files and submission IDs; added target/demographic summaries, signal interpretation, loader caveats and an illustrative waveform figure. No model training or submission performed. |
+| 2026-10-05 | Added a methods survey with 21 primary references, source-paper calibration comparisons, evidence limitations and proposed two-researcher experiments. No model training or external model-weight use performed. |
 
 ## 8. Sources and local materials
 
@@ -222,7 +263,9 @@ No experiments recorded yet. Add one row per completed or abandoned run; link de
 - [Track 1 overview/evaluation][t1], [data][t1-data], [rules][t1-rules]
 - [Track 2 overview/evaluation][t2], [data][t2-data], [rules][t2-rules]
 - [Local Kaggle participant guide][guide] (two pages; reviewed 2026-10-02)
-- [Local Track 1 files][local-t1] and [local Track 2 files][local-t2] (presence checked; contents not yet fully audited)
+- [Local Track 1 files][local-t1] (initial structural audit complete) and [local Track 2 files][local-t2] (presence checked; contents not fully audited)
+- [Track 1 aggregate audit][t1-profile], [audit script][t1-audit-script], [signal figure][t1-signal-figure] and [plot script][t1-plot-script]
+- [Track 1 methods survey and reading list][methods-survey]
 - [Track 1 hardware/source-study preprint][t1-paper] and [Aurora-BP source study][t2-paper]
 - [Embedded BP inference study][edge-paper], [NIST federated privacy analysis][fl-attacks], [NIST update protection][fl-protection], [ESH cuffless validation recommendations][validation]
 
@@ -242,3 +285,10 @@ No experiments recorded yet. Add one row per completed or abandoned run; link de
 [fl-attacks]: https://www.nist.gov/blogs/cybersecurity-insights/privacy-attacks-federated-learning
 [fl-protection]: https://www.nist.gov/blogs/cybersecurity-insights/protecting-model-updates-privacy-preserving-federated-learning
 [validation]: https://pubmed.ncbi.nlm.nih.gov/37303198/
+[pat-study]: https://www.nature.com/articles/s41598-021-01358-4
+[ppg-contact]: https://pmc.ncbi.nlm.nih.gov/articles/PMC8706036/
+[t1-profile]: /Users/jimmyshi/Documents/MyRepos/bp-monitor/reports/track1_data_profile.json
+[t1-audit-script]: /Users/jimmyshi/Documents/MyRepos/bp-monitor/scripts/inspect_track1.py
+[t1-signal-figure]: /Users/jimmyshi/Documents/MyRepos/bp-monitor/reports/track1_signal_example.png
+[t1-plot-script]: /Users/jimmyshi/Documents/MyRepos/bp-monitor/scripts/plot_track1_signals.py
+[methods-survey]: /Users/jimmyshi/Documents/MyRepos/bp-monitor/references/TRACK1_METHODS_SURVEY.md
