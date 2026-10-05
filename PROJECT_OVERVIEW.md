@@ -14,7 +14,7 @@ Develop and evaluate an AI model for **Track 1** of the BHI 2026 Kaggle competit
 | Selected competition | **Track 1 — confirmed 2026-10-05.** |
 | Phase | Data understanding, literature review and experimental planning. Initial structural audit and methods survey complete. |
 | Materials available | Both dataset archives and extracted directories are present locally, with official baseline scripts, loaders and sample submissions. A participant guide is also present. |
-| Experimental status | All 1,000 Track 1 MAT files audited for structure, channel lengths, finite values and submission alignment. Descriptive training-label statistics recorded; no model training, reproduced baseline or submission yet. Full physiological signal-quality assessment remains open. |
+| Experimental status | All 1,000 Track 1 MAT files structurally audited. The `bp-monitor` Conda environment passed real-data GPU compatibility checks. A baseline runner with progress, logging and checkpoints is implemented; only bounded verification runs have been performed, with no full baseline result or submitted entry. Full physiological signal-quality assessment remains open. |
 | Application interests | Private, efficient, offline BP estimation; possible collaborative training on personal devices. |
 | Proposed priority | Establish reliable predictive performance and reproducibility, then investigate compact local inference. Federated training is a possible later research extension. |
 
@@ -205,7 +205,7 @@ Use brief asynchronous progress updates and two short decision meetings per week
 | Resolve organiser questions | Open | Section 3.2. |
 | Initial Track 1 dataset audit | Complete | Section 2.4 and aggregate report; full waveform-quality assessment remains open. |
 | Initial Track 1 methods survey | Complete | [Survey and primary references][methods-survey]; evidence gaps and a proposed experiment sequence recorded. |
-| Establish a compliant baseline | Not started | Use training subjects for development folds; correct validation defaults and fit fold-specific preprocessing. |
+| Establish a compliant baseline | Runner implemented; full experiment pending | [Runner](scripts/run_track1_baseline.py) and [usage](scripts/README.md). Preserves supplied full-training defaults; optional subject-held-out validation refits target statistics on fitting subjects only. |
 | Freeze internal evaluation protocol | Open | Subject-held-out folds from permitted training data; verified scorer. |
 | Run comparative experiments | No results recorded | Use the run register below. |
 | Select and independently reproduce final model | Pending | Requires experimental evidence. |
@@ -224,7 +224,7 @@ Use brief asynchronous progress updates and two short decision meetings per week
 
 ### 6.3 Experiment register
 
-No experiments recorded yet. Add one row per completed or abandoned run; link detailed artifacts rather than embedding logs here.
+No full modelling experiments recorded yet. Environment/runner smoke checks are engineering verification, not performance results. Add one row per completed or abandoned experiment; link detailed artifacts rather than embedding logs here. The runner saves per-run configuration, sources, environment, subject splits, batch/epoch metrics, checkpoints and predictions under `runs/`.
 
 | Run ID | Track / owner | Hypothesis / model | Split / seed | Official error and components | Resources | Artifacts / outcome |
 |---|---|---|---|---|---|---|
@@ -256,6 +256,7 @@ No experiments recorded yet. Add one row per completed or abandoned run; link de
 | 2026-10-02 | Initial overview distilled from project discussions; local materials and participant guide checked. No model training or deployment performed as part of this documentation task. |
 | 2026-10-05 | Recorded Track 1 selection; audited all Track 1 MAT files and submission IDs; added target/demographic summaries, signal interpretation, loader caveats and an illustrative waveform figure. No model training or submission performed. |
 | 2026-10-05 | Added a methods survey with 21 primary references, source-paper calibration comparisons, evidence limitations and proposed two-researcher experiments. No model training or external model-weight use performed. |
+| 2026-10-05 | Verified the `bp-monitor` environment on the RTX 4090 and added a baseline runner with tqdm progress, persistent records, checkpoints, checked prediction export and optional subject-held-out validation. Full experiments remain pending. |
 
 ## 8. Sources and local materials
 
