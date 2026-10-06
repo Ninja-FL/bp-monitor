@@ -1,0 +1,34 @@
+{
+  "feature_count": 1576,
+  "feature_set": "track1_core_v1",
+  "file_sha256": {
+    "feature_schema.json": "e26f104136bdb59552e4ae42070ad0fb6383786da8ba5f9fd3238bce2436b6b2",
+    "features_test.csv.gz": "4c35b1a31e93c04d9999ad864234420e33e0a0d28232f09f1e0480c94cb8c391",
+    "features_train.csv.gz": "92c1e7406b2bf8d96a8fc423bb8d3f4ba274fcb432d093df76c28065bfb56b2e",
+    "input_manifest.json": "d58a3b3cd88ef2ea720e4bbb3bb64e8afdaa185438d7a1c148ca7b0bbd99a738",
+    "provenance.json": "c0699e73317c127183f810e881aa99885fa7c15295a43dd30ffdd93edc43435d",
+    "quality_diagnostics.jsonl.gz": "8bbe63138da5724368f46f23ade4c232a346e9c6ae0e640eae7bc8303adcba5f",
+    "scientific_config.json": "f992fec4d5d330c62339282b03111a98dc99dcc4ab376fd98463f5583a3559be",
+    "targets_train.csv": "69ad74db54a891562c7ecce141d3055bda1d18a14c3a572126848a724edfc763"
+  },
+  "fingerprint": "843b0c19b5680d8786932e240bdd7b126496ba76914e305256b54c967961032e",
+  "record_counts": {
+    "test": 401,
+    "train": 3620
+  },
+  "sources": {
+    "THIRD_PARTY_NOTICES.md": "df355b41eaa7a2e5ccee902681e10d56e2e6a65b80c4ef1c5a1042ceedd54272",
+    "scripts/extract_track1_features.py": "25b310a46fc114e2b46c99017231baa199469c6188ff60bda5d3953e7d08fffd",
+    "src/bp_monitor/__init__.py": "f26981f0ac6adda43729cdd5a0efe8dacffb1a6ab8aedbb60439894aa8b3d439",
+    "src/bp_monitor/data/__init__.py": "ff409e13888a612cd54a1e6b363c0dec3769d4ea32f3f9949d505060f6e5d6b9",
+    "src/bp_monitor/data/track1.py": "bd2a616efd405ba14fb14f8ee517998c13718a527255557fd3d458a223d0e447",
+    "src/bp_monitor/experiments/__init__.py": "3b511c9444242cf18ba775f87ea2d45eb6be993c0b15f8d827858f7ed7e58637",
+    "src/bp_monitor/experiments/extract.py": "0a3170c4455c2e471d8f7802c24bd16cbd30b58c0e8764a5f94285f47cb30d5e",
+    "src/bp_monitor/experiments/provenance.py": "bc18c935f539d933de4ed7b778c0db6f9a778966e124e7b53926980e00614ded",
+    "src/bp_monitor/experiments/reporting.py": "c799f47e862780b0cfb8abd31d0fe654d07c8e072c2e5068e2cd6ecb10266e79",
+    "src/bp_monitor/features/__init__.py": "929e0aab507eaf5a2c11099c2093778e1fbef17ef3f03a6caacb5df734dd6feb",
+    "src/bp_monitor/features/modalities.py": "ff36f985d0126d6ddb926535c120d37164cd8f1314bbee32910702342ff9ac78",
+    "src/bp_monitor/features/pipeline.py": "605de46a14b9644326ecd2a8c21687c22f356e33facc125198f8c2d65f8479ae",
+    "src/bp_monitor/features/ppg.py": "163c17fef32757db9bc242a3d97d9ef4f3483904dc13216fe94889238f4912a8"
+  }
+}

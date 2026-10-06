@@ -1,0 +1,43 @@
+{
+  "classical_refit_reproduction": {
+    "ppg_demo": {
+      "matches_historical_submission": true,
+      "submission_sha256": "9ae05b5daf123120ac92aa865f80efbf74f52f3476867b993b054d4626228222",
+      "test_records": 401,
+      "train_records": 3620
+    },
+    "ppg_ecg_pat_demo": {
+      "matches_historical_submission": true,
+      "submission_sha256": "df8b77038a2e56ad096b60f005a2f92bd33fdfbcb0e20e78b54bcb08074b10fa",
+      "test_records": 401,
+      "train_records": 3620
+    },
+    "resume_preserved_model_csv_completion_bytes_and_mtimes": true
+  },
+  "cnn_reproduction": {
+    "best_epoch": 13,
+    "maximum_prediction_difference_mmHg": 0.0,
+    "validation_records": 724,
+    "weighted_mae": 7.439855017056122
+  },
+  "existing_experiment_artifacts_unchanged": true,
+  "input_verification": {
+    "mat_files": 1000,
+    "status": "passed",
+    "supplied_files": 3
+  },
+  "portable_document_links": "passed",
+  "schema_version": 1,
+  "source_sha256": {
+    "scripts/evaluate_track1_baseline.py": "ad4a934a28da9316f12380c7d286773e430e4aea0aa09cac394521ea22e03b8e",
+    "scripts/refit_track1_classical.py": "9eb05e1c28f7571f8cacd34871bc82f166696fd641530e2c0b0094795eab0aa4",
+    "scripts/verify_track1_inputs.py": "341c8974a4f01f27919c7b5c114ec4e21264e5880689ab28885da19ef600189d",
+    "src/bp_monitor/experiments/baseline_validation.py": "affe42aec1ef3f816d5e75dec67a1a013c11b59bc1c8fb51ed915c48f134f2b9",
+    "src/bp_monitor/experiments/classical_refit.py": "9fbcbd299425210206184eb39b157aa60037761e64a55bc2137e6a709eaae333"
+  },
+  "unittest": {
+    "command": "python -m unittest discover -s tests -v",
+    "tests_passed": 118
+  },
+  "verified_on": "2026-10-06"
+}

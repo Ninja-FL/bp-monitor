@@ -1,0 +1,13 @@
+model,from_group,to_group,purpose,before_weighted_mae,after_weighted_mae,improvement_mmHg
+ridge,demo,ppg_demo,Add PPG to demographics,7.832880038388392,7.9615065877178814,-0.12862654932948914
+ridge,ppg,ppg_demo,Add demographics to PPG,9.15697654476361,7.9615065877178814,1.195469957045729
+ridge,ppg_demo,ppg_ecg_pat_demo,Add ECG and PAT beyond PPG + demographics,7.9615065877178814,7.782350428266865,0.1791561594510167
+ridge,ppg_demo,all,"Add ECG, PAT and motion beyond PPG + demographics",7.9615065877178814,7.8067084966091755,0.1547980911087059
+lgbm,demo,ppg_demo,Add PPG to demographics,7.3368478611709484,6.8967187670999355,0.44012909407101297
+lgbm,ppg,ppg_demo,Add demographics to PPG,8.557071517752316,6.8967187670999355,1.6603527506523807
+lgbm,ppg_demo,ppg_ecg_pat_demo,Add ECG and PAT beyond PPG + demographics,6.8967187670999355,6.845746091406593,0.05097267569334285
+lgbm,ppg_demo,all,"Add ECG, PAT and motion beyond PPG + demographics",6.8967187670999355,6.842584228543672,0.054134538556263045
+svr,demo,ppg_demo,Add PPG to demographics,7.402989915862543,7.766427995647778,-0.3634380797852348
+svr,ppg,ppg_demo,Add demographics to PPG,9.040631816746158,7.766427995647778,1.2742038210983804
+svr,ppg_demo,ppg_ecg_pat_demo,Add ECG and PAT beyond PPG + demographics,7.766427995647778,7.608370926140449,0.15805706950732912
+svr,ppg_demo,all,"Add ECG, PAT and motion beyond PPG + demographics",7.766427995647778,7.599967515096766,0.16646048055101215

@@ -1,0 +1,3 @@
+# Exported CSVs retain the original bytes checked by report manifests.
+# Preserve their CRLF record endings across clones and treat CR as an EOL.
+docs/results/track1/**/*.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

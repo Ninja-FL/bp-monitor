@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "unit_tests": 49,
+  "rows": {
+    "train": 3620,
+    "test": 401
+  },
+  "feature_count": 1576,
+  "index_column_count": 3,
+  "missing_value_counts": {
+    "train": 363724,
+    "test": 40544
+  },
+  "all_training_targets_match_raw_cuff_averages": true,
+  "test_ids_and_order_match_sample": true,
+  "all_nonmissing_features_finite": true,
+  "schema_and_source_hashes_valid": true,
+  "artifact_checksums_valid": true,
+  "twelve_distinct_training_examples": true,
+  "baseline_artifact_files_unchanged": 16,
+  "pilot_run": "20261005_224013_061080",
+  "pilot_feature_tables_unchanged_by_plot_fix": true
+}

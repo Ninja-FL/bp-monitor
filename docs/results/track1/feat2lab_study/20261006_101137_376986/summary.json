@@ -1,0 +1,329 @@
+{
+  "additive_deltas": [
+    {
+      "after_weighted_mae": 9.098613053331805,
+      "before_weighted_mae": 9.15697654476361,
+      "from_group": "ppg",
+      "improvement_mmHg": 0.058363491431805414,
+      "model": "ridge",
+      "to_group": "ppg_ecg"
+    },
+    {
+      "after_weighted_mae": 8.480664982602082,
+      "before_weighted_mae": 8.557071517752316,
+      "from_group": "ppg",
+      "improvement_mmHg": 0.07640653515023388,
+      "model": "lgbm",
+      "to_group": "ppg_ecg"
+    },
+    {
+      "after_weighted_mae": 8.927754696865698,
+      "before_weighted_mae": 9.040631816746158,
+      "from_group": "ppg",
+      "improvement_mmHg": 0.11287711988046034,
+      "model": "svr",
+      "to_group": "ppg_ecg"
+    },
+    {
+      "after_weighted_mae": 8.94656935209118,
+      "before_weighted_mae": 9.098613053331805,
+      "from_group": "ppg_ecg",
+      "improvement_mmHg": 0.1520437012406255,
+      "model": "ridge",
+      "to_group": "ppg_ecg_pat"
+    },
+    {
+      "after_weighted_mae": 8.432872364195479,
+      "before_weighted_mae": 8.480664982602082,
+      "from_group": "ppg_ecg",
+      "improvement_mmHg": 0.04779261840660354,
+      "model": "lgbm",
+      "to_group": "ppg_ecg_pat"
+    },
+    {
+      "after_weighted_mae": 8.82764002855755,
+      "before_weighted_mae": 8.927754696865698,
+      "from_group": "ppg_ecg",
+      "improvement_mmHg": 0.10011466830814797,
+      "model": "svr",
+      "to_group": "ppg_ecg_pat"
+    },
+    {
+      "after_weighted_mae": 7.782350428266865,
+      "before_weighted_mae": 8.94656935209118,
+      "from_group": "ppg_ecg_pat",
+      "improvement_mmHg": 1.1642189238243148,
+      "model": "ridge",
+      "to_group": "ppg_ecg_pat_demo"
+    },
+    {
+      "after_weighted_mae": 6.845746091406593,
+      "before_weighted_mae": 8.432872364195479,
+      "from_group": "ppg_ecg_pat",
+      "improvement_mmHg": 1.5871262727888862,
+      "model": "lgbm",
+      "to_group": "ppg_ecg_pat_demo"
+    },
+    {
+      "after_weighted_mae": 7.608370926140449,
+      "before_weighted_mae": 8.82764002855755,
+      "from_group": "ppg_ecg_pat",
+      "improvement_mmHg": 1.2192691024171012,
+      "model": "svr",
+      "to_group": "ppg_ecg_pat_demo"
+    },
+    {
+      "after_weighted_mae": 7.8067084966091755,
+      "before_weighted_mae": 7.782350428266865,
+      "from_group": "ppg_ecg_pat_demo",
+      "improvement_mmHg": -0.0243580683423108,
+      "model": "ridge",
+      "to_group": "all"
+    },
+    {
+      "after_weighted_mae": 6.842584228543672,
+      "before_weighted_mae": 6.845746091406593,
+      "from_group": "ppg_ecg_pat_demo",
+      "improvement_mmHg": 0.003161862862920195,
+      "model": "lgbm",
+      "to_group": "all"
+    },
+    {
+      "after_weighted_mae": 7.599967515096766,
+      "before_weighted_mae": 7.608370926140449,
+      "from_group": "ppg_ecg_pat_demo",
+      "improvement_mmHg": 0.008403411043683029,
+      "model": "svr",
+      "to_group": "all"
+    }
+  ],
+  "comparison_count": 21,
+  "control_comparisons": [
+    {
+      "after_weighted_mae": 7.9615065877178814,
+      "before_weighted_mae": 7.832880038388392,
+      "from_group": "demo",
+      "improvement_mmHg": -0.12862654932948914,
+      "model": "ridge",
+      "purpose": "Add PPG to demographics",
+      "to_group": "ppg_demo"
+    },
+    {
+      "after_weighted_mae": 7.9615065877178814,
+      "before_weighted_mae": 9.15697654476361,
+      "from_group": "ppg",
+      "improvement_mmHg": 1.195469957045729,
+      "model": "ridge",
+      "purpose": "Add demographics to PPG",
+      "to_group": "ppg_demo"
+    },
+    {
+      "after_weighted_mae": 7.782350428266865,
+      "before_weighted_mae": 7.9615065877178814,
+      "from_group": "ppg_demo",
+      "improvement_mmHg": 0.1791561594510167,
+      "model": "ridge",
+      "purpose": "Add ECG and PAT beyond PPG + demographics",
+      "to_group": "ppg_ecg_pat_demo"
+    },
+    {
+      "after_weighted_mae": 7.8067084966091755,
+      "before_weighted_mae": 7.9615065877178814,
+      "from_group": "ppg_demo",
+      "improvement_mmHg": 0.1547980911087059,
+      "model": "ridge",
+      "purpose": "Add ECG, PAT and motion beyond PPG + demographics",
+      "to_group": "all"
+    },
+    {
+      "after_weighted_mae": 6.8967187670999355,
+      "before_weighted_mae": 7.3368478611709484,
+      "from_group": "demo",
+      "improvement_mmHg": 0.44012909407101297,
+      "model": "lgbm",
+      "purpose": "Add PPG to demographics",
+      "to_group": "ppg_demo"
+    },
+    {
+      "after_weighted_mae": 6.8967187670999355,
+      "before_weighted_mae": 8.557071517752316,
+      "from_group": "ppg",
+      "improvement_mmHg": 1.6603527506523807,
+      "model": "lgbm",
+      "purpose": "Add demographics to PPG",
+      "to_group": "ppg_demo"
+    },
+    {
+      "after_weighted_mae": 6.845746091406593,
+      "before_weighted_mae": 6.8967187670999355,
+      "from_group": "ppg_demo",
+      "improvement_mmHg": 0.05097267569334285,
+      "model": "lgbm",
+      "purpose": "Add ECG and PAT beyond PPG + demographics",
+      "to_group": "ppg_ecg_pat_demo"
+    },
+    {
+      "after_weighted_mae": 6.842584228543672,
+      "before_weighted_mae": 6.8967187670999355,
+      "from_group": "ppg_demo",
+      "improvement_mmHg": 0.054134538556263045,
+      "model": "lgbm",
+      "purpose": "Add ECG, PAT and motion beyond PPG + demographics",
+      "to_group": "all"
+    },
+    {
+      "after_weighted_mae": 7.766427995647778,
+      "before_weighted_mae": 7.402989915862543,
+      "from_group": "demo",
+      "improvement_mmHg": -0.3634380797852348,
+      "model": "svr",
+      "purpose": "Add PPG to demographics",
+      "to_group": "ppg_demo"
+    },
+    {
+      "after_weighted_mae": 7.766427995647778,
+      "before_weighted_mae": 9.040631816746158,
+      "from_group": "ppg",
+      "improvement_mmHg": 1.2742038210983804,
+      "model": "svr",
+      "purpose": "Add demographics to PPG",
+      "to_group": "ppg_demo"
+    },
+    {
+      "after_weighted_mae": 7.608370926140449,
+      "before_weighted_mae": 7.766427995647778,
+      "from_group": "ppg_demo",
+      "improvement_mmHg": 0.15805706950732912,
+      "model": "svr",
+      "purpose": "Add ECG and PAT beyond PPG + demographics",
+      "to_group": "ppg_ecg_pat_demo"
+    },
+    {
+      "after_weighted_mae": 7.599967515096766,
+      "before_weighted_mae": 7.766427995647778,
+      "from_group": "ppg_demo",
+      "improvement_mmHg": 0.16646048055101215,
+      "model": "svr",
+      "purpose": "Add ECG, PAT and motion beyond PPG + demographics",
+      "to_group": "all"
+    }
+  ],
+  "elapsed_seconds": 1087.6110750311054,
+  "evaluation_scope": "Subject-held-out development validation reused for hyperparameter and method selection; not an untouched final test estimate.",
+  "expected_comparison_count": 21,
+  "expected_trial_count": 385,
+  "failed_or_incomplete_trial_count": 0,
+  "feature_fingerprint": "843b0c19b5680d8786932e240bdd7b126496ba76914e305256b54c967961032e",
+  "pilot": false,
+  "reference_metrics": {
+    "dbp_mae": 7.45303867403315,
+    "sbp_mae": 12.986187845303867,
+    "weighted_mae": 10.772928176795581
+  },
+  "refit": {
+    "best_iterations": {
+      "DBP": 587,
+      "SBP": 733
+    },
+    "elapsed_seconds": 22.58074217895046,
+    "feature_fingerprint": "843b0c19b5680d8786932e240bdd7b126496ba76914e305256b54c967961032e",
+    "feature_group": "all",
+    "file_sha256": {
+      "final_submission.csv": "b10f45e00a2e81fd4eeb4330ea6bd90f796f180c9869ee219031754e240773c7",
+      "model.joblib": "915ce961768a0f920aa215ac36ba09fdab913a8c354e9a142338474458d979b4"
+    },
+    "fit_partition": "all_training",
+    "model_path": "results/track1/feat2lab_study/20261006_101137_376986/final_fit/model.joblib",
+    "preprocessing": {
+      "dropped_after_imputation": [],
+      "dropped_all_missing": [],
+      "dropped_fully_observed_constant": [
+        "ppg_ir_1__available",
+        "ppg_ir_2__available",
+        "ppg_ir_3__available",
+        "ppg_ir_4__available",
+        "ppg_r_1__available",
+        "ppg_r_2__available",
+        "ppg_r_3__available",
+        "ppg_r_4__available",
+        "ppg_g_1__available",
+        "ppg_g_2__available",
+        "ppg_g_3__available",
+        "ppg_g_4__available",
+        "ppg_b_1__available",
+        "ppg_b_2__available",
+        "ppg_b_3__available",
+        "ppg_b_4__available",
+        "ecg_available"
+      ],
+      "imputation": "none; native NaN",
+      "input_features": 1576,
+      "missing_indicators": false,
+      "retained_features": 1559,
+      "scaling": "none",
+      "training_records": 3620
+    },
+    "records": 401,
+    "status": "complete",
+    "study_fingerprint": "98f8d43b863406ac84ecf38b649c977350f179f72732715b4a62cfcbb2890147",
+    "submission_path": "results/track1/feat2lab_study/20261006_101137_376986/final_fit/final_submission.csv",
+    "training_records": 3620,
+    "training_subjects": 900,
+    "trial_id": "lgbm__all__002_c13443cc15"
+  },
+  "run_id": "20261006_101137_376986",
+  "split": {
+    "development_train_records": 2896,
+    "development_train_subjects": 720,
+    "development_validation_records": 724,
+    "development_validation_subjects": 180
+  },
+  "successful_trial_count": 385,
+  "trial_count": 385,
+  "winner": {
+    "best_iterations": {
+      "DBP": 587,
+      "SBP": 733
+    },
+    "elapsed_seconds": 36.58639110811055,
+    "feature_count": 1576,
+    "feature_group": "all",
+    "model": "lgbm",
+    "params": {
+      "boosting_type": "gbdt",
+      "colsample_bytree": 0.7,
+      "deterministic": true,
+      "device_type": "cpu",
+      "early_stopping_rounds": 100,
+      "force_col_wise": true,
+      "learning_rate": 0.05,
+      "min_child_samples": 20,
+      "n_estimators": 3000,
+      "n_jobs": 1,
+      "num_leaves": 7,
+      "objective": "regression_l1",
+      "random_state": 42,
+      "reg_lambda": 10,
+      "verbosity": -1
+    },
+    "retained_feature_count": 1559,
+    "status": "complete",
+    "train_dbp_mae": 3.0243672638005603,
+    "train_sbp_mae": 3.998949017499502,
+    "train_weighted_mae": 3.609116316019925,
+    "trial_id": "lgbm__all__002_c13443cc15",
+    "validation_dbp_mae": 5.54732275868272,
+    "validation_minus_train_weighted_mae": 3.2334679125237473,
+    "validation_sbp_mae": 7.706091875117641,
+    "validation_weighted_mae": 6.842584228543672
+  },
+  "winner_prediction_metrics": {
+    "dbp_mae": 5.54732275868272,
+    "dbp_mean_signed_error": 0.15809554729691522,
+    "records": 724,
+    "residual_definition": "prediction minus target, mmHg",
+    "sbp_mae": 7.706091875117641,
+    "sbp_mean_signed_error": -1.3802006303492365,
+    "weighted_mae": 6.842584228543672
+  }
+}

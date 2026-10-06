@@ -1,0 +1,44 @@
+{
+  "export_version": 1,
+  "exported_files": {
+    "acceptance.json": "03b2109efa83b0bd87794b90ac58f8e095b3e501fa607380fa1f4886879f5109",
+    "channel_quality_test.csv": "ed7852e46ffe14410eb7be3373f5511a0fb8ba8e8be344d66edacee38187d00a",
+    "channel_quality_train.csv": "31bc60d3d3e2ebb7663be917664dc465b8db1ab959727e9cc3297a55ef2be3f2",
+    "coverage.png": "58a4615d6b59cb40e7be27e613020965005b997b30932376727afa3cfd979e6e",
+    "missingness_test.csv": "fcd7be1fc0a62322e5192538737684e445a2120a75e9dc136f5d15a7f371d7dd",
+    "missingness_train.csv": "9f434dbf252f1d97321fa9dc94b5a9762a46534cf4f7f6dec8cb64710244a827",
+    "report.md": "673ae0163de7935051d8c00d1da59a833acee118ad500b79f800fa89ccc5e6be",
+    "summary.json": "da621b1d6efb8fbeb3f67eca7b9fd8b25b47c8e3142aba6bb5047642b2e8b877"
+  },
+  "feature_fingerprint": "843b0c19b5680d8786932e240bdd7b126496ba76914e305256b54c967961032e",
+  "method": "feature_extraction",
+  "omitted": "Individual waveforms, per-record features, targets/predictions, trained models, detailed logs and raw competition inputs remain local.",
+  "origin_run_id": "20261005_224057_169632",
+  "purpose": "Curated aggregate evidence for Git; original local execution artifacts are unchanged.",
+  "recorded_source_sha256": {
+    "THIRD_PARTY_NOTICES.md": "df355b41eaa7a2e5ccee902681e10d56e2e6a65b80c4ef1c5a1042ceedd54272",
+    "scripts/extract_track1_features.py": "25b310a46fc114e2b46c99017231baa199469c6188ff60bda5d3953e7d08fffd",
+    "src/bp_monitor/__init__.py": "f26981f0ac6adda43729cdd5a0efe8dacffb1a6ab8aedbb60439894aa8b3d439",
+    "src/bp_monitor/data/__init__.py": "ff409e13888a612cd54a1e6b363c0dec3769d4ea32f3f9949d505060f6e5d6b9",
+    "src/bp_monitor/data/track1.py": "bd2a616efd405ba14fb14f8ee517998c13718a527255557fd3d458a223d0e447",
+    "src/bp_monitor/experiments/__init__.py": "3b511c9444242cf18ba775f87ea2d45eb6be993c0b15f8d827858f7ed7e58637",
+    "src/bp_monitor/experiments/extract.py": "0a3170c4455c2e471d8f7802c24bd16cbd30b58c0e8764a5f94285f47cb30d5e",
+    "src/bp_monitor/experiments/provenance.py": "bc18c935f539d933de4ed7b778c0db6f9a778966e124e7b53926980e00614ded",
+    "src/bp_monitor/experiments/reporting.py": "c799f47e862780b0cfb8abd31d0fe654d07c8e072c2e5068e2cd6ecb10266e79",
+    "src/bp_monitor/features/__init__.py": "929e0aab507eaf5a2c11099c2093778e1fbef17ef3f03a6caacb5df734dd6feb",
+    "src/bp_monitor/features/modalities.py": "ff36f985d0126d6ddb926535c120d37164cd8f1314bbee32910702342ff9ac78",
+    "src/bp_monitor/features/pipeline.py": "605de46a14b9644326ecd2a8c21687c22f356e33facc125198f8c2d65f8479ae",
+    "src/bp_monitor/features/ppg.py": "163c17fef32757db9bc242a3d97d9ef4f3483904dc13216fe94889238f4912a8"
+  },
+  "source_artifacts": {
+    "reports/track1/feature_extraction/20261005_224057_169632/channel_quality_test.csv": "ed7852e46ffe14410eb7be3373f5511a0fb8ba8e8be344d66edacee38187d00a",
+    "reports/track1/feature_extraction/20261005_224057_169632/channel_quality_train.csv": "31bc60d3d3e2ebb7663be917664dc465b8db1ab959727e9cc3297a55ef2be3f2",
+    "reports/track1/feature_extraction/20261005_224057_169632/coverage.png": "58a4615d6b59cb40e7be27e613020965005b997b30932376727afa3cfd979e6e",
+    "reports/track1/feature_extraction/20261005_224057_169632/missingness_test.csv": "fcd7be1fc0a62322e5192538737684e445a2120a75e9dc136f5d15a7f371d7dd",
+    "reports/track1/feature_extraction/20261005_224057_169632/missingness_train.csv": "9f434dbf252f1d97321fa9dc94b5a9762a46534cf4f7f6dec8cb64710244a827",
+    "reports/track1/feature_extraction/20261005_224057_169632/report.md": "b8cc4b0f9b1d97f1291aee66a4cc35cabfe9bf202d50a36d3fb8e44d801d5ac7",
+    "reports/track1/feature_extraction/20261005_224057_169632/summary.json": "da621b1d6efb8fbeb3f67eca7b9fd8b25b47c8e3142aba6bb5047642b2e8b877",
+    "results/track1/feature_extraction/20261005_224057_169632/acceptance.json": "03b2109efa83b0bd87794b90ac58f8e095b3e501fa607380fa1f4886879f5109",
+    "results/track1/feature_extraction/20261005_224057_169632/source_manifest.json": "16ea5cd7481af7de8824c3386a9518203c274ebf5761e8c29340765b89758ed5"
+  }
+}

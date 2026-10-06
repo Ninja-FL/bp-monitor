@@ -1,0 +1,31 @@
+{
+  "export_version": 1,
+  "exported_files": {
+    "report.md": "ca0d818f5fbdf9f8a49a5bca78c3f881fe27219c5105de5e7f487cf0acc2ebe4",
+    "summary.json": "df2be668aa3811d6725bb16dccd9ea154e3a8103482b8e38f93e22ce6de7afdd"
+  },
+  "feature_fingerprint": "843b0c19b5680d8786932e240bdd7b126496ba76914e305256b54c967961032e",
+  "feature_group": "ppg_demo",
+  "method": "feat2lab_lgbm",
+  "omitted": "Individual waveforms, per-record features, targets/predictions, trained models, detailed logs and raw competition inputs remain local.",
+  "origin_run_id": "20261006_101137_376986",
+  "purpose": "Curated aggregate evidence for Git; original local execution artifacts are unchanged.",
+  "recorded_source_sha256": {
+    "scripts/run_track1_classical.py": "7821885490166c425bccae739812b60070da5e579ca79050e481adb0ca5365a7",
+    "src/bp_monitor/data/classical.py": "08d827893a6e275a351ff97b241bb19beea20709365e09727fba72b95efece58",
+    "src/bp_monitor/experiments/classical.py": "58d57414032cd82bcb8b6ed5b9f33c69dbd22bbc24b5c387230434e5b462958b",
+    "src/bp_monitor/experiments/classical_reporting.py": "9ccfcf3c81a1d0ac97c0f0bb072f04706d01d7f30a939d27597ac6f2422d336d",
+    "src/bp_monitor/experiments/provenance.py": "bc18c935f539d933de4ed7b778c0db6f9a778966e124e7b53926980e00614ded",
+    "src/bp_monitor/methods/__init__.py": "bf06cd0e2d0753b4d1b04cca60b55f82b4d96339b1fe1399746504e6daff8f48",
+    "src/bp_monitor/methods/classical.py": "69b00ce40687435b944dbfe76e9bfff299f3e1333a423f07e57f604ddd5c339a"
+  },
+  "source_artifacts": {
+    "reports/track1/feat2lab_lgbm/20261006_101137_376986/ppg_demo/final_fit/report.md": "77a80b4f86060b6d7ff614e40b9b4dea315bb5c036d505f518d34d6092b24be1",
+    "results/track1/feat2lab_lgbm/20261006_101137_376986/ppg_demo/best_result.json": "f21f0a3ae67eb662ec138f2fd8a53ef1b197ad8e5510c2e05984a705b408e629",
+    "results/track1/feat2lab_lgbm/20261006_101137_376986/ppg_demo/final_fit/acceptance.json": "e89b387aae4c55164597c26cf5be5c16f4efe78d1d4264249b7da45b9c6abd6c",
+    "results/track1/feat2lab_lgbm/20261006_101137_376986/ppg_demo/final_fit/completion.json": "2b9d77f02b5c2033a03cda7750133bf648247d7915b8498e5bfd1583b0c18363",
+    "results/track1/feat2lab_lgbm/20261006_101137_376986/ppg_demo/final_fit/provenance.json": "c480f53e40075d7c4a675fac4919a415bb382bdf14fef29a402ffbfb8face9ac",
+    "results/track1/feat2lab_lgbm/20261006_101137_376986/ppg_demo/final_fit/resolved_config.json": "4b2315a0fffcf3bb8f0009cc0e6757c83572bf228170a87e9601e4a03cdfe394"
+  },
+  "study_fingerprint": "98f8d43b863406ac84ecf38b649c977350f179f72732715b4a62cfcbb2890147"
+}

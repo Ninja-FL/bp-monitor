@@ -1,0 +1,37 @@
+{
+  "scope": "development-selection results; not competition-test scores",
+  "units": "mmHg",
+  "best_epoch": {
+    "epoch": 13,
+    "records": 724,
+    "loss": 6.765044038466986,
+    "sbp_mae": 8.198015371080261,
+    "dbp_mae": 6.302614486019914,
+    "weighted_mae": 7.439855017056122
+  },
+  "final_epoch": {
+    "epoch": 15,
+    "records": 724,
+    "loss": 6.845861456012199,
+    "sbp_mae": 8.28454388571049,
+    "dbp_mae": 6.380145383803225,
+    "weighted_mae": 7.522784484947584
+  },
+  "saved_csv": {
+    "records": 724,
+    "sbp_mae": 8.198015371080261,
+    "dbp_mae": 6.302614486019914,
+    "weighted_mae": 7.439855017056122
+  },
+  "reloaded_model": {
+    "records": 724,
+    "sbp_mae": 8.198015371080261,
+    "dbp_mae": 6.302614486019914,
+    "weighted_mae": 7.439855017056122
+  },
+  "train_subjects": 720,
+  "validation_subjects": 180,
+  "train_records": 2896,
+  "validation_records": 724,
+  "split_sha256": "57a84f3927aee0e4c241b004d5d0c4a0204844b65714d0c1ee81b498560d267a"
+}

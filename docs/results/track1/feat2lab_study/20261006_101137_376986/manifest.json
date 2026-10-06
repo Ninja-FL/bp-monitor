@@ -1,0 +1,44 @@
+{
+  "export_version": 1,
+  "exported_files": {
+    "acceptance.json": "dbecc22312d5da9fbb90ae3fc44bfc60376a228d7e95f78c7455d39f78dcf459",
+    "additive_deltas.csv": "c13162ac073d9adeefc2c611cd8d04f725d6fcbbac64493637b14ef5eb6cac2e",
+    "additive_deltas.png": "078c493e9e2a717c9d6192330c16135dffb3e359cb4bc92c89846aaacac0e567",
+    "all_trials.csv": "a389e8339c335abcd212ef12d8a482d32977a09f2158cdf993114c454ab27954",
+    "comparison.csv": "c55532b27cf0ec9d532a987487895f74f7582f6bac94b5956f512661bc5fbba1",
+    "control_comparisons.csv": "80f60003d55e9425822a6130fab789abef6aca4f3fe2b4d0a53ece5dca8843cd",
+    "report.md": "9980133a37aa0c02ee42f953196a47da66e5a5d0281a9912aa8cd08ed7013474",
+    "summary.json": "a0ac834294b1e798510a1a59d18170bea7c495af0173b730bb0597aaf6f58b99",
+    "train_validation_gap.png": "c3a9804e6539d7cdc575bbcd8cc7969419c572bf99bc86eed080ae75b09f25a8",
+    "weighted_mae_heatmap.png": "e7ff17e0a64e2d69af3859689ae3fe8e42e8a76dbc352413b9bee1e3ff1877da"
+  },
+  "feature_fingerprint": "843b0c19b5680d8786932e240bdd7b126496ba76914e305256b54c967961032e",
+  "method": "feat2lab_study",
+  "omitted": "Individual waveforms, per-record features, targets/predictions, trained models, detailed logs and raw competition inputs remain local.",
+  "origin_run_id": "20261006_101137_376986",
+  "purpose": "Curated aggregate evidence for Git; original local execution artifacts are unchanged.",
+  "recorded_source_sha256": {
+    "scripts/run_track1_classical.py": "7821885490166c425bccae739812b60070da5e579ca79050e481adb0ca5365a7",
+    "src/bp_monitor/data/classical.py": "08d827893a6e275a351ff97b241bb19beea20709365e09727fba72b95efece58",
+    "src/bp_monitor/experiments/classical.py": "58d57414032cd82bcb8b6ed5b9f33c69dbd22bbc24b5c387230434e5b462958b",
+    "src/bp_monitor/experiments/classical_reporting.py": "9ccfcf3c81a1d0ac97c0f0bb072f04706d01d7f30a939d27597ac6f2422d336d",
+    "src/bp_monitor/experiments/provenance.py": "bc18c935f539d933de4ed7b778c0db6f9a778966e124e7b53926980e00614ded",
+    "src/bp_monitor/methods/__init__.py": "bf06cd0e2d0753b4d1b04cca60b55f82b4d96339b1fe1399746504e6daff8f48",
+    "src/bp_monitor/methods/classical.py": "69b00ce40687435b944dbfe76e9bfff299f3e1333a423f07e57f604ddd5c339a"
+  },
+  "recorded_split_sha256": "08b16823709b86cea95a0f4d0f6d7f7e73379c9e5da0755e8f5c0bda89a4cce4",
+  "source_artifacts": {
+    "reports/track1/feat2lab_study/20261006_101137_376986/additive_deltas.csv": "c13162ac073d9adeefc2c611cd8d04f725d6fcbbac64493637b14ef5eb6cac2e",
+    "reports/track1/feat2lab_study/20261006_101137_376986/additive_deltas.png": "078c493e9e2a717c9d6192330c16135dffb3e359cb4bc92c89846aaacac0e567",
+    "reports/track1/feat2lab_study/20261006_101137_376986/all_trials.csv": "a389e8339c335abcd212ef12d8a482d32977a09f2158cdf993114c454ab27954",
+    "reports/track1/feat2lab_study/20261006_101137_376986/comparison.csv": "c55532b27cf0ec9d532a987487895f74f7582f6bac94b5956f512661bc5fbba1",
+    "reports/track1/feat2lab_study/20261006_101137_376986/control_comparisons.csv": "80f60003d55e9425822a6130fab789abef6aca4f3fe2b4d0a53ece5dca8843cd",
+    "reports/track1/feat2lab_study/20261006_101137_376986/report.md": "c63aa1323e33b83f65789cea76807293bb9ab84d62abd0eac36ebf24906b1bf2",
+    "reports/track1/feat2lab_study/20261006_101137_376986/summary.json": "7d0eaee97114f4d2b38a05bd04bf8dd4c782c9e58558f7f7e46cfbb2f0b0e283",
+    "reports/track1/feat2lab_study/20261006_101137_376986/train_validation_gap.png": "c3a9804e6539d7cdc575bbcd8cc7969419c572bf99bc86eed080ae75b09f25a8",
+    "reports/track1/feat2lab_study/20261006_101137_376986/weighted_mae_heatmap.png": "e7ff17e0a64e2d69af3859689ae3fe8e42e8a76dbc352413b9bee1e3ff1877da",
+    "results/track1/feat2lab_study/20261006_101137_376986/acceptance.json": "dbecc22312d5da9fbb90ae3fc44bfc60376a228d7e95f78c7455d39f78dcf459",
+    "results/track1/feat2lab_study/20261006_101137_376986/provenance.json": "956bc54caed8002c2a39328608565f8ae076ef7cd78d065bd1ec80812eb1e958"
+  },
+  "study_fingerprint": "98f8d43b863406ac84ecf38b649c977350f179f72732715b4a62cfcbb2890147"
+}

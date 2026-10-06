@@ -1,4 +1,135 @@
-# Track 1 baseline runner
+# Project terminal scripts
+
+Use the `bp-monitor` Conda environment and run the commands below from the project
+root. [Repository organization](../docs/REPOSITORY_STRUCTURE.md) separates reusable
+feature caches, execution results and reports across methods.
+
+For a fresh checkout, start with the [reproduction guide](../docs/REPRODUCIBILITY.md)
+to obtain the official external files and choose the environment lock. Verify the
+download before extracting features or training:
+
+```bash
+python scripts/verify_track1_inputs.py
+```
+
+The versioned [aggregate result index](../docs/results/track1/README.md) contains
+portable reports and tables. Generated data, models and individual predictions
+remain local; their code-formatted paths below are relative to the checkout root.
+
+## Track 1 core feature extraction
+
+The extractor produces one feature row per one-minute recording using all 16 PPG
+channels, ECG/PAT, demographics and motion summaries. It does not train a regressor
+or write BP predictions. Its method and missing-value conventions are described in
+[track1_core_v1](../docs/methods/track1_core_v1.md).
+
+The full extraction has completed: **3,620 training rows, 401 test rows and 1,576
+features**, in 286.20 seconds with four CPU workers. Open the
+[quality report](../docs/results/track1/feature_extraction/20261005_224057_169632/report.md).
+[Acceptance checks](../docs/results/track1/feature_extraction/20261005_224057_169632/acceptance.json)
+include all training-label averages, test ID ordering and 49 passing tests.
+For the same code and data, add `--resume` when repeating the full command below.
+
+Start with a bounded training-only pilot to inspect signal processing and landmarks:
+
+```bash
+conda activate bp-monitor
+python scripts/extract_track1_features.py \
+    --config configs/features/track1_core_v1.yaml \
+    --train-only \
+    --limit-train-subjects 16 \
+    --workers 1
+```
+
+After reviewing the pilot and freezing the feature configuration, extract the full
+release:
+
+```bash
+python scripts/extract_track1_features.py \
+    --config configs/features/track1_core_v1.yaml \
+    --workers 4
+```
+
+`--data-root` selects another copy of the same dataset. `--no-progress` disables
+terminal progress bars while retaining logs. The default worker count is the
+smaller of the configured count (4) and available CPUs. Add `--resume` to reuse
+verified checkpoints or a completed cache for the exact same config/source/input
+fingerprint; an existing artifact without that flag is refused. Repeating a pilot
+resume command must include the same `--train-only` and subject limit. Use `--help`
+for the complete interface. No editable package installation is necessary.
+
+The verified environment already contains the extraction dependencies: NumPy,
+SciPy, PyYAML, tqdm and Matplotlib. No additional package is needed. PyTorch and
+Lightning remain dependencies of the baseline, not the feature extractor.
+
+The CLI prints the new result and report directories. Shared feature tables are
+stored under `data/processed/track1/features/track1_core_v1/<fingerprint>/`; execution
+logs/provenance live under `results/track1/feature_extraction/<run_id>/`, with quality
+reports under the matching `reports/track1/feature_extraction/<run_id>/`. Pilot and
+full-release caches have different input fingerprints. BP labels are stored apart
+from feature columns; missing features are retained without imputation.
+
+## Track 1 classical model study
+
+The [classical study](../docs/methods/track1_classical_v1.md) compares seven feature
+combinations with Ridge, LightGBM and RBF-SVR: 385 candidate model pairs and 21
+selected comparisons. All candidates share a frozen 720/180-subject development
+split (2,896/724 recordings). Validation scores select models; they are not
+untouched test estimates.
+
+```bash
+python scripts/run_track1_classical.py study --pilot
+python scripts/run_track1_classical.py study
+```
+
+The pilot runs six candidates on the full development split. The full command
+also refits the winner on all 900 training subjects and writes 401 test predictions,
+without uploading them. Both commands use
+`configs/methods/feat2lab_study/track1_core_v1.yaml` by default. Override `--config`
+for a separately identified study. `--workers` controls comparison concurrency;
+`--no-progress` hides progress bars while retaining logs.
+
+Resume with `--resume STUDY_ID`, adding `--pilot` for a pilot. Compatible completed
+trials and final refits are verified and reused. Active study locks prevent
+concurrent resumes. Scientific configuration, source, input or environment changes
+require a new study; changing worker count does not.
+
+```bash
+python scripts/run_track1_classical.py predict \
+  --model results/track1/feat2lab_study/STUDY_ID/final_fit/model.joblib \
+  --feature-cache data/processed/track1/features/track1_core_v1/843b0c19b5680d8786932e240bdd7b126496ba76914e305256b54c967961032e \
+  --output regenerated_submission.csv
+```
+
+The `bp-monitor` environment now includes scikit-learn, LightGBM, joblib and
+threadpoolctl, recorded in `requirements.bp-monitor.classical.lock.txt`. The
+package exposes these as the `classical` optional dependency group. Existing NumPy
+and SciPy versions and the historical baseline lock remain unchanged. The study
+does not require PyTorch or Lightning. No editable install is needed for the CLI.
+
+Study outputs use `results/track1/feat2lab_study/STUDY_ID/`; model artifacts use
+`results/track1/feat2lab_MODEL/STUDY_ID/FEATURE_SET/`. Reports and figures use the
+matching study directory under `reports/track1/`.
+
+## Refit a selected classical comparison
+
+The study automatically refits its overall winner. To refit another completed
+comparison without retuning, use a new destination:
+
+```bash
+python scripts/refit_track1_classical.py \
+  --study-dir results/track1/feat2lab_study/20261006_101137_376986 \
+  --model lgbm --feature-set ppg_demo \
+  --output-dir results/track1/feat2lab_lgbm/20261006_101137_376986/ppg_demo/refit_reproduced
+```
+
+For the other requested LightGBM refit, use `--feature-set ppg_ecg_pat_demo`
+and its own destination. The helper reuses the selected parameters and fixed
+boosting rounds, refits on all 3,620 labeled recordings and checks its saved-model
+prediction round trip. Pass `--resume` only for compatible interrupted outputs;
+use `--feature-cache` or `--sample-submission` for relocated copies of the inputs.
+
+## Track 1 baseline runner
 
 Run the downloaded CNN–BiLSTM with batch progress bars, persistent training records,
 checkpoints and a checked submission CSV. The original `Baseline.py` and
@@ -91,6 +222,29 @@ That model has only seen the fitting portion of training subjects; the runner do
 not automatically refit on all subjects. A full-data final fit should be a separate
 run with its chosen epoch budget. One internal split is not a frozen cross-validation
 protocol or an estimate of the private leaderboard score.
+
+The shared-split validation run is complete: selected epoch 13 scored **7.4399
+mmHg** weighted MAE on 724 validation recordings; epoch 15 scored 7.5228. Its
+[report](../docs/results/track1/cnn_bilstm/20261006_114047_904409_holdout_seed42/report.md)
+includes comparisons with the classical study and independently verified
+checkpoint predictions. See the [method and reproduction command](../docs/methods/cnn_bilstm_validation_v1.md).
+New baseline executions can use `--run-dir results/track1/cnn_bilstm/NEW_RUN_ID`;
+the historical `runs/` directory remains unchanged.
+
+The reusable checkpoint verifier writes a separate audit without modifying the
+run or retraining:
+
+```bash
+python scripts/evaluate_track1_baseline.py \
+  --run-dir results/track1/cnn_bilstm/20261006_114047_904409_holdout_seed42 \
+  --output-dir results/track1/cnn_bilstm/20261006_114047_904409_holdout_seed42_verification \
+  --device cuda
+```
+
+It checks the frozen split, input/source identity, train-only target statistics,
+saved metrics and checkpoint predictions. `--data-root`, `--split-manifest` and
+`--feature-cache` accept relocated verified inputs. Run `--help` for each helper's
+full options.
 
 ## Output records
 

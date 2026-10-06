@@ -1,0 +1,93 @@
+{
+  "acceptance": {
+    "additional_tuning": false,
+    "finite_predictions": true,
+    "fit_partition": "all_training",
+    "fixed_iterations": {
+      "DBP": 617,
+      "SBP": 570
+    },
+    "input_features": 1429,
+    "retained_features": 1413,
+    "roundtrip": "byte-identical CSV",
+    "sample_submission_id_order": "exact match",
+    "separate_validation_records": 0,
+    "status": "passed",
+    "submission_sha256": "9ae05b5daf123120ac92aa865f80efbf74f52f3476867b993b054d4626228222",
+    "test_records": 401,
+    "test_subjects": 100,
+    "training_records": 3620,
+    "training_subjects": 900
+  },
+  "artifact_sha256": {
+    "final_submission.csv": "9ae05b5daf123120ac92aa865f80efbf74f52f3476867b993b054d4626228222",
+    "model.joblib": "40853cc5d7d5d26b2699b762336923b73824982ad4121c9773a70e579288e75c"
+  },
+  "development_validation_metrics": {
+    "dbp_mae": 5.528153492986632,
+    "sbp_mae": 7.809095616508805,
+    "weighted_mae": 6.8967187670999355
+  },
+  "elapsed_seconds": 15.69935045694001,
+  "feature_fingerprint": "843b0c19b5680d8786932e240bdd7b126496ba76914e305256b54c967961032e",
+  "feature_group": "ppg_demo",
+  "fit_partition": "all_training",
+  "fixed_boosting_rounds": {
+    "DBP": 617,
+    "SBP": 570
+  },
+  "local_artifact_directory": "results/track1/feat2lab_lgbm/20261006_101137_376986/ppg_demo/final_fit",
+  "metric_scope": "Validation metrics belong to the model fitted on 720 development-training subjects; no local competition-test score.",
+  "preprocessing": {
+    "dropped_after_imputation": [],
+    "dropped_all_missing": [],
+    "dropped_fully_observed_constant": [
+      "ppg_ir_1__available",
+      "ppg_ir_2__available",
+      "ppg_ir_3__available",
+      "ppg_ir_4__available",
+      "ppg_r_1__available",
+      "ppg_r_2__available",
+      "ppg_r_3__available",
+      "ppg_r_4__available",
+      "ppg_g_1__available",
+      "ppg_g_2__available",
+      "ppg_g_3__available",
+      "ppg_g_4__available",
+      "ppg_b_1__available",
+      "ppg_b_2__available",
+      "ppg_b_3__available",
+      "ppg_b_4__available"
+    ],
+    "imputation": "none; native NaN",
+    "input_features": 1429,
+    "missing_indicators": false,
+    "retained_features": 1413,
+    "scaling": "none",
+    "training_records": 3620
+  },
+  "selected_params": {
+    "boosting_type": "gbdt",
+    "colsample_bytree": 0.7,
+    "deterministic": true,
+    "device_type": "cpu",
+    "early_stopping_rounds": 100,
+    "force_col_wise": true,
+    "learning_rate": 0.05,
+    "min_child_samples": 20,
+    "n_estimators": 3000,
+    "n_jobs": 1,
+    "num_leaves": 7,
+    "objective": "regression_l1",
+    "random_state": 42,
+    "reg_lambda": 0,
+    "verbosity": -1
+  },
+  "study_fingerprint": "98f8d43b863406ac84ecf38b649c977350f179f72732715b4a62cfcbb2890147",
+  "study_id": "20261006_101137_376986",
+  "test_records": 401,
+  "test_subjects": 100,
+  "training_records": 3620,
+  "training_subjects": 900,
+  "trial_id": "lgbm__ppg_demo__001_114a2f4362"
+}

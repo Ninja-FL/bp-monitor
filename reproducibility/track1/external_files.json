@@ -1,0 +1,14 @@
+{
+  "Baseline.py": {
+    "sha256": "3cb24632e442e40628104cf981d69958192bb6d243d4e44da12eb8ca5c3e1c93",
+    "size_bytes": 6026
+  },
+  "Data_Loader.py": {
+    "sha256": "d29c705c715acf59dca2e0370cdb10e4c0c1fc78a8c7fc06d031a5ea7f5c1180",
+    "size_bytes": 11532
+  },
+  "Sample_Submission.csv": {
+    "sha256": "c04f2ce6c5160c5e38e6022b4e4b50ca3741e456c7972465ee9b1e8ee4486091",
+    "size_bytes": 10055
+  }
+}

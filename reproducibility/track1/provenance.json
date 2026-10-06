@@ -1,0 +1,23 @@
+{
+  "expected_inventory": {
+    "development_train_records": 2896,
+    "development_train_subjects": 720,
+    "development_validation_records": 724,
+    "development_validation_subjects": 180,
+    "test_records": 401,
+    "test_subjects": 100,
+    "train_records": 3620,
+    "train_subjects": 900
+  },
+  "feature_fingerprint": "843b0c19b5680d8786932e240bdd7b126496ba76914e305256b54c967961032e",
+  "file_sha256": {
+    "external_files.json": "ace810bf41447e1d901ce91bee2cfe0d83792b4a47b3a24401675074b5a445e6",
+    "feature_artifact.json": "ee5ff6c04c709d955f4f017c3d6454fe37fc9d4ad042a33dc8bd0371a10c34ae",
+    "input_manifest.json": "d58a3b3cd88ef2ea720e4bbb3bb64e8afdaa185438d7a1c148ca7b0bbd99a738",
+    "subject_holdout_80_20_seed42.json": "57a84f3927aee0e4c241b004d5d0c4a0204844b65714d0c1ee81b498560d267a"
+  },
+  "recorded_on": "2026-10-06",
+  "schema_version": 1,
+  "source_url": "https://www.kaggle.com/competitions/bhi-2026-data-challenge-competition-track1/data",
+  "split_canonical_sha256": "08b16823709b86cea95a0f4d0f6d7f7e73379c9e5da0755e8f5c0bda89a4cce4"
+}

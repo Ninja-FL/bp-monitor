@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+
+# Downloaded research data, labels, and derived feature caches remain local.
+/data/
+
+# Preserve historical baseline runs; new experiment results use /results/.
+/runs/
+/results/
+
+# Generated method reports may contain individual waveform examples.
+/reports/track1/
+
+# Local packaging and test artifacts.
+*.egg-info/
+/build/
+/dist/
+.pytest_cache/

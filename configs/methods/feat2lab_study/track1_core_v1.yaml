@@ -1,0 +1,12 @@
+study: track1_core_v1_holdout
+feature_cache: data/processed/track1/features/track1_core_v1/843b0c19b5680d8786932e240bdd7b126496ba76914e305256b54c967961032e
+sample_submission: data/bhi-2026-data-challenge-competition-track1/Sample_Submission.csv
+split_manifest: data/processed/track1/splits/subject_holdout_80_20_seed42.json
+seed: 42
+validation_subjects: 180
+feature_sets: [ppg, ppg_ecg, ppg_ecg_pat, ppg_ecg_pat_demo, all, demo, ppg_demo]
+models:
+  ridge: configs/methods/feat2lab_ridge/track1_core_v1.yaml
+  lgbm: configs/methods/feat2lab_lgbm/track1_core_v1.yaml
+  svr: configs/methods/feat2lab_svr/track1_core_v1.yaml
+final_refit: true

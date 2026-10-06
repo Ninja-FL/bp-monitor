@@ -1,0 +1,32 @@
+{
+  "classical_study_id": "20261006_101137_376986",
+  "export_version": 1,
+  "exported_files": {
+    "acceptance.json": "51f51da028fc389c331e34863c3690904b8933c2eea804dff441b158c58093fa",
+    "comparison.csv": "21f5ce08264e29b6055cbd2c5ecba666b418027859e0518e558386d272c6e0a2",
+    "epochs.csv": "0c733a8160cac45a05c5db2481476abc110d323841246dbd695c662d067823cc",
+    "learning_curves.png": "aa6ac0fea54de436425b5fe1343acda4f8f0eb9d6d8f69143bb8d54c9c5b19a6",
+    "report.md": "f3a96291ee42e64d5db0c4f149b5d9f10a72e0f1e6419c2f724fd7ab83df35ff",
+    "training_config.json": "89e6c154ed3488bb82f8e993faecd850e3f566056a7bea302de60064cd6e68b5",
+    "validation_metrics.json": "b707e7da8b890a738d2965fcc04a0762ee53d999fa931bcb2ce337084cf2a773"
+  },
+  "method": "cnn_bilstm",
+  "omitted": "Individual waveforms, per-record features, targets/predictions, trained models, detailed logs and raw competition inputs remain local.",
+  "origin_run_id": "20261006_114047_904409_holdout_seed42",
+  "purpose": "Curated aggregate evidence for Git; original local execution artifacts are unchanged.",
+  "recorded_source_sha256": {
+    "Baseline.py": "3cb24632e442e40628104cf981d69958192bb6d243d4e44da12eb8ca5c3e1c93",
+    "Data_Loader.py": "d29c705c715acf59dca2e0370cdb10e4c0c1fc78a8c7fc06d031a5ea7f5c1180",
+    "run_track1_baseline.py": "99cd6c106d241f4eba3cc6be7eeb3c7861c8ac4c4f831eec0ec511be6bb43ef1"
+  },
+  "recorded_split_sha256": "57a84f3927aee0e4c241b004d5d0c4a0204844b65714d0c1ee81b498560d267a",
+  "source_artifacts": {
+    "reports/track1/cnn_bilstm/20261006_114047_904409_holdout_seed42/comparison.csv": "21f5ce08264e29b6055cbd2c5ecba666b418027859e0518e558386d272c6e0a2",
+    "reports/track1/cnn_bilstm/20261006_114047_904409_holdout_seed42/learning_curves.png": "aa6ac0fea54de436425b5fe1343acda4f8f0eb9d6d8f69143bb8d54c9c5b19a6",
+    "reports/track1/cnn_bilstm/20261006_114047_904409_holdout_seed42/report.md": "d32b5de902b9c8c1f2e1f3d0f11b3ed6aa4556ddef46999205c71c48c9cb1a7e",
+    "results/track1/cnn_bilstm/20261006_114047_904409_holdout_seed42/acceptance.json": "61be42f460f3f00e03fd57d7317b7f4844dab091842fcd7f26fe7ddd8b076d36",
+    "results/track1/cnn_bilstm/20261006_114047_904409_holdout_seed42/config.json": "e995ce32825bae6f98aa807f224bb8571553e639d02522aea2cf8b8bdefc0577",
+    "results/track1/cnn_bilstm/20261006_114047_904409_holdout_seed42/epochs.csv": "0c733a8160cac45a05c5db2481476abc110d323841246dbd695c662d067823cc",
+    "results/track1/cnn_bilstm/20261006_114047_904409_holdout_seed42/validation_metrics.json": "b707e7da8b890a738d2965fcc04a0762ee53d999fa931bcb2ce337084cf2a773"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "batch_size": 16,
+  "bp_mean": [
+    75.80991022099448,
+    115.96944060773481
+  ],
+  "bp_std": [
+    9.20148554200815,
+    14.654575274727698
+  ],
+  "data_root": "data/bhi-2026-data-challenge-competition-track1",
+  "device": "cuda",
+  "epochs": 15,
+  "git_head": "97ee4973b548d2c76d14b72a60f6f0ca55326802",
+  "log_every": 50,
+  "loss": "SmoothL1Loss (equal target weights, beta=1)",
+  "lr": 0.001,
+  "metric": "0.6 * SBP_MAE + 0.4 * DBP_MAE (record weighted)",
+  "mode": "subject-held-out adapted baseline",
+  "no_progress": true,
+  "normalization": "training-subject targets only",
+  "num_workers": 4,
+  "optimizer": "Adam",
+  "parameters": 951724,
+  "reproducibility": "Seeded run; bitwise equality across hardware/software is not guaranteed",
+  "run_dir": "results/track1/cnn_bilstm/20261006_114047_904409_holdout_seed42",
+  "seed": 42,
+  "skip_predict": true,
+  "source_sha256": {
+    "Baseline.py": "3cb24632e442e40628104cf981d69958192bb6d243d4e44da12eb8ca5c3e1c93",
+    "Data_Loader.py": "d29c705c715acf59dca2e0370cdb10e4c0c1fc78a8c7fc06d031a5ea7f5c1180",
+    "run_track1_baseline.py": "99cd6c106d241f4eba3cc6be7eeb3c7861c8ac4c4f831eec0ec511be6bb43ef1"
+  },
+  "started_at": "2026-10-06T12:41:52+01:00",
+  "target_order": [
+    "DBP",
+    "SBP"
+  ],
+  "timezone": "Europe/London",
+  "train_records": 2896,
+  "train_subjects": 720,
+  "training_metrics": "Accumulated before each update, with dropout active; not held-out scores",
+  "val_fraction": 0.2,
+  "val_records": 724,
+  "val_subjects": 180
+}

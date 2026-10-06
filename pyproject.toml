@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bp-monitor"
+version = "0.1.0"
+description = "Reproducible BHI Track 1 signal features and blood-pressure experiments"
+readme = "docs/REPOSITORY_STRUCTURE.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.10",
+    "PyYAML>=6",
+    "tqdm>=4.65",
+    "matplotlib>=3.7",
+]
+
+[project.optional-dependencies]
+classical = [
+    "scikit-learn>=1.6,<2",
+    "lightgbm>=4,<5",
+    "joblib>=1.4",
+    "threadpoolctl>=3.5",
+]
+
+[tool.setuptools]
+license-files = ["THIRD_PARTY_NOTICES.md"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

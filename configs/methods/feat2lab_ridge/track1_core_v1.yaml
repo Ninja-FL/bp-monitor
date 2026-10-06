@@ -1,0 +1,6 @@
+model: ridge
+parameters:
+  fit_intercept: true
+  solver: cholesky
+grid:
+  alpha: [0.01, 0.1, 1, 10, 100, 1000, 10000]

@@ -1,0 +1,10 @@
+model: svr
+parameters:
+  kernel: rbf
+  tol: 0.001
+  cache_size: 512
+  max_iter: -1
+grid:
+  C: [1, 10, 100, 1000]
+  epsilon: [0.5, 2]
+  gamma_multiplier: [0.1, 0.3, 1]

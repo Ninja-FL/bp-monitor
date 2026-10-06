@@ -1,0 +1,42 @@
+feature_set: track1_core_v1
+schema_version: 1
+data_root: data/bhi-2026-data-challenge-competition-track1
+sampling_rates:
+  ppg_ecg_hz: 500
+  accel_hz: 100
+processing:
+  filter_order: 4
+  ppg_filter_hz: [0.5, 8.0]
+  ecg_detection_filter_hz: [5.0, 25.0]
+  ecg_refinement_filter_hz: [0.5, 40.0]
+  edge_seconds: 1.0
+  derivative_window_seconds: 0.051
+  derivative_polyorder: 3
+  peak_distance_seconds: 0.30
+  peak_prominence_fraction: 0.20
+  pulse_duration_seconds: [0.30, 2.00]
+  min_aggregate_values: 3
+  denominator_epsilon: 1.0e-12
+  notch_delay_seconds: 0.08
+  notch_max_phase: 0.90
+  notch_prominence: 0.02
+  notch_depth: 0.02
+  spectrum_window_seconds: 8.0
+  spectrum_overlap: 0.5
+  template_points: 100
+  qrs_average_seconds: 0.15
+  qrs_threshold_iqr: 0.5
+  ecg_refine_seconds: 0.10
+  rr_duration_seconds: [0.30, 2.00]
+  pat_range_seconds: [0.05, 0.60]
+execution:
+  seed: 42
+  workers: 4
+  progress: true
+  train_only: false
+  limit_train_subjects: null
+expected_inventory:
+  train_subjects: 900
+  train_records: 3620
+  test_subjects: 100
+  test_records: 401
