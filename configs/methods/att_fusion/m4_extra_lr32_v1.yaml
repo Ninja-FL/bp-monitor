@@ -1,0 +1,61 @@
+# Separate, user-authorized M4 exploration; the original M1/M4 recipe is unchanged.
+schema_version: 1
+method: att_fusion
+study: m4_extra_lr32_v1
+protocol: dev_plans/att_fusion/04b_lr_and_duration_protocol.md
+base_config: configs/methods/att_fusion/temporal_patch_v1.yaml
+prepared: results/track1/att_fusion/temporal_patch_v1/m2_20261015_prepared
+accepted_m4: results/track1/att_fusion/temporal_patch_v1/m4_20261015_gpu_recovered
+accepted_m4_manifest_sha256: b89adfc63bee865fdb24c186ac4594d591ff9e1b7dcfde10d40582f8c6ac5c02
+cuda_acceptance: docs/methods/att_fusion/m4_cuda_acceptance.json
+preservation_before: results/track1/att_fusion/m4_extra_lr32_v1/preservation_before.json
+variants: [matched_global_v1, temporal_patch_v1]
+seeds: [0, 1, 2]
+max_learning_rates: [0.002, 0.004, 0.008]
+epochs: 32
+batch_size: 64
+updates_per_epoch: 46
+updates_per_fit: 1472
+development_fits: 18
+optimizer: inherited_adamw
+scheduler: inherited_onecycle_shape_with_1472_total_steps_and_candidate_max_lr
+initialization: fresh_frozen_M3_model_from_declared_seed
+device: cuda:0
+precision: float32
+epoch_monitoring:
+  partitions: [train, validation]
+  prediction: inherited_deterministic_five_view_mean
+  metrics: [sbp_mae, dbp_mae, weighted_mae]
+  target_weights: [0.6, 0.4]
+  original_target_arithmetic: float64
+  model_and_rng_unchanged: true
+checkpoint:
+  primary: final_epoch_32
+  secondary: per_fit_best_validation_weighted_mae
+  minimum_improvement: 1.0e-9
+  tie: earliest_epoch
+  recovery: one_rolling_full_state_at_completed_epoch_boundaries
+  keep_all_epoch_model_files: false
+  save_all_epoch_predictions_and_metrics: true
+  early_stopping: false
+comparison:
+  primary: final_epoch_32_prediction_ensembles
+  secondary: ensemble_of_individually_selected_best_validation_checkpoints
+  seed_ensemble: float64_mean_predictions
+  bootstrap_draws: 10000
+  bootstrap_seed: 20261012
+  bootstrap_unit: validation_subject_with_all_recordings
+  bootstrap_weighting: recordings_with_sampled_subject_multiplicity
+  interval: pointwise_percentile_2.5_97.5_linear
+  contrasts: temporal_minus_global_at_each_rate_and_larger_rate_minus_0.002_within_each_architecture
+  selection_status: exploratory_development_selection
+  automatic_M5_recipe_selection: false
+exclusions:
+  cross_validation: true
+  additional_rate_search: true
+  architecture_changes: true
+  cls_only: true
+  blending: true
+  postprocessing: true
+  final_refit: true
+  test_prediction: true

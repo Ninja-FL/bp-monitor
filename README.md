@@ -9,8 +9,16 @@ The selected all-feature LightGBM has development-validation weighted MAE
 These scores use the same 724 validation recordings and support model selection;
 they are not competition-test scores. Tuning budgets and representations differ.
 
+The project also includes a pinned upstream hybrid reproduction, template-token
+and individual-beat fusion studies, and Mean Beats/LightGBM hybrid comparisons.
+Their development protocols, aggregate results and acceptance records are
+versioned alongside the original methods; full run artifacts remain local.
+
 - [Completed reports and aggregate tables](docs/results/track1/README.md)
 - [Download, verify, and reproduce](docs/REPRODUCIBILITY.md)
+- [Hybrid and attention-fusion reproduction and artifacts](docs/HYBRID_AND_ATTENTION_REPRODUCTION.md)
+- [Attention-fusion development guide and experiment records](dev_plans/att_fusion/README.md)
+- [Latest updated-LightGBM/Mean-Beats comparison](dev_plans/att_fusion/12_updated_gbm_mean_beats_results.md)
 - [Command reference](scripts/README.md)
 - [Repository organization](docs/REPOSITORY_STRUCTURE.md)
 - [Project context and experiment register](PROJECT_OVERVIEW.md)

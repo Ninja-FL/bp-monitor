@@ -1,0 +1,61 @@
+{
+  "backend": {
+    "cpu_threads": 4,
+    "cublas_workspace_config": ":4096:8",
+    "cuda_available": true,
+    "cuda_version": "12.8",
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true,
+    "cudnn_tf32": false,
+    "cudnn_version": 91900,
+    "deterministic_algorithms": true,
+    "device": "cuda:0",
+    "device_name": "NVIDIA GeForce RTX 4090",
+    "device_type": "cuda",
+    "matmul_tf32": false,
+    "mixed_precision": false,
+    "nondeterministic_operation": "error",
+    "precision": "float32",
+    "torch_version": "2.11.0+cu128"
+  },
+  "checks": {
+    "matched_global_v1": {
+      "checkpoint_file_count_each": 3,
+      "completed_training_only_fits": 3,
+      "exact_epoch_boundary_resume": true,
+      "final_and_best_saved_predictions_exact": true,
+      "initialization_matches_M4": true,
+      "intentional_interruption_after_epoch": 1,
+      "monitoring_on_off_identical_training": true,
+      "optimizer_updates": 12
+    },
+    "temporal_patch_v1": {
+      "checkpoint_file_count_each": 3,
+      "completed_training_only_fits": 3,
+      "exact_epoch_boundary_resume": true,
+      "final_and_best_saved_predictions_exact": true,
+      "initialization_matches_M4": true,
+      "intentional_interruption_after_epoch": 1,
+      "monitoring_on_off_identical_training": true,
+      "optimizer_updates": 12
+    }
+  },
+  "local_receipt": "results/track1/att_fusion/m4_extra_lr32_v1/cuda_preflight/verification.json",
+  "local_receipt_sha256": "9d4475f40aed502f220c1da706f92369e00ed6bf9fb7658132cec3a8eb08e162",
+  "prepared_manifest_sha256": "8f0a4b21c4486db41bf7be629f91b6d77105209aa205ff44e578d946b440e616",
+  "preprocessing_state_sha256": "d9d00edde7c0bca07723ad717519fc35d4b1023a564e92c1ba988f453a5b96a3",
+  "qa_final_scores_not_development_results": true,
+  "schema_version": 1,
+  "scope": "training_only_cuda_prerequisite",
+  "script_sha256": "d471c22447d0e656db55fae2e15ec7d57113f8778137e52a46c89a4a6d691be5",
+  "sources": {
+    "scripts/run_track1_att_fusion_exploration.py": "c67543ecb0cfba6aa5386d41604d04a9e5e26fd7b7192cd5832a2f7dee29eb32",
+    "src/bp_monitor_att_fusion/exploration.py": "257b7e0d720d91eeea77e3ef83d7f69276d193dce2144cbb822107d0ea83f3fe",
+    "src/bp_monitor_att_fusion/exploration_analysis.py": "445e049fd25bdcda34ed2a061a20b1faa5ac051c3752a48e168155d36f9946fb",
+    "src/bp_monitor_att_fusion/exploration_engine.py": "ad0d54b188221471f030b4deddc73abfa7e5e9889c9073187d6deac4735a43be"
+  },
+  "status": "passed",
+  "total_optimizer_updates": 24,
+  "total_training_only_fits": 6,
+  "validation_subjects_used_for_fitting_or_monitoring": false
+}

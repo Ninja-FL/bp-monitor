@@ -1,0 +1,403 @@
+{
+  "backend": {
+    "cpu_threads": 4,
+    "cublas_workspace_config": ":4096:8",
+    "cuda_available": true,
+    "cuda_version": "12.8",
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true,
+    "cudnn_tf32": false,
+    "cudnn_version": 91900,
+    "deterministic_algorithms": true,
+    "device": "cuda:0",
+    "device_name": "NVIDIA GeForce RTX 4090",
+    "device_type": "cuda",
+    "matmul_tf32": false,
+    "mixed_precision": false,
+    "nondeterministic_operation": "error",
+    "precision": "float32",
+    "torch_version": "2.11.0+cu128"
+  },
+  "created_utc": "2026-10-15T20:49:02.722887+00:00",
+  "execution": {
+    "CLS_only": false,
+    "actual_full_fits_across_attempts": 7,
+    "actual_full_optimizer_updates_across_attempts": 2576,
+    "additional_hyperparameter_search": false,
+    "blending": false,
+    "completed_development_fits": 6,
+    "cross_validation": false,
+    "epochs_per_fit": 8,
+    "final_refit": false,
+    "postprocessing": false,
+    "protocol_deviations": [],
+    "separate_cuda_smoke_fits": 4,
+    "separate_cuda_smoke_updates": 16,
+    "technical_fit_restarts": 1,
+    "technical_recovery": "Original global seed0 failed paired-input digest equality at step291; retained, then repeated from seed0 after three data-only replays. Other five fits reused unchanged. Root cause remains unknown.",
+    "test_prediction": false,
+    "total_development_updates": 2208,
+    "updates_per_fit": 368
+  },
+  "gpu_inventory": [
+    {
+      "driver_version": "580.178.04",
+      "index": 0,
+      "memory_total_mib": 24564,
+      "name": "NVIDIA GeForce RTX 4090"
+    }
+  ],
+  "local_artifacts": {
+    "data_only_replay": "results/track1/att_fusion/temporal_patch_v1/m4_20261015_pairing_data_replay",
+    "independent_verification": "results/track1/att_fusion/temporal_patch_v1/m4_20261015_gpu_recovered_independent_verify",
+    "pairing_failure": "results/track1/att_fusion/temporal_patch_v1/m4_20261015_pairing_failure.json",
+    "presentation": "reports/track1/att_fusion/temporal_patch_v1/m4_20261015_gpu_recovered",
+    "retained_first_attempt": "results/track1/att_fusion/temporal_patch_v1/m4_20261015_gpu",
+    "study": "results/track1/att_fusion/temporal_patch_v1/m4_20261015_gpu_recovered"
+  },
+  "metrics": {
+    "contrast": {
+      "bootstrap": {
+        "arithmetic": "float64 subject sums of paired record error differences divided by sampled recording count",
+        "draws": 10000,
+        "interval95": [
+          -0.10608353283303341,
+          0.11605232648975894
+        ],
+        "interval_method": "percentile_2.5_97.5_linear",
+        "replacement": true,
+        "rng": "numpy_default_rng",
+        "seed": 20261012,
+        "statistic": "recording_weighted_mae_difference_of_fixed_seed_ensembles",
+        "subject_order": "sorted_distinct_subject_ids",
+        "subjects_per_draw": 180,
+        "unit": "subject",
+        "weighting": "recordings_with_sampled_subject_multiplicity"
+      },
+      "decision": {
+        "automatic_additional_training": false,
+        "checks": {
+          "at_least_two_seed_improvements": true,
+          "lower_ci_above_positive_tolerance": false,
+          "neither_target_worsens": false,
+          "upper_ci_below_negative_tolerance": false
+        },
+        "default_comparator": "matched_global_v1",
+        "improving_seed_count": 2,
+        "outcome": "inconclusive",
+        "temporal_qualifies_for_separately_scoped_follow_up": false,
+        "tolerance": 1e-09
+      },
+      "direction": "temporal_patch_v1_minus_matched_global_v1",
+      "ensemble": {
+        "dbp_mae": -0.03536402454692755,
+        "sbp_mae": 0.031647690971462694,
+        "weighted_mae": 0.004843004764105707
+      },
+      "negative_favors": "temporal_patch_v1",
+      "per_seed": {
+        "0": {
+          "dbp_mae": 0.005473484650501348,
+          "sbp_mae": 0.11141754909115065,
+          "weighted_mae": 0.06903992331489128
+        },
+        "1": {
+          "dbp_mae": -0.14500710713929266,
+          "sbp_mae": -0.10162220738869365,
+          "weighted_mae": -0.1189761672889329
+        },
+        "2": {
+          "dbp_mae": -0.021962608421705276,
+          "sbp_mae": -0.030289771148513722,
+          "weighted_mae": -0.026958906057791054
+        }
+      }
+    },
+    "counts": {
+      "fits": 6,
+      "recordings": 724,
+      "seeds_per_variant": 3,
+      "subjects": 180,
+      "variants": 2
+    },
+    "historical": {
+      "metrics": {
+        "dbp_mae": 5.422430222864309,
+        "sbp_mae": 7.9772390081078965,
+        "weighted_mae": 6.955315494010462
+      },
+      "role": "raw_upstream_neural_context_only",
+      "selection_candidate": false
+    },
+    "limitations": [
+      "Development-selection evidence on a reused validation split; no independent-confirmation claim.",
+      "The subject bootstrap conditions on the six fitted models and does not incorporate training-seed uncertainty.",
+      "Seed differences are reported separately; no cross-validation or independent test evaluation is performed.",
+      "The numerical tie tolerance is not a clinically meaningful effect threshold.",
+      "A promising result permits consideration of a separately scoped study, not automatic promotion or additional fitting."
+    ],
+    "metric_definition": {
+      "arithmetic": "float64 predictions, arithmetic seed-mean predictions, then recording-level absolute errors",
+      "endpoint": "raw_recording_weighted_mae",
+      "postprocessing": "none",
+      "seed_metric_average_is_not_ensemble_metric": true,
+      "target_order": [
+        "sbp",
+        "dbp"
+      ],
+      "target_weights": [
+        0.6,
+        0.4
+      ],
+      "unit": "mmHg"
+    },
+    "schema_version": 1,
+    "stage": "development_selection",
+    "variants": {
+      "matched_global_v1": {
+        "ensemble": {
+          "dbp_mae": 5.516357894321394,
+          "sbp_mae": 7.979379868200036,
+          "weighted_mae": 6.99417107864858
+        },
+        "per_seed": {
+          "0": {
+            "dbp_mae": 5.545807511766971,
+            "sbp_mae": 8.007954276069093,
+            "weighted_mae": 7.023095570348244
+          },
+          "1": {
+            "dbp_mae": 5.667951594400143,
+            "sbp_mae": 8.12037027474925,
+            "weighted_mae": 7.139402802609607
+          },
+          "2": {
+            "dbp_mae": 5.553291415641321,
+            "sbp_mae": 8.06876418603718,
+            "weighted_mae": 7.0625750778788365
+          }
+        }
+      },
+      "temporal_patch_v1": {
+        "ensemble": {
+          "dbp_mae": 5.4809938697744665,
+          "sbp_mae": 8.011027559171499,
+          "weighted_mae": 6.9990140834126855
+        },
+        "per_seed": {
+          "0": {
+            "dbp_mae": 5.551280996417472,
+            "sbp_mae": 8.119371825160243,
+            "weighted_mae": 7.092135493663135
+          },
+          "1": {
+            "dbp_mae": 5.52294448726085,
+            "sbp_mae": 8.018748067360557,
+            "weighted_mae": 7.020426635320674
+          },
+          "2": {
+            "dbp_mae": 5.531328807219616,
+            "sbp_mae": 8.038474414888666,
+            "weighted_mae": 7.0356161718210455
+          }
+        }
+      }
+    }
+  },
+  "milestone": "M4",
+  "next_milestone": "M5: separately freeze CLS-only readout study before additional fitting",
+  "preservation": {
+    "all_file_hashes_unchanged": true,
+    "all_installed_versions_unchanged": true,
+    "before_manifest_sha256": "b045d3816bab618e889eb7fc534f189a43a5dad2a30e62ed35325e3cd7606cd2",
+    "installed_distributions": 63,
+    "protected_files": 4396,
+    "retained_failed_run_files": 100,
+    "retained_failed_run_unchanged": true
+  },
+  "provenance": {
+    "attention_fusion_test_log_sha256": "15ab399baeef52ea649957589951a3d83a3d63597f2e309cb13115f9f3d92d3a",
+    "cuda_acceptance_sha256": "6e74279ca861e4ab6bb5f66ec33b69fb5c94b0a339223f2e9cec4fb3ff3580c0",
+    "independent_verification_sha256": "343ced2a428541d4bbfd3c98421825d5b8318895a8c5d774f9b854b6979a9bc5",
+    "model_sources": {
+      "scripts/run_track1_att_fusion_models.py": "f4b1260b28746dc669c7d2bde3bde6dc71212dd98f3d41c25f46aa7d72666963",
+      "src/bp_monitor_att_fusion/engine.py": "5e846298f5582e0d68c9f60c7a387da4eaeb6c9162b52784e15e23dbf3d8cad2",
+      "src/bp_monitor_att_fusion/model_runs.py": "c6d8f63b21531328b6a64fbb8e82380d9ac89934c7de59678ecaa9e8ea69f177",
+      "src/bp_monitor_att_fusion/models.py": "0bca503b533c8ef8650f8fa7901afe4eeda2f0af1c926b2bed9f898c83e003e4"
+    },
+    "post_recovery_comparison_sha256": "566bbdaa5fc7f2bed2ecabbb2956a92880c1265cec40dc55073e953a95439012",
+    "prepared_identity": {
+      "adapter_sources": {
+        "scripts/run_track1_att_fusion.py": "ef6dadcfd041181453cae6286ede5a5dff54e85bbeb4570b48fef0a9b52e6bbf",
+        "src/bp_monitor_att_fusion/NOTICE.md": "ebee32ef6f07223a7543f1d939a56c459bf02049edc1745420efe5f37c7e7375",
+        "src/bp_monitor_att_fusion/__init__.py": "7a8a6089c1b6f786843a3499cc3588cad063126c2933fec05e1ea596df10d58f",
+        "src/bp_monitor_att_fusion/data.py": "b6f71941f65fb5e71b43e4dbb8e3fa7dc288b4d432c973a27f76632b52b00d24",
+        "src/bp_monitor_att_fusion/preparation.py": "907c47f28cc8dbe732f143a807c722b8911e01f47555cccfaaa2cc8c5c377ee8",
+        "src/bp_monitor_att_fusion/runtime.py": "859b150c002aa77811043f48c61ff5c0999ff5343eab9ddd9d4681b3f976c155",
+        "src/bp_monitor_att_fusion/sampling.py": "9d8d4206e6cb4ffb45c330ab19f96ae83b759375fcab38ec60469b3fa771fa98"
+      },
+      "config_sha256": "739b9947a6e62611ee5747a3c0a889c2940d35a7d4c62a787509c83b87fa7b88",
+      "inputs": {
+        "cache_ids_sha256": "f925afffe9d604a7c6316c62852afca4d5a1bdccbe103195a1648cb2545a546e",
+        "frozen_assignments_sha256": "364cd5068da8a06062b23980541b448b3b9c1f7c00ce334893919d7ac8a88595",
+        "parent_cache_fingerprint": "f746ab28e8401e7d538bb82906e7c9b96823f74d1fba91f52c5233b0379d5d72",
+        "parent_manifest_sha256": "00a2305228d80694d6ed019be1c1f03059e5a66a19370db404178e66ae4f6675",
+        "partition_ids_sha256": {
+          "train": "fb573d2c3f6f7f0da916106a8169562869279aa97fb869f8a0e175d91db5594f",
+          "validation": "6c24d5b7fd7dc78e8edff58c47562d0df0cf91bbffbcac5d7b03f9c1363db44e"
+        },
+        "split_manifest_sha256": "57a84f3927aee0e4c241b004d5d0c4a0204844b65714d0c1ee81b498560d267a",
+        "target_order": [
+          "sbp",
+          "dbp"
+        ],
+        "test_use": "inventory_integrity_only"
+      },
+      "kind": "att_fusion_m2_prepared_inputs",
+      "numerical_environment": {
+        "packages": {
+          "PyYAML": "6.0.3",
+          "joblib": "1.6.0",
+          "lightgbm": "4.7.0",
+          "numpy": "2.5.3",
+          "pandas": "3.0.6",
+          "pytorch-lightning": "2.6.6",
+          "scikit-learn": "1.9.1",
+          "scipy": "1.18.1",
+          "torch": "2.11.0+cu128"
+        },
+        "python": "3.13.15"
+      },
+      "parent_sources": {
+        "scripts/run_track1_hybrid.py": "8f35c8f713ee618c52db6ae909d984e1885d8029ca67974c19e1065ed7af89a0",
+        "src/bp_monitor_hybrid/__init__.py": "ff884a265c1f0d2b0c56347c0cddb8a2174bbce57e3bb486102d26246072e053",
+        "src/bp_monitor_hybrid/blending.py": "38ec745f31076ed3ee0133beb64f02514400bb1defdf875121f73ac8d79a7616",
+        "src/bp_monitor_hybrid/experiment.py": "a67a6a3373cfdbf7d9e8e3b0c70847696136104be927a2c61727af3064f0c026",
+        "src/bp_monitor_hybrid/extraction.py": "f7683555668290b38576caad75e2cb3f68a235ca198276877e773535fc015e6f",
+        "src/bp_monitor_hybrid/models.py": "f129bc4b11f8eb2200d3a2e1c2a390fe98eb34ade7f49a52c4a4240f43876799",
+        "src/bp_monitor_hybrid/runtime.py": "70fa803b760b0d7e99290b18b95501ea7a402ca29f5c02bc5e3e61fdd1f7569d",
+        "src/bp_monitor_hybrid/upstream/01_extract.py": "fe8fb01291236e637836a2b7ce7f41ed5777803e8d2c85ea1ac543a7c2b2c594",
+        "src/bp_monitor_hybrid/upstream/02_train_gbm.py": "d2fc899bf9a459a34b0a38c1f74c28680d4d5f96a92642cefad19866a2e6beba",
+        "src/bp_monitor_hybrid/upstream/03_train_fusion.py": "b7e11acee70892c69431053484b0a3f56c1124775293d48fbd68d00bede0c7f9",
+        "src/bp_monitor_hybrid/upstream/04_blend.py": "052b59480a1093ccd699dc87733b5634820c5c3bb197e3ba98f16e2be3ac31f5",
+        "src/bp_monitor_hybrid/upstream/NOTICE.md": "73a573b8ef7503c67c6b4d178183cb205a25e9f42fdae607656fd2cf623e2730",
+        "src/bp_monitor_hybrid/upstream/manifest.json": "1ebf7de2b949f682f733664e536b5f2c291d81a604728cdfeae5c2106b8d764b",
+        "src/bp_monitor_hybrid/upstream/t1_common.py": "da2b53287c974ce978bab631f77bec35bf642d3e75af66485d40039727eb5336"
+      },
+      "protocol_sha256": "030b2ed323985f313ca0f23d7c23b98f8ba51495238bf233ef77b5cc54aa9bc8",
+      "schema_version": 1
+    },
+    "prepared_manifest_sha256": "8f0a4b21c4486db41bf7be629f91b6d77105209aa205ff44e578d946b440e616",
+    "recovery_receipt_sha256": "6fe7a0a6285cbbdd554587b9f7c539b006b9de740517e035a48f1596a5722104",
+    "recovery_script_sha256": "a371fcb94ac7cd3d46dc07858964d81006489c1ad6ae315f403528b9aac37b4b",
+    "report_receipt_sha256": "cf1b6303b568057759701fdc9e8e8a7a8e1d71d62db782b570d81bdcb7f791fd",
+    "study_manifest_sha256": "b89adfc63bee865fdb24c186ac4594d591ff9e1b7dcfde10d40582f8c6ac5c02",
+    "study_sources": {
+      "scripts/run_track1_att_fusion_study.py": "5e5292185f52aedbb6d712078260245838862d99a785fcfd602b1573b355dabb",
+      "src/bp_monitor_att_fusion/comparison.py": "ce23e43a23666e04534960534755e7cf7693f8418c9689988a4340a92af02832",
+      "src/bp_monitor_att_fusion/study.py": "e8cd4e0991e0c6447baf7fcf19a14b750253585bac9d3dfd82a39f18c40d4d0e"
+    },
+    "verification_script_sha256": "746db2b65814086fb78018a05f8502e7f6c179e97212b4f60f548a35abd9c1ae"
+  },
+  "resources": {
+    "per_seed": {
+      "matched_global_v1/seed0": {
+        "checkpoint_bytes": 1734101,
+        "cpu_rss_scope": "process cumulative high-water mark, not per-fit allocation",
+        "peak_cuda_allocated_bytes_during_training": 132801536,
+        "process_cumulative_peak_cpu_rss_bytes": 2867843072,
+        "stage_wall_seconds_this_invocation": 22.13678443300887,
+        "trainable_parameters": 417218,
+        "training_elapsed_seconds": 8.01698024799407
+      },
+      "matched_global_v1/seed1": {
+        "checkpoint_bytes": 1734101,
+        "cpu_rss_scope": "process cumulative high-water mark, not per-fit allocation",
+        "peak_cuda_allocated_bytes_during_training": 134046720,
+        "process_cumulative_peak_cpu_rss_bytes": 2867974144,
+        "stage_wall_seconds_this_invocation": 22.01696319000621,
+        "trainable_parameters": 417218,
+        "training_elapsed_seconds": 7.826702446007403
+      },
+      "matched_global_v1/seed2": {
+        "checkpoint_bytes": 1734101,
+        "cpu_rss_scope": "process cumulative high-water mark, not per-fit allocation",
+        "peak_cuda_allocated_bytes_during_training": 134046720,
+        "process_cumulative_peak_cpu_rss_bytes": 2868256768,
+        "stage_wall_seconds_this_invocation": 21.9723404749966,
+        "trainable_parameters": 417218,
+        "training_elapsed_seconds": 7.830424482002854
+      },
+      "temporal_patch_v1/seed0": {
+        "checkpoint_bytes": 1734101,
+        "cpu_rss_scope": "process cumulative high-water mark, not per-fit allocation",
+        "peak_cuda_allocated_bytes_during_training": 163451392,
+        "process_cumulative_peak_cpu_rss_bytes": 2911199232,
+        "stage_wall_seconds_this_invocation": 22.251188942987937,
+        "trainable_parameters": 417218,
+        "training_elapsed_seconds": 7.98752937799145
+      },
+      "temporal_patch_v1/seed1": {
+        "checkpoint_bytes": 1734101,
+        "cpu_rss_scope": "process cumulative high-water mark, not per-fit allocation",
+        "peak_cuda_allocated_bytes_during_training": 163451392,
+        "process_cumulative_peak_cpu_rss_bytes": 2911375360,
+        "stage_wall_seconds_this_invocation": 22.23498019100225,
+        "trainable_parameters": 417218,
+        "training_elapsed_seconds": 7.969703504990321
+      },
+      "temporal_patch_v1/seed2": {
+        "checkpoint_bytes": 1734101,
+        "cpu_rss_scope": "process cumulative high-water mark, not per-fit allocation",
+        "peak_cuda_allocated_bytes_during_training": 163451392,
+        "process_cumulative_peak_cpu_rss_bytes": 2911375360,
+        "stage_wall_seconds_this_invocation": 22.140889310001512,
+        "trainable_parameters": 417218,
+        "training_elapsed_seconds": 7.892609938993701
+      }
+    },
+    "scope": "Training time and training CUDA allocation from M3 histories; CPU RSS is process cumulative."
+  },
+  "schema_version": 1,
+  "scope": "six fixed GPU development fits; raw validation comparison",
+  "status": "complete",
+  "tests": {
+    "attention_fusion": 148,
+    "failed": 0,
+    "original": 118,
+    "total_passed": 318,
+    "upstream_hybrid": 52
+  },
+  "verification": {
+    "float64_seed_prediction_means_exact": true,
+    "independent_metrics_and_bootstrap": {
+      "absolute_tolerance_mmhg": 1e-10,
+      "draws": 10000,
+      "maximum_numerical_difference_mmhg": 2.354713646290918e-14,
+      "method": "expand sampled subjects to original recording rows",
+      "relative_tolerance": 0,
+      "seed": 20261012
+    },
+    "model_validation_replay_exact": true,
+    "models_verified": 6,
+    "original_targets_and_frozen_ids_exact": true,
+    "paired_seed_initialization_and_data_exact": true,
+    "restarted_global_seed0_final_weights_and_predictions_equal_retained_original": true,
+    "technical_recovery": {
+      "additional_technical_fits": 1,
+      "excluded_seed": 0,
+      "excluded_variant": "matched_global_v1",
+      "original_artifacts_unchanged": true,
+      "original_files_verified": 100,
+      "recovery_receipt_sha256": "6fe7a0a6285cbbdd554587b9f7c539b006b9de740517e035a48f1596a5722104",
+      "retained_fits": 5,
+      "root_cause": "unresolved; original anomalous batch tensors unavailable",
+      "selected_fits": 6,
+      "three_canonical_replays_and_selected_seed0_data_exact": true,
+      "total_full_fits_including_excluded": 7,
+      "used": true
+    },
+    "verification_preprocessing_fit_blocked": true,
+    "verification_training_blocked": true
+  }
+}

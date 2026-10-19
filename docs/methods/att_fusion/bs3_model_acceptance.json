@@ -1,0 +1,148 @@
+{
+  "configuration_sha256": "375cb8901f38f5b771ef945621eb6ad0b9bae5463189d4b4b5f1d68b23d89dc8",
+  "cpu": {
+    "path": "results/track1/att_fusion/beat_sequence_v1/bs3_cpu_acceptance_v3/verification.json",
+    "sha256": "85a477adc1db2f8a945c0ffd4ae819badf83d69079374f45f7527b944f6c89af"
+  },
+  "created_utc": "2026-10-16T13:03:23.939423+00:00",
+  "cuda": {
+    "path": "results/track1/att_fusion/beat_sequence_v1/bs3_cuda_acceptance_v1/verification.json",
+    "sha256": "25b81dd6bef3d79ed9476fc582ba94b831d461241ce5049e2d29640b47d73c0e"
+  },
+  "cuda_backend": {
+    "cpu_threads": 4,
+    "cublas_workspace_config": ":4096:8",
+    "cuda_available": true,
+    "cuda_version": "12.8",
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true,
+    "cudnn_tf32": false,
+    "cudnn_version": 91900,
+    "deterministic_algorithms": true,
+    "device": "cuda:0",
+    "device_name": "NVIDIA GeForce RTX 4090",
+    "device_type": "cuda",
+    "matmul_tf32": false,
+    "mixed_precision": false,
+    "nondeterministic_operation": "error",
+    "precision": "float32",
+    "torch_version": "2.11.0+cu128"
+  },
+  "development_fits_executed": 0,
+  "evidence": {
+    "D030_review": {
+      "path": "results/track1/att_fusion/beat_sequence_v1/bs3_cpu_incident_v2/recovery_review.json",
+      "sha256": "f7c4ff3d45e95a5f31b1c3d29a8fe2f07d639b559452d46d5ca39a8fd75996fe"
+    },
+    "bs3_cpu_acceptance_observed_v3.json": {
+      "path": "results/track1/att_fusion/beat_sequence_v1/bs3_cpu_acceptance_observed_v3.json",
+      "sha256": "3b6b078bf52d9fc9b1892c4c0d55359ab22258edbcc1d440e3200d54746fb4e3"
+    },
+    "bs3_cpu_incident_v1/incident.json": {
+      "path": "results/track1/att_fusion/beat_sequence_v1/bs3_cpu_incident_v1/incident.json",
+      "sha256": "0624b497134fa8f60de450d4eae4b301d7fb702ae213d224b82d63adba63399a"
+    },
+    "bs3_cpu_incident_v2/incident.json": {
+      "path": "results/track1/att_fusion/beat_sequence_v1/bs3_cpu_incident_v2/incident.json",
+      "sha256": "91b80afc8eb4001e0f60acdc65a34f45589be74cf37209854450b776df56cb8b"
+    },
+    "bs3_cpu_independent_saved_audit.json": {
+      "path": "results/track1/att_fusion/beat_sequence_v1/bs3_cpu_independent_saved_audit.json",
+      "sha256": "01435a7d8999968907145315f4cafea53c642b8d2f5c917173b0cc4d43ac49d6"
+    },
+    "bs3_cuda_independent_saved_audit.json": {
+      "path": "results/track1/att_fusion/beat_sequence_v1/bs3_cuda_independent_saved_audit.json",
+      "sha256": "e122c30c95ac1f6c1eccb694a6f3ae74028cdcc4a8e052d23091c81ab7195be7"
+    },
+    "bs3_independent_saved_audit.json": {
+      "path": "results/track1/att_fusion/beat_sequence_v1/bs3_independent_saved_audit.json",
+      "sha256": "a129201ddd230e06fbbfa6816132a2711f37b99c35889ec270fc7a0ea8fb14c3"
+    },
+    "bs3_input_replay_diagnostic_v2.json": {
+      "path": "results/track1/att_fusion/beat_sequence_v1/bs3_input_replay_diagnostic_v2.json",
+      "sha256": "e1eb9ccebe96b07a628d6163f4829b9ad89567a1fd9b14f834a37db6ec34fd59"
+    },
+    "bs3_observer_recovery_independent_audit.json": {
+      "path": "results/track1/att_fusion/beat_sequence_v1/bs3_observer_recovery_independent_audit.json",
+      "sha256": "ad4e99c7f8f75b5862edfddc96ec73e2ced6f720948e7c32c15492225bd54676"
+    },
+    "bs3_saved_model_replay_independent_audit.json": {
+      "path": "results/track1/att_fusion/beat_sequence_v1/bs3_saved_model_replay_independent_audit.json",
+      "sha256": "4b4f1c45d7f60cb06ce0188e449116e72327d3fd9720d6e9735f2f33bd948e97"
+    },
+    "bs3_saved_model_replay_v1/verification.json": {
+      "path": "results/track1/att_fusion/beat_sequence_v1/bs3_saved_model_replay_v1/verification.json",
+      "sha256": "f006fb251ee601daf65fc9359328c101329a26212f11485c533ed5dcaf1e4a34"
+    }
+  },
+  "finalizer": {
+    "path": "results/track1/att_fusion/beat_sequence_v1/bs3_finalize_delivery.py",
+    "sha256": "d0e8d70df8730b1165495852fbe575317341265a091a39934a627e26fbeaeafe"
+  },
+  "limitations": [
+    "Two pre-fit CPU failures remain unexplained and are retained; passing executions do not exonerate them.",
+    "Acceptance does not establish general runtime or machine reliability.",
+    "No scientific validation comparison, BS4 fit, final refit or test prediction was performed."
+  ],
+  "milestone": "BS3",
+  "milestone_complete": true,
+  "prepared_manifest_sha256": "0f07adb5e0a03d6acaddd9b8e5fcc5782367507f0f75e7d088717e5fc4a8e3a2",
+  "preservation": {
+    "all_unchanged": true,
+    "before_sha256": "90bb9aa15d09c476990f200b34ee4d757c88f1d05feb565556aa671dc8d2791a",
+    "installed_distributions": 63,
+    "protected_files": 17396
+  },
+  "registered_QA_executions": 20,
+  "schema_version": 1,
+  "scope": "Recorded implementations and training-only CPU/CUDA correctness executions",
+  "source_freeze": {
+    "path": "results/track1/att_fusion/beat_sequence_v1/bs3_source_freeze.json",
+    "sha256": "94528148dbc6d6c504113ccc994e0af2bc40dfdc8c927a8558fa5a409efa44a4"
+  },
+  "sources": {
+    "scripts/run_track1_att_fusion_beat_models.py": "a9b88bdbd9c1264b377997fdea9e81c50fbb674cae74312b9d5dfed4541f4a0c",
+    "src/bp_monitor_att_fusion/beat_engine.py": "152cb2819e03f1faa5b580a9f4e13b51ce560224ad801a2b7a47c8c577ef5675",
+    "src/bp_monitor_att_fusion/beat_model_runs.py": "8b82022f229b5590dde8084f453d9783f790ad4321b1f50222726adee3c5da89",
+    "src/bp_monitor_att_fusion/beat_models.py": "6acdd66b473052f9dffa662b234b23f5498c7e38f822c28cc3f374f014b5ce51",
+    "src/bp_monitor_att_fusion/engine.py": "5e846298f5582e0d68c9f60c7a387da4eaeb6c9162b52784e15e23dbf3d8cad2",
+    "src/bp_monitor_att_fusion/models.py": "0bca503b533c8ef8650f8fa7901afe4eeda2f0af1c926b2bed9f898c83e003e4",
+    "src/bp_monitor_att_fusion/readout_engine.py": "8100c8f0526c38c0aa01999109adc2062b47c220a062bc910c5f51966938b403"
+  },
+  "status": "passed",
+  "technical_recovery": {
+    "CPU_invocations": 3,
+    "additional_real_model_optimizer_updates": 0,
+    "automatic_retries": false,
+    "decision": "D030",
+    "discarded_optimizer_updates": 0,
+    "pre_fit_failed_CPU_invocations": 2,
+    "underlying_cause_resolved": false
+  },
+  "test_predictions_generated": false,
+  "tests": {
+    "new_BS3_tests": 66,
+    "suites": {
+      "attention": {
+        "passed": 444,
+        "path": "results/track1/att_fusion/beat_sequence_v1/bs3_attention_tests.log",
+        "sha256": "c4a5639bba5980d019378272a1cfade93bd2a2e969e1196211aed92b6e807d24"
+      },
+      "hybrid": {
+        "passed": 52,
+        "path": "results/track1/att_fusion/beat_sequence_v1/bs3_hybrid_tests.log",
+        "sha256": "4c5735f7234e86ffe7ccd26c740778133da4c3e1280a006e4f569118fe865059"
+      },
+      "original": {
+        "passed": 118,
+        "path": "results/track1/att_fusion/beat_sequence_v1/bs3_original_tests.log",
+        "sha256": "e3ceb8be7ef6384473986e50999edbd6a9f88265afeee26db7d77eaa197d61b4"
+      }
+    },
+    "synthetic_unit_test_updates_are_separate_from_registered_real_model_QA": true,
+    "total_passed": 614
+  },
+  "total_optimizer_updates": 80,
+  "training_only": true,
+  "validation_performance_used": false
+}

@@ -1,0 +1,251 @@
+{
+  "M6_started": false,
+  "automatic_promotion": false,
+  "committed_optimizer_updates": 17664,
+  "created_utc": "2026-10-16T15:39:39.695718+00:00",
+  "discarded_successful_updates": 133,
+  "epochs_per_fit": 32,
+  "final_refit": false,
+  "finalizer": {
+    "path": "results/track1/att_fusion/beat_sequence_v1/bs4_finalize_delivery.py",
+    "sha256": "e98435dec6fc94af00aa198320f1716a65e4aa0d40f142b9b7bc7bd10e9782ca"
+  },
+  "fit_attempt_count": 18,
+  "identified_successful_optimizer_updates": 17797,
+  "independent_verification": {
+    "path": "results/track1/att_fusion/beat_sequence_v1/bs4_20261016_gpu_verification_v2/verification.json",
+    "sha256": "e27f0ab3e0f3739023385aed5c68f0d3adad3a8fc778b60f8a94079ea296e411"
+  },
+  "limitations": [
+    "Both primary outcomes are inconclusive, not demonstrations of equivalence or absence of useful beat information.",
+    "Validation results are exploratory development-selection evidence; best-validation results are secondary and selection-optimistic.",
+    "Six input interruptions and distinct input/artifact/copy integrity failures remain documented; exact-byte restorations do not establish a root cause or general runtime reliability.",
+    "Independent verification establishes only the recorded artifact, numerical and saved-model checks; it cannot prove the absence of undetected runtime corruption during fitting."
+  ],
+  "milestone": "BS4",
+  "milestone_complete": true,
+  "operational_supplement": {
+    "path": "results/track1/att_fusion/beat_sequence_v1/bs4_operational_supplement.json",
+    "sha256": "50b007c4a9d3ac9b0d8cd5ebf74e3fd3d144bb4bd481f07ce60b8e18c9bdfe86"
+  },
+  "preservation": {
+    "all_unchanged": true,
+    "installed_distributions": 63,
+    "protected_files": 17669,
+    "snapshot_sha256": "a821b41e91538eae01a0d1c80a90f38e69129fbba1c8eaa54914d5d46b2ef46f"
+  },
+  "preservation_after": {
+    "path": "results/track1/att_fusion/beat_sequence_v1/bs4_preservation_after.json",
+    "sha256": "381969efb18a4a4198007972a0b75a4a883cde3213c15eb83a36046e0e0c46af"
+  },
+  "primary_contrasts": {
+    "retention_B_minus_A": {
+      "automatic_promotion": false,
+      "bootstrap_array": "bootstrap/final/retention_B_minus_A.npy",
+      "checkpoint_policy": "final",
+      "classification": {
+        "automatic_promotion": false,
+        "improving_seeds": 0,
+        "neither_ensemble_target_worsens": false,
+        "outcome": "inconclusive",
+        "tolerance": 1e-09
+      },
+      "difference": {
+        "dbp_mae": 0.041789987469247336,
+        "sbp_mae": 0.12760095613877986,
+        "weighted_mae": 0.09327656867096668
+      },
+      "first": "mean_beat_embeddings",
+      "interval95": {
+        "dbp_mae": [
+          -0.06059776563557751,
+          0.1434120695380504
+        ],
+        "sbp_mae": [
+          -0.020342706865359796,
+          0.2765413649588729
+        ],
+        "weighted_mae": [
+          -0.015031924531338189,
+          0.20284761084539296
+        ]
+      },
+      "negative_favors": "mean_beat_embeddings",
+      "per_seed": {
+        "0": {
+          "dbp_mae": -0.03022642820579602,
+          "sbp_mae": 0.2740956195810238,
+          "weighted_mae": 0.15236680046629658
+        },
+        "1": {
+          "dbp_mae": 0.01260180499672181,
+          "sbp_mae": 0.03302588910687554,
+          "weighted_mae": 0.024856255462814225
+        },
+        "2": {
+          "dbp_mae": 0.15040001948235382,
+          "sbp_mae": 0.08868195338802387,
+          "weighted_mae": 0.11336917982575567
+        }
+      },
+      "role": "primary",
+      "second": "average_waveform"
+    },
+    "timing_D_minus_C": {
+      "automatic_promotion": false,
+      "bootstrap_array": "bootstrap/final/timing_D_minus_C.npy",
+      "checkpoint_policy": "final",
+      "classification": {
+        "automatic_promotion": false,
+        "improving_seeds": 1,
+        "neither_ensemble_target_worsens": true,
+        "outcome": "inconclusive",
+        "tolerance": 1e-09
+      },
+      "difference": {
+        "dbp_mae": -0.04426392578068583,
+        "sbp_mae": -0.034393300009025296,
+        "weighted_mae": -0.038341550317689155
+      },
+      "first": "timed_beat_attention",
+      "interval95": {
+        "dbp_mae": [
+          -0.1590645784118234,
+          0.06974367619725234
+        ],
+        "sbp_mae": [
+          -0.18074268146775194,
+          0.11142035543528554
+        ],
+        "weighted_mae": [
+          -0.14632512922719923,
+          0.06801316066682056
+        ]
+      },
+      "negative_favors": "timed_beat_attention",
+      "per_seed": {
+        "0": {
+          "dbp_mae": -0.051810417386049856,
+          "sbp_mae": 0.09754725714414825,
+          "weighted_mae": 0.03780418733206847
+        },
+        "1": {
+          "dbp_mae": -0.042418184859976726,
+          "sbp_mae": 0.07418603001378621,
+          "weighted_mae": 0.027544344064281745
+        },
+        "2": {
+          "dbp_mae": -0.050778678767589014,
+          "sbp_mae": -0.20458753596353318,
+          "weighted_mae": -0.14306399308515516
+        }
+      },
+      "role": "primary",
+      "second": "unordered_beat_attention"
+    }
+  },
+  "primary_outcomes": {
+    "retention_B_minus_A": {
+      "automatic_promotion": false,
+      "improving_seeds": 0,
+      "neither_ensemble_target_worsens": false,
+      "outcome": "inconclusive",
+      "tolerance": 1e-09
+    },
+    "timing_D_minus_C": {
+      "automatic_promotion": false,
+      "improving_seeds": 1,
+      "neither_ensemble_target_worsens": true,
+      "outcome": "inconclusive",
+      "tolerance": 1e-09
+    }
+  },
+  "replay_partitions": [
+    "train",
+    "validation"
+  ],
+  "report_manifest": {
+    "path": "reports/track1/att_fusion/beat_sequence_v1/bs4_20261016_gpu_v1/manifest.json",
+    "sha256": "232f46cec65b6daa08b5d1ad54244395419f4115de2a21754800b265cfb360b6"
+  },
+  "reporting_verification_source_freeze": {
+    "path": "results/track1/att_fusion/beat_sequence_v1/bs4_reporting_verification_source_freeze_v4.json",
+    "sha256": "bbc075d46039d697021893f28ebe0f245186820c8cee3fe9ac4ecb9088a2ff74"
+  },
+  "retained_verification_failures": [
+    {
+      "message": "\"['male', 'bmi', 'med_his_yes', 'med_today_yes', 'med_type_num'] not in index\"",
+      "optimizer_updates": 0,
+      "path": "results/track1/att_fusion/beat_sequence_v1/bs4_20261016_gpu_verification_v1/failure.json",
+      "sha256": "94e28c63681dccfbd85af01e44ffdab29420182463a1eaae9e8206ac5fef31c8"
+    }
+  ],
+  "runtime_cause_resolved": false,
+  "saved_models_replayed": 24,
+  "schema_version": 1,
+  "scientific_fit_count": 12,
+  "scope": "Recorded four-arm individual-beat development experiment on the frozen 720/180 subject split",
+  "sha256": "857e831a379818ed666262e2f81b7f30d310736f1de0984e013f44787188614f",
+  "status": "passed",
+  "study_manifest": {
+    "path": "results/track1/att_fusion/beat_sequence_v1/bs4_20261016_gpu_v1/study_manifest.json",
+    "sha256": "56aeeabef86a361e535a6e14b222c64946d90d588cc56fd2974072366365423d"
+  },
+  "test_predictions_generated": false,
+  "tests": {
+    "logs": {
+      "bs4_attention_tests_v4.log": {
+        "passed": 499,
+        "path": "results/track1/att_fusion/beat_sequence_v1/bs4_attention_tests_v4.log",
+        "sha256": "5de2a3564c6f2d1831d19671d985fe572c7f5560e520d02907beb42d7159f04c"
+      },
+      "bs4_hybrid_tests.log": {
+        "passed": 52,
+        "path": "results/track1/att_fusion/beat_sequence_v1/bs4_hybrid_tests.log",
+        "sha256": "0b9e39bc535e0b8ed3bda495208b48806a209d091cd9c54789e1c843ded0d7ef"
+      },
+      "bs4_original_tests.log": {
+        "passed": 118,
+        "path": "results/track1/att_fusion/beat_sequence_v1/bs4_original_tests.log",
+        "sha256": "fd79361fa82df264e4f03e1c9441b6a54598fc6f0278566510c63ae43efbcbbc"
+      }
+    },
+    "total_passed": 669
+  },
+  "training_source_freeze": {
+    "path": "results/track1/att_fusion/beat_sequence_v1/bs4_training_source_freeze.json",
+    "sha256": "0f5a96f82dbeb0ef17c8f1e07aab3f30a74b5030c7a02566683b2a564e81822b"
+  },
+  "unknown_discarded_update_counts": 0,
+  "visual_qa": {
+    "figures": [
+      {
+        "path": "reports/track1/att_fusion/beat_sequence_v1/bs4_20261016_gpu_v1/weighted_learning_curves.png",
+        "sha256": "fa143dbeab6182bb49c34ecabb7e6ef5c017dda270d94f670f0a28851b594604"
+      },
+      {
+        "path": "reports/track1/att_fusion/beat_sequence_v1/bs4_20261016_gpu_v1/target_learning_curves.png",
+        "sha256": "253e985d4d7587501dfafafef3afbf8871da327785ab397b7137930a85cf79c8"
+      },
+      {
+        "path": "reports/track1/att_fusion/beat_sequence_v1/bs4_20261016_gpu_v1/optimization_curves.png",
+        "sha256": "eaf972c7bcf31d60df62d9948aa5a7cd063ed234b5bc05c370c1b2a89965a175"
+      },
+      {
+        "path": "reports/track1/att_fusion/beat_sequence_v1/bs4_20261016_gpu_v1/learning_rates.png",
+        "sha256": "63524a1a64e40b2b16d8c165984b12123118e35f374e28be1b2fb8b21b1925de"
+      },
+      {
+        "path": "reports/track1/att_fusion/beat_sequence_v1/bs4_20261016_gpu_v1/checkpoint_comparison.png",
+        "sha256": "95152a9f943d6fd45f8e845ebd7596e838d51b65ff6fcf5daf18d86ba06ed00e"
+      },
+      {
+        "path": "reports/track1/att_fusion/beat_sequence_v1/bs4_20261016_gpu_v1/contrasts.png",
+        "sha256": "f1645b4e2562a9091c4a7f4ff0262638f14441dd04302e847fec565752d2f4aa"
+      }
+    ],
+    "issues_found": [],
+    "method": "Independent visual inspection of all six PNGs using view_image",
+    "passed": true
+  }
+}

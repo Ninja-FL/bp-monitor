@@ -1,0 +1,191 @@
+{
+  "competition_test_prepared": false,
+  "competition_test_use": "inventory_integrity_only",
+  "completed_output_overwrite_refused": {
+    "prepare": true,
+    "verify": true
+  },
+  "counts": {
+    "test_inventory": {
+      "recordings": 401,
+      "subjects": 100
+    },
+    "train": {
+      "extraction_failures": 0,
+      "recordings": 2896,
+      "subjects": 720,
+      "unusable_r": 86
+    },
+    "validation": {
+      "recordings": 724,
+      "subjects": 180
+    }
+  },
+  "created_utc": "2026-10-15T16:04:33.455037+00:00",
+  "identical_sampling_replay": true,
+  "limitations": [
+    "No encoders, attention module or regression model were implemented or trained.",
+    "Validation arrays were checked for correctness; no prediction scores were calculated.",
+    "Signal availability follows upstream ecg_ok; zero acceleration is not a missingness classifier."
+  ],
+  "local_artifacts": {
+    "acceptance": "results/track1/att_fusion/temporal_patch_v1/m2_20261015_accepted",
+    "prepared": "results/track1/att_fusion/temporal_patch_v1/m2_20261015_prepared",
+    "verification": "results/track1/att_fusion/temporal_patch_v1/m2_20261015_verify"
+  },
+  "m1_training_statistics_parity": {
+    "exact": true,
+    "m1_statistics_sha256": "db7791d1836523f1cacee5384ab0e5044b6f75a001e995df9313170cb39ad703"
+  },
+  "milestone": "M2",
+  "model_selection_performed": false,
+  "paired_inference_views": {
+    "train": {
+      "exact_pair_reassembly": true,
+      "fixed_views_checked": 5,
+      "rows_per_view": 2896
+    },
+    "validation": {
+      "exact_pair_reassembly": true,
+      "fixed_views_checked": 5,
+      "rows_per_view": 724
+    }
+  },
+  "preservation": {
+    "all_file_hashes_unchanged": true,
+    "all_installed_versions_unchanged": true,
+    "before_manifest_sha256": "6ec397f4792bda7f6f00d63c77f0b243ca18c275143f7beac4b33cf4c6e7fb75",
+    "installed_distribution_count": 63,
+    "protected_file_count": 4286,
+    "source_tree_metadata_excluded_from_installed_comparison": [
+      "bp-monitor"
+    ]
+  },
+  "provenance": {
+    "acceptance_script_sha256": "fd7bbdd438b6b1b78c2257b741d1cab4939ad755f24e038519852beb40b87503",
+    "adapter_sources": {
+      "scripts/run_track1_att_fusion.py": "ef6dadcfd041181453cae6286ede5a5dff54e85bbeb4570b48fef0a9b52e6bbf",
+      "src/bp_monitor_att_fusion/NOTICE.md": "ebee32ef6f07223a7543f1d939a56c459bf02049edc1745420efe5f37c7e7375",
+      "src/bp_monitor_att_fusion/__init__.py": "7a8a6089c1b6f786843a3499cc3588cad063126c2933fec05e1ea596df10d58f",
+      "src/bp_monitor_att_fusion/data.py": "b6f71941f65fb5e71b43e4dbb8e3fa7dc288b4d432c973a27f76632b52b00d24",
+      "src/bp_monitor_att_fusion/preparation.py": "907c47f28cc8dbe732f143a807c722b8911e01f47555cccfaaa2cc8c5c377ee8",
+      "src/bp_monitor_att_fusion/runtime.py": "859b150c002aa77811043f48c61ff5c0999ff5343eab9ddd9d4681b3f976c155",
+      "src/bp_monitor_att_fusion/sampling.py": "9d8d4206e6cb4ffb45c330ab19f96ae83b759375fcab38ec60469b3fa771fa98"
+    },
+    "bundle_manifest_sha256": "8f0a4b21c4486db41bf7be629f91b6d77105209aa205ff44e578d946b440e616",
+    "inputs": {
+      "cache_ids_sha256": "f925afffe9d604a7c6316c62852afca4d5a1bdccbe103195a1648cb2545a546e",
+      "frozen_assignments_sha256": "364cd5068da8a06062b23980541b448b3b9c1f7c00ce334893919d7ac8a88595",
+      "parent_cache_fingerprint": "f746ab28e8401e7d538bb82906e7c9b96823f74d1fba91f52c5233b0379d5d72",
+      "parent_manifest_sha256": "00a2305228d80694d6ed019be1c1f03059e5a66a19370db404178e66ae4f6675",
+      "partition_ids_sha256": {
+        "train": "fb573d2c3f6f7f0da916106a8169562869279aa97fb869f8a0e175d91db5594f",
+        "validation": "6c24d5b7fd7dc78e8edff58c47562d0df0cf91bbffbcac5d7b03f9c1363db44e"
+      },
+      "split_manifest_sha256": "57a84f3927aee0e4c241b004d5d0c4a0204844b65714d0c1ee81b498560d267a",
+      "target_order": [
+        "sbp",
+        "dbp"
+      ],
+      "test_use": "inventory_integrity_only"
+    },
+    "numerical_environment": {
+      "packages": {
+        "PyYAML": "6.0.3",
+        "joblib": "1.6.0",
+        "lightgbm": "4.7.0",
+        "numpy": "2.5.3",
+        "pandas": "3.0.6",
+        "pytorch-lightning": "2.6.6",
+        "scikit-learn": "1.9.1",
+        "scipy": "1.18.1",
+        "torch": "2.11.0+cu128"
+      },
+      "python": "3.13.15"
+    },
+    "preprocessing_state_sha256": "d9d00edde7c0bca07723ad717519fc35d4b1023a564e92c1ba988f453a5b96a3",
+    "verification_receipt_sha256": "918dd9e453787340984764e1656722d4bbdc4660d4c7df2c369bf2da841b0e25"
+  },
+  "relocation": {
+    "cache_files_linked": 2006,
+    "config_and_split_copied": true,
+    "full_input_validation": true,
+    "prepared_arrays_and_provenance_exact": true,
+    "raw_files_linked": 1003,
+    "temporary_links_removed": true
+  },
+  "saved_preprocessing_replay": {
+    "completed_stage_resume_exact": true,
+    "exact": true,
+    "existing_prepared_bundle_reused": true,
+    "refitting_blocked_by_test": true
+  },
+  "schema_version": 1,
+  "status": "passed",
+  "training_epoch_dry_runs": [
+    {
+      "augmented_epoch_sha256": "42bab3d9dd97b4f168aa5dc5c216148af1a8b5a7dde2a311ceb0b2545dc8b080",
+      "batches": 46,
+      "generator_state_sha256": "ca7043ad087b03986fad85b123ed93b9274fb6d68128e8cecac57ca804119744",
+      "last_batch": 16,
+      "rows": 2896,
+      "seed": 0
+    },
+    {
+      "augmented_epoch_sha256": "2baa78b63e3a2b7a152edc1b518d754a5596c3cb27ad8fbc9fa43d231d3e6f35",
+      "batches": 46,
+      "generator_state_sha256": "f3dfdd183762f8ce2dbd59f32036d860f87ab68cdae45bd42835f17e8a4bb31e",
+      "last_batch": 16,
+      "rows": 2896,
+      "seed": 1
+    },
+    {
+      "augmented_epoch_sha256": "d651fb29aaee6fdd30f30ee26413a6b5be25557758c669055d520fc637b650ac",
+      "batches": 46,
+      "generator_state_sha256": "574b6a319be5cb015e8378c62272879af59b9513259f43e93031a5d25127885a",
+      "last_batch": 16,
+      "rows": 2896,
+      "seed": 2
+    }
+  ],
+  "training_input_availability": {
+    "unavailable_pair": 86,
+    "zero_acc_with_usable_r": 12
+  },
+  "training_performed": false,
+  "upstream_preprocessing_parity": {
+    "partitions": {
+      "train": {
+        "all_arrays_exact": true,
+        "array_fields": [
+          "acc",
+          "acc_sc",
+          "ecg",
+          "ecg_ok",
+          "ppg",
+          "tab",
+          "y"
+        ],
+        "max_absolute_difference": 0.0,
+        "rows": 2896
+      },
+      "validation": {
+        "all_arrays_exact": true,
+        "array_fields": [
+          "acc",
+          "acc_sc",
+          "ecg",
+          "ecg_ok",
+          "ppg",
+          "tab",
+          "y"
+        ],
+        "max_absolute_difference": 0.0,
+        "rows": 724
+      }
+    },
+    "reference": "unchanged bp_monitor_hybrid.models preprocessing",
+    "training_statistics_exact": true,
+    "training_target_transform_exact": true
+  }
+}

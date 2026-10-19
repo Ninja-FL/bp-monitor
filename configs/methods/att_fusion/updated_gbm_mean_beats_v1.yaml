@@ -1,0 +1,126 @@
+schema_version: 1
+method: updated_gbm_mean_beats_v1
+upstream_commit: 7b19de2d7416fbb5b92e6c7b49d3d4821b264049
+upstream_root: /home/hshi/Documents/MyRepos/Hybrid-model-BP/best_submission_LB0.10650_20261016
+protocol:
+  path: dev_plans/att_fusion/11_updated_gbm_mean_beats.md
+  sha256: 77d805d6c6774cfbec0d1e85791e393b875ecc373082ad60ca97d61ccaa9e9ed
+preservation_before:
+  path: results/track1/att_fusion/updated_gbm_mean_beats_v1/preservation_before.json
+  sha256: e9e62bf7a2eb35c847493b8a4041faf19d2521a52203701abe6bfe85ce9640c4
+frozen_inputs:
+  upstream_features:
+    path: /home/hshi/Documents/MyRepos/Hybrid-model-BP/best_submission_LB0.10650_20261016/cache/features.csv
+    sha256: 4f70feff44e7fcae07448c5b4599dc059b734471a4250b9534f7e47b434e94cd
+  upstream_split:
+    path: /home/hshi/Documents/MyRepos/Hybrid-model-BP/best_submission_LB0.10650_20261016/splits/subject_holdout_80_20_seed42.json
+    sha256: 36fe4fd2a479ca40db68715bb8fb6f2bf867361b708ed9f233a3be265f3c5d72
+  updated_gbm_validation:
+    path: /home/hshi/Documents/MyRepos/Hybrid-model-BP/best_submission_LB0.10650_20261016/preds/gbm_val.npy
+    sha256: 003de3e241b4b2e31d09aaab467eaaeee688d70eee986e56e138ed81e3cab923
+  updated_gbm_test:
+    path: /home/hshi/Documents/MyRepos/Hybrid-model-BP/best_submission_LB0.10650_20261016/preds/gbm_test.npy
+    sha256: ede9cbdc6a512a56f429ef434e27a78b145a1244c97f6df3cd9d7d6cd6343f51
+  updated_fusion_validation:
+    path: /home/hshi/Documents/MyRepos/Hybrid-model-BP/best_submission_LB0.10650_20261016/preds/fusion_val.npy
+    sha256: d80dbb185919a1ae9f33bcfba87d6d128dae212d782d1d9d753bea9b688b857e
+  updated_fusion_test:
+    path: /home/hshi/Documents/MyRepos/Hybrid-model-BP/best_submission_LB0.10650_20261016/preds/fusion_test.npy
+    sha256: 3ece65bcd4067341161a551a80ff3f72dacb8b2587804ae7a1c153b5d2f9ae68
+  sample_submission:
+    path: /home/hshi/Documents/MyRepos/Hybrid-model-BP/best_submission_LB0.10650_20261016/Sample_Submission.csv
+    sha256: c04f2ce6c5160c5e38e6022b4e4b50ca3741e456c7972465ee9b1e8ee4486091
+  upstream_standard_csv:
+    path: /home/hshi/Documents/MyRepos/Hybrid-model-BP/best_submission_LB0.10650_20261016/submitted/sub_blend.csv
+    sha256: 555bdde400f8d5c8361dcf0339a83ccc28f04b133e348e3e440902c3ced2ead2
+  upstream_high13_csv:
+    path: /home/hshi/Documents/MyRepos/Hybrid-model-BP/best_submission_LB0.10650_20261016/submitted/sub_blend_aami.csv
+    sha256: c1538b527a95e41713c3eb57c281a25166b3673445195e3fe94c3f80dff5290b
+  upstream_high17_csv:
+    path: /home/hshi/Documents/MyRepos/Hybrid-model-BP/best_submission_LB0.10650_20261016/submitted/sub_blend_stretch_k1_7.csv
+    sha256: 11444d8c3f047550e080dff9238a0304c264f2c41a7b8cc660d67d2729930bc9
+  upstream_checksums:
+    path: /home/hshi/Documents/MyRepos/Hybrid-model-BP/best_submission_LB0.10650_20261016/checksums.md5
+    sha256: 0699b7f657c28130c36e4072a8eb734b14f930315c2a055ae4df45c5a62d49f2
+  project_split:
+    path: reproducibility/track1/subject_holdout_80_20_seed42.json
+    sha256: 57a84f3927aee0e4c241b004d5d0c4a0204844b65714d0c1ee81b498560d267a
+  historical_inputs:
+    path: results/track1/att_fusion/m6_mean_beat_hybrid_v1/20261016_saved_predictions/inputs.npz
+    sha256: 2f8c3a5a4423c1b3a0cd208e46743125b015ce2fcf209a0e6660393b9c3b46c8
+  historical_manifest:
+    path: results/track1/att_fusion/m6_mean_beat_hybrid_v1/20261016_saved_predictions/manifest.json
+    sha256: f42712a3d9c34b4fcd33a4f9acf30161115cab4bc74ecc517c38e93008f57425
+  historical_provenance:
+    path: results/track1/att_fusion/m6_mean_beat_hybrid_v1/20261016_saved_predictions/provenance.json
+    sha256: 807cded3fcdfccc02da4e4c6ed7918049c2eecaa1aa6be264eb8973fd640b7ee
+  historical_acceptance:
+    path: docs/methods/att_fusion/m6_mean_beat_hybrid_v1.results.json
+    sha256: d7c822b95abfd477a407ea1362b95a20c8e8dbb321a6c82fab7ed95497811275
+  mean_final_predictions:
+    path: results/track1/att_fusion/m6_mean_beat_final_v2/20261016_full_refit_r2/final/test_predictions.npz
+    sha256: 79a1595b1e7dca8be0e5e7982f5a92f56e26e711caba1892b6530b668c4f83e3
+  mean_final_complete:
+    path: results/track1/att_fusion/m6_mean_beat_final_v2/20261016_full_refit_r2/complete.json
+    sha256: 00c2a4e397e9b0ba1ce346ba1c9f285e682235d6cc6cf75c2cc88e51cf68a731
+  mean_final_bundle:
+    path: results/track1/att_fusion/m6_mean_beat_final_v2/20261016_full_refit_r2/final/bundle.json
+    sha256: 16f696a3424ca5f458f9a7239c1f0b3a8b176920e492a951b364c4c96888d9ec
+  mean_final_verification:
+    path: results/track1/att_fusion/m6_mean_beat_final_v2/20261016_full_refit_r2_verification/verification.json
+    sha256: 3f4a27fe98427e63fa1274b797dee4a876c0eaf52d314dfc1b037a6a4952d744
+  mean_final_acceptance:
+    path: docs/methods/att_fusion/m6_mean_beat_final_v2.results.json
+    sha256: ac40baf6f15738923f2b3c403e2f0f1e4703cd923f01ef6bc82e4487a3f4c8b8
+  upstream_source_00_check_split:
+    path: /home/hshi/Documents/MyRepos/Hybrid-model-BP/best_submission_LB0.10650_20261016/00_check_split.py
+    sha256: 4b522e0e49cc14e33ca75dd38130f5fa736593104cc6791f29b28b75b36a812f
+  upstream_source_01_extract:
+    path: /home/hshi/Documents/MyRepos/Hybrid-model-BP/best_submission_LB0.10650_20261016/01_extract.py
+    sha256: a2f5e9aed0e362956bd56400e1d37f137afe44062324d61eb99c6ba162ea1565
+  upstream_source_02_train_gbm:
+    path: /home/hshi/Documents/MyRepos/Hybrid-model-BP/best_submission_LB0.10650_20261016/02_train_gbm.py
+    sha256: 38eb461a356a5642241b06a79096d61094e3b460fa72b57f3f352601f149362d
+  upstream_source_03_train_fusion:
+    path: /home/hshi/Documents/MyRepos/Hybrid-model-BP/best_submission_LB0.10650_20261016/03_train_fusion.py
+    sha256: b6a4b456b74193c0872d60d5d9be410e7cced9f1f09c3fe854600ab99070ce6a
+  upstream_source_04_blend:
+    path: /home/hshi/Documents/MyRepos/Hybrid-model-BP/best_submission_LB0.10650_20261016/04_blend.py
+    sha256: 07b5c083fb8dd18ecb0b2f19c8a7505efa904d29cd2d06f31ce8f2160df2907d
+  upstream_source_08_stretch:
+    path: /home/hshi/Documents/MyRepos/Hybrid-model-BP/best_submission_LB0.10650_20261016/08_stretch.py
+    sha256: aad30a44a4130782c71d75cff0de6cc5de9fb023fd17eddecc079b7920aafe69
+  upstream_source_Data_Loader:
+    path: /home/hshi/Documents/MyRepos/Hybrid-model-BP/best_submission_LB0.10650_20261016/Data_Loader.py
+    sha256: d29c705c715acf59dca2e0370cdb10e4c0c1fc78a8c7fc06d031a5ea7f5c1180
+  upstream_source_compare_to_submitted:
+    path: /home/hshi/Documents/MyRepos/Hybrid-model-BP/best_submission_LB0.10650_20261016/compare_to_submitted.py
+    sha256: 605235578fd78f36822670be0a1902b02742da8f2498271e9d2934abd5db2035
+  upstream_source_t1_common:
+    path: /home/hshi/Documents/MyRepos/Hybrid-model-BP/best_submission_LB0.10650_20261016/t1_common.py
+    sha256: e5641a84bcf128c083037d71342e473e0fe73cf75500cead9341ffa0fe83cc2f
+  upstream_README:
+    path: /home/hshi/Documents/MyRepos/Hybrid-model-BP/best_submission_LB0.10650_20261016/README.md
+    sha256: c43c7558b0ffb73f476f318f649f903633d104d3d168b24bfc9e580bc5b8b1cd
+  upstream_requirements:
+    path: /home/hshi/Documents/MyRepos/Hybrid-model-BP/best_submission_LB0.10650_20261016/requirements.txt
+    sha256: 5d83259d5fb789c68d29ee1ed10ad0d7fc3c69cda49e95087c2ed1b760c579cb
+settings:
+  weights:
+  - 0.0
+  - 0.1
+  - 0.2
+  - 0.3
+  - 0.4
+  - 0.5
+  - 0.6
+  - 0.7
+  - 0.8
+  - 0.9
+  - 1.0
+  tie_tolerance: 1.0e-09
+  bootstrap_iterations: 10000
+  bootstrap_seed: 20261019
+  high_bp_factors:
+  - 1.3
+  - 1.7

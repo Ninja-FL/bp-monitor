@@ -1,0 +1,268 @@
+# BS1 scientific specification. BS2 cache and BS3 models are separate deliveries.
+schema_version: 1
+method: att_fusion
+study: beat_sequence_v1
+protocol_date: '2026-10-16'
+status: frozen
+protocol: dev_plans/att_fusion/beat_sequence_v1/01_input_audit_and_protocol.md
+upstream_commit: f6b0c58c47bd7a958dab013472b2908128d65020
+data_root: data/bhi-2026-data-challenge-competition-track1
+parent_config: configs/methods/att_fusion/temporal_patch_v1.yaml
+parent_cache: data/processed/track1/hybrid_upstream/f746ab28e8401e7d538bb82906e7c9b96823f74d1fba91f52c5233b0379d5d72
+parent_manifest_sha256: 00a2305228d80694d6ed019be1c1f03059e5a66a19370db404178e66ae4f6675
+split_manifest: reproducibility/track1/subject_holdout_80_20_seed42.json
+split_manifest_sha256: 57a84f3927aee0e4c241b004d5d0c4a0204844b65714d0c1ee81b498560d267a
+cache_root: data/processed/track1/att_fusion/beat_sequence_v1
+result_root: results/track1/att_fusion/beat_sequence_v1
+report_root: reports/track1/att_fusion/beat_sequence_v1
+preservation_before: results/track1/att_fusion/beat_sequence_v1/bs1_preservation_before.json
+partitions:
+  train: {subjects: 720, recordings: 2896}
+  validation: {subjects: 180, recordings: 724}
+  diagnostic_population: frozen_training_recordings_only
+  test_use: inventory_integrity_only
+audit_parity:
+  raw_input_loader_source_and_cache_identities: exact_sha256
+  recording_IDs_subjects_targets: exact
+  waveform_templates: exact_array_equality_before_float16_quantization
+  scalar_features:
+    absolute_tolerance: 1.0e-12
+    relative_tolerance: 1.0e-10
+    nan_and_finite_masks: exact
+    log_every_nonexact_value: true
+    applies_only_to: audit_reextraction_comparison_not_cache_identity_or_model_inputs
+inputs:
+  context: unchanged_M2_prepared_inputs_and_matched_global_v1_encoders
+  context_stream_order: [tab, ppg_morph, ecg_r, ppg_r, acc]
+  beat_channels: [ecg, infrared, red, green, blue]
+  beat_shape: [5, 120]
+  source_sample_rate_hz: 500
+  sample_rate_hz: 100
+  pre_seconds: 0.2
+  post_seconds: 1.0
+  downsample: arithmetic_mean_of_nonoverlapping_five_source_samples
+  amplitude_units: upstream_ecg_record_scale_and_ppg_ac_over_dc_times_1000
+  time_reference: original_upstream_direct_or_guided_R_center
+  retain_center_sample_index: true
+  timestamp_dtype: float64
+  window_storage_dtype: float16
+  window_load_dtype: float32
+  cache_all_in_bounds_windows: true
+  cache_original_quality_correlations_and_flags: true
+  cache_original_order_and_reference_provenance: true
+  require_strictly_increasing_unique_centers: true
+  quality:
+    reference: full_minute_pointwise_median_infrared_window_at_500_hz
+    score: Pearson_correlation_of_each_infrared_window_with_reference
+    threshold_strictly_greater_than: 0.7
+    minimum_passing_for_filter: 3
+    if_fewer_passing: retain_all_in_bounds_individual_windows_and_flag_fallback
+    nonfinite_correlation: does_not_pass_quality_threshold
+    quarter_fallback: not_used_by_new_whole_minute_branch
+  availability: upstream_ecg_ok_and_nonempty_finite_window_pool
+  zero_channel_implies_missing: false
+  extraction_failure: retain_ID_and_targets_with_empty_sequence_and_failure_reason
+  identity_or_target_mismatch: stop
+  nonfinite_waveform_or_float16_overflow: retain_record_with_failed_empty_sequence_and_report
+  retain_all_recordings: true
+normalization:
+  scope: per_recording_full_quality_selected_pool_before_K_sampling
+  population_fit_for_new_wave_branch: none
+  overlap_weighting: each_retained_beat_sample_counts_once_even_if_windows_overlap
+  computation: float16_cache_to_float32_then_float64_statistics_and_transform_then_float32
+  ecg: divide_by_maximum_absolute_value_over_all_pool_beats_and_samples_plus_epsilon
+  ppg: subtract_channel_mean_and_divide_by_population_std_over_all_pool_beats_and_samples_plus_epsilon
+  epsilon: 1.0e-6
+  clip: false
+  context_population_statistics: training_rows_only_as_M2
+sampling:
+  sequence_source_view: whole_minute_only
+  max_beats: 32
+  when_N_le_K: retain_all_in_original_order_then_right_pad_with_zero_and_mask
+  when_N_gt_K_train: one_uniform_integer_per_disjoint_rank_bin_then_chronological_order
+  rank_bin_edges: floor_j_times_N_divided_by_K_for_j_0_through_K
+  sampling_draws: K_float64_uniform_0_1_values_per_batch_row_including_missing_padded_and_dropped_rows
+  map_draw_to_index: left_plus_floor_u_times_right_minus_left_when_N_gt_K_else_ignore_draws
+  when_N_gt_K_evaluation: floor_left_plus_right_minus_one_divided_by_two_per_rank_bin
+  same_selection_for_all_channels_and_variants: true
+  timestamps_after_selection: original_center_sample_index_divided_by_500
+  timestamp_origin: start_of_original_minute_recording
+  dropped_beat_gaps: retained_in_seconds
+  sequence_waveform_noise_std: 0.0
+  context_views_noise_and_dropout: unchanged_M2_sampling_with_private_context_data_generator
+  context_noise_std: 0.03
+  context_modality_dropout: 0.15
+  sequence_dropout: share_existing_ECG_PPG_group_keep_decision
+  context_data_rng_seed_offset: 10000
+  beat_selection_rng_seed_offset: 40000
+  draw_selection_for: every_record_in_batch_order_independent_of_model_variant
+architecture:
+  variants: [average_waveform, mean_beat_embeddings, unordered_beat_attention, timed_beat_attention]
+  embedding_dimension: 64
+  expected_active_parameters:
+    average_waveform: 495554
+    mean_beat_embeddings: 495554
+    unordered_beat_attention: 529026
+    timed_beat_attention: 529026
+  joint_beat_cnn:
+    input: five_channels_concatenated_with_four_times_first_difference_prepend_first_sample
+    blocks:
+      - {out_channels: 48, kernel: 7, stride: 1, padding: 3}
+      - {out_channels: 48, kernel: 5, stride: 2, padding: 2}
+      - {out_channels: 96, kernel: 5, stride: 1, padding: 2}
+      - {out_channels: 96, kernel: 3, stride: 2, padding: 1}
+    convolution_bias: true
+    activation: gelu
+    normalization: none
+    dropout: 0.0
+    global_projection: temporal_mean_and_max_concat_then_Linear_192_to_64_then_GELU
+    padded_beats: exclude_from_encoder_and_aggregation
+  summaries:
+    average_waveform: CNN_of_mean_of_same_selected_normalized_waveforms
+    mean_beat_embeddings: mean_of_CNN_of_each_selected_normalized_waveform
+    unordered_beat_attention: masked_mean_of_updated_CNN_embeddings_after_sequence_attention_without_time_codes
+    timed_beat_attention: masked_mean_of_updated_CNN_embeddings_after_sequence_attention_with_time_codes
+  time_encoding:
+    applied_to: timed_beat_attention_only_valid_beats
+    kind: fixed_sinusoidal_physical_seconds
+    periods_seconds: logspace_base10_0.5_to_128_inclusive_32_values
+    even_dimension: sin_2pi_t_divided_by_period
+    odd_dimension: cos_2pi_t_divided_by_period
+    scale: 0.1
+    addition: CNN_embedding_plus_scale_times_time_encoding
+    computation: CPU_float64_periods_times_and_trigonometry_then_float32_code_before_scaled_addition
+    learnable: false
+    per_record_time_rescaling: false
+    explicit_RR_or_quality_covariates: false
+  sequence_attention:
+    layers: 1
+    dimension: 64
+    heads: 4
+    feedforward: 128
+    dropout: 0.2
+    norm_first: true
+    activation: gelu
+    causal_mask: false
+    position_index_encoding: false
+    cls_token: false
+    pooling: masked_arithmetic_mean_of_updated_valid_tokens
+    empty_pool: bypass_CNN_and_sequence_attention_use_learned_missing_summary
+  outer_fusion:
+    base: fresh_matched_global_v1_including_both_paired_projection_paths
+    token_order: [cls, tab, ppg_morph, ecg_r, ppg_r, acc, beat_summary]
+    sequence_length: 7
+    new_summary_type_vector: normal_std_0.02_dimension_64
+    new_missing_vector: zero_initialized_dimension_64
+    missing_summary: one_valid_learned_missing_token_plus_type
+    transformer: unchanged_M3_two_layer_64_four_heads_FF128_dropout_0.2_prenorm_GELU
+    head: unchanged_384_to_96_to_2_CLS_plus_original_five_global_summaries
+    new_summary_direct_head_bypass: false
+  joint_training: all_context_and_new_encoders_attention_and_head
+  initialization:
+    context: fresh_frozen_M3_matched_global_initialization_for_model_seed
+    beat_cnn: private_CPU_rng_seed_50000_plus_model_seed_default_module_initialization
+    summary_type_and_missing: private_CPU_rng_seed_60000_plus_model_seed
+    sequence_attention: private_CPU_rng_seed_70000_plus_model_seed_default_module_initialization
+    restore_global_rng_after_each_new_component: true
+    common_named_parameters_identical_across_variants: true
+    sequence_attention_identical_between_C_and_D: true
+    training_dropout: reproducible_per_variant_not_claimed_identical_across_different_architectures
+training:
+  seeds: [0, 1, 2]
+  epochs: 32
+  batch_size: 64
+  updates_per_epoch: 46
+  updates_per_fit: 1472
+  optimizer: AdamW
+  max_learning_rate: 0.002
+  weight_decay: 0.05
+  betas: [0.9, 0.999]
+  epsilon: 1.0e-8
+  amsgrad: false
+  scheduler:
+    name: OneCycleLR
+    total_steps: 1472
+    max_lr: 0.002
+    pct_start: 0.15
+    anneal_strategy: cos
+    cycle_momentum: true
+    base_momentum: 0.85
+    max_momentum: 0.95
+    div_factor: 25.0
+    final_div_factor: 10000.0
+    three_phase: false
+  gradient_clip_norm: 1.0
+  loss: recording_mean_weighted_absolute_error_in_centered_scaled_units
+  target_order: [sbp, dbp]
+  target_weights: [0.6, 0.4]
+  target_center: training_partition_mean_float32
+  target_scale: 12.0
+  precision: float32
+  mixed_precision: false
+  deterministic_algorithms: true
+  nondeterministic_operation: error
+  cudnn_benchmark: false
+  cudnn_deterministic: true
+  tf32: false
+  cublas_workspace_config: ':4096:8'
+  cpu_threads: 4
+  device: cuda_same_device_and_backend_for_entire_comparison
+  monitoring: clean_train_and_validation_after_every_epoch_without_training_RNG_or_state_mutation
+  early_stopping: false
+checkpoint:
+  primary: final_epoch_32
+  secondary: earliest_best_validation_weighted_MAE_per_seed
+  minimum_improvement: 1.0e-9
+  recovery: one_rolling_full_state_at_completed_epoch_boundaries_after_verified_exact_recovery
+  otherwise_restart_interrupted_fit: original_seed_with_incident_retained
+  keep_all_epoch_model_files: false
+  save_all_epoch_predictions_and_metrics: true
+inference:
+  batch_size: 128
+  beat_selection: deterministic_rank_bin_midpoints_or_all_available
+  beat_summary_views: one_fixed_whole_minute_sequence_reused_across_five_context_views
+  context_views: same_fixed_view_0_to_4_across_context_streams
+  recording_prediction: numpy_float32_mean_of_five_standardized_context_predictions_then_float32_times_12_plus_float32_training_center
+  per_seed_prediction_storage: float32_mmHg_unrounded
+  ensemble: float64_mean_of_three_seed_predictions_then_score
+  postprocessing: none
+budget:
+  new_development_fits: 12
+  reused_matched_control_fits: 0
+  development_optimizer_updates: 17664
+  new_BS1_model_fits: 0
+  BS3_correctness_scope: training_only_short_fits_no_setting_selection
+  BS3_planned_CPU_smoke_updates: 32
+  BS3_planned_CUDA_correctness_updates: 48
+  BS3_additional_technical_retries: retain_and_account_separately_after_documented_fixes
+  additional_search: false
+  cross_validation: false
+  final_refit: false
+  test_prediction: false
+comparison:
+  endpoint: raw_recording_weighted_MAE_mmHg
+  reporting_targets: [sbp_mae, dbp_mae, weighted_mae]
+  primary_contrasts:
+    retention: [mean_beat_embeddings, average_waveform]
+    timing: [timed_beat_attention, unordered_beat_attention]
+  secondary_contrasts:
+    attention_aggregation: [unordered_beat_attention, mean_beat_embeddings]
+    full_change: [timed_beat_attention, average_waveform]
+  difference_direction: first_minus_second_negative_favors_first
+  historical_anchor: verified_M4_extra_LR0.002_matched_global_predictions_descriptive_only
+  bootstrap:
+    draws: 10000
+    seed: 20261012
+    rng: numpy_default_rng
+    unit: validation_subject_with_all_recordings
+    subject_order: sorted_frozen_validation_subject_IDs
+    weighting: recordings_with_sampled_subject_multiplicity
+    interval: pointwise_percentile_2.5_97.5_linear
+    same_resamples_for_all_contrasts: true
+  numerical_tolerance: 1.0e-9
+  promising: upper_weighted_CI_below_negative_tolerance_and_two_of_three_seeds_improve_and_neither_ensemble_target_worsens
+  negative: lower_weighted_CI_above_positive_tolerance
+  otherwise: inconclusive
+  advancement: each_primary_hypothesis_separately_no_automatic_model_promotion
+  selection_status: exploratory_development_selection_no_multiplicity_adjusted_confirmatory_claim
+  automatic_follow_up_training: false

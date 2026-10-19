@@ -1,0 +1,80 @@
+schema_version: 1
+method: m6_mean_beat_hybrid_v1
+protocol: dev_plans/att_fusion/06_pipeline_integration.md
+protocol_sha256: 49fed47c030a924a684ddeb486e195a5492a87a15ce8a312bfc217bab9eacc3d
+upstream_run: results/track1/hybrid_upstream/20261012_holdout_v1
+beat_study: results/track1/att_fusion/beat_sequence_v1/bs4_20261016_gpu_v1
+beat_report: reports/track1/att_fusion/beat_sequence_v1/bs4_20261016_gpu_v1
+bs4_acceptance: docs/methods/att_fusion/bs4_development_acceptance.json
+split_manifest: reproducibility/track1/subject_holdout_80_20_seed42.json
+upstream_results: docs/methods/hybrid_upstream_holdout_v1.results.json
+preservation_before: results/track1/att_fusion/m6_mean_beat_hybrid_v1/preservation_before.json
+expected_hashes:
+  dev_plans/att_fusion/06_pipeline_integration.md: 49fed47c030a924a684ddeb486e195a5492a87a15ce8a312bfc217bab9eacc3d
+  docs/methods/att_fusion/bs4_development_acceptance.json: bd7010ff595550179945f10d588a330615c82c675b605bb9be65faac41f48932
+  reproducibility/track1/subject_holdout_80_20_seed42.json: 57a84f3927aee0e4c241b004d5d0c4a0204844b65714d0c1ee81b498560d267a
+  docs/methods/hybrid_upstream_holdout_v1.results.json: e42c3727e0fcd35169ddf88f6cca0f9b01c3ba4870c94b633014c3421b8460fb
+  results/track1/hybrid_upstream/20261012_holdout_v1/summary.json: 3680329dddc73c8cfb97c47d0ec1cd8a2e0e933a3f3793452508b4158510d565
+  results/track1/hybrid_upstream/20261012_holdout_v1/development/bundle.json: 369494637b8bd7a80fcaee6aae6ac7be7d0d99232374e89f3e89398ec108403a
+  results/track1/hybrid_upstream/20261012_holdout_v1/development/validation_predictions.npz: 6b24b654379a43690067717ad903b969657aac7dc6912fad09e07ac5475d8d80
+  results/track1/hybrid_upstream/20261012_holdout_v1/development/validation_predictions.csv: 249a251a09db01b121e007876f170c0f16068dd8a11840f495fbe05bc9670e34
+  results/track1/hybrid_upstream/20261012_holdout_v1/development/selection.json: 42f6646c610ebddccc51bd30eaeb9fa29de3cde166a14992f3df0de3285831a4
+  results/track1/hybrid_upstream/20261012_holdout_v1/development/calibration.json: fbb7915b347c81cc72c32135cb5d5d3ca07a0658f5476b5a99e12ea0736c74e0
+  results/track1/hybrid_upstream/20261012_holdout_v1/development/validation_metrics.json: ad0eb14d931ccdf79cdbebb5163ae9e8b2e10897f19d866684d8ef20ad35a5ff
+  results/track1/att_fusion/beat_sequence_v1/bs4_20261016_gpu_v1/study_manifest.json: 56aeeabef86a361e535a6e14b222c64946d90d588cc56fd2974072366365423d
+  results/track1/att_fusion/beat_sequence_v1/bs4_20261016_gpu_v1/study.json: e89d492b5e3717a0735a8e694b00115ea608e86729cbaf2b359eab9354c0a189
+  results/track1/att_fusion/beat_sequence_v1/bs4_20261016_gpu_v1/inputs.npz: 357305d1be88f04c5f2b37c2fb327bbd989ac114fa96e62d10809d6914e3355e
+  reports/track1/att_fusion/beat_sequence_v1/bs4_20261016_gpu_v1/manifest.json: 232f46cec65b6daa08b5d1ad54244395419f4115de2a21754800b265cfb360b6
+  reports/track1/att_fusion/beat_sequence_v1/bs4_20261016_gpu_v1/metrics.json: 780af885a81e9dae3b9bf936beb3086ef75b09e57cc3999ce8c577617113cbe3
+  results/track1/att_fusion/beat_sequence_v1/bs4_20261016_gpu_verification_v2/verification.json: e27f0ab3e0f3739023385aed5c68f0d3adad3a8fc778b60f8a94079ea296e411
+  data/processed/track1/hybrid_upstream/f746ab28e8401e7d538bb82906e7c9b96823f74d1fba91f52c5233b0379d5d72/features.csv: aaed5f58c43e1d674feaad2408ad5b71d375c546194d394c38ee514bf655b115
+  results/track1/att_fusion/beat_sequence_v1/bs4_20261016_gpu_v1/fits/mean_beat_embeddings/seed0/manifest.json: 66a499fcda7532373bc4b40eac0b71f59ea3ab7f559728bf027d0aa0bd345a79
+  results/track1/att_fusion/beat_sequence_v1/bs4_20261016_gpu_v1/fits/mean_beat_embeddings/seed0/best.pt: 27a4c9c3bdc1363fe40b5c6c98dca2f97595ebbabb14920df631079726d21fe9
+  results/track1/att_fusion/beat_sequence_v1/bs4_20261016_gpu_v1/fits/mean_beat_embeddings/seed0/predictions.npz: b25f55c25115d2747922fdcc2d3d42341e8257d87522ca1d54dade972739b8ca
+  results/track1/att_fusion/beat_sequence_v1/bs4_20261016_gpu_v1/fits/mean_beat_embeddings/seed0/history.json: 6528528fbd1bca3861aa69c45bf5f5b4023ab60c275a3ca5462e0bc459015582
+  results/track1/att_fusion/beat_sequence_v1/bs4_20261016_gpu_v1/fits/mean_beat_embeddings/seed1/manifest.json: c825bdee132ab0d2f81450d40243c77ab44b2ce99a4b0dc9376775e163f28b58
+  results/track1/att_fusion/beat_sequence_v1/bs4_20261016_gpu_v1/fits/mean_beat_embeddings/seed1/best.pt: 6b582a77d301602e9e51c25eee00dc516f5c06a6c0b1790aea565b234ad2e451
+  results/track1/att_fusion/beat_sequence_v1/bs4_20261016_gpu_v1/fits/mean_beat_embeddings/seed1/predictions.npz: 61ed416307ffbf15ef1ba3f728edff03b4c24a9d9595f293fc15014c84a0bcba
+  results/track1/att_fusion/beat_sequence_v1/bs4_20261016_gpu_v1/fits/mean_beat_embeddings/seed1/history.json: 34be0fbe6e4b6de305d8895b5984edbfa66b17d6931577e937a27002ee8292bc
+  results/track1/att_fusion/beat_sequence_v1/bs4_20261016_gpu_v1/fits/mean_beat_embeddings/seed2/manifest.json: b73cc6f51804cf828043712d3a6032e8250f07a437f6369c930091b029b43216
+  results/track1/att_fusion/beat_sequence_v1/bs4_20261016_gpu_v1/fits/mean_beat_embeddings/seed2/best.pt: 573ccb3b210e05e74d6ec1154790af558348633988bfb1b4f969159e28b296c6
+  results/track1/att_fusion/beat_sequence_v1/bs4_20261016_gpu_v1/fits/mean_beat_embeddings/seed2/predictions.npz: 702625e8003d8c38d2663ca97bc182ca12d6d0babb6aa47dceb61de93f28802b
+  results/track1/att_fusion/beat_sequence_v1/bs4_20261016_gpu_v1/fits/mean_beat_embeddings/seed2/history.json: 33f40cab3dbdde6f5e318fe0757cc26a67c406f41fcb2439b1c23461c643f62e
+settings:
+  candidate_variant: mean_beat_embeddings
+  seeds:
+  - 0
+  - 1
+  - 2
+  candidate_epochs:
+  - 11
+  - 23
+  - 9
+  target_order:
+  - SBP
+  - DBP
+  metric_weights:
+  - 0.6
+  - 0.4
+  blend_weights:
+  - 0.0
+  - 0.1
+  - 0.2
+  - 0.3
+  - 0.4
+  - 0.5
+  - 0.6
+  - 0.7
+  - 0.8
+  - 0.9
+  - 1.0
+  selection_tolerance: 1.0e-09
+  primary_stage: blend_round_corrected
+  bootstrap_draws: 10000
+  bootstrap_seed: 20261012
+  bootstrap_percentiles:
+  - 2.5
+  - 97.5
+  new_model_fits: 0
+  test_predictions: false
+  final_refit: false

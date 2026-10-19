@@ -1,0 +1,80 @@
+{
+  "acceptance": {
+    "path": "docs/methods/att_fusion/bs3_model_acceptance.json",
+    "sha256": "a086617d6eccccd03298977eb1d4d547928df3de0a2e95bb8d7d20611b454613"
+  },
+  "admission_check_passed": true,
+  "created_utc": "2026-10-16T13:03:24.068783+00:00",
+  "development_fits_executed": 0,
+  "documentation": [
+    {
+      "path": "dev_plans/att_fusion/README.md",
+      "sha256": "6ce534146a53377fee6b26171f795298b6ef88d0f79227473ea04c9853d6a455"
+    },
+    {
+      "path": "dev_plans/att_fusion/beat_sequence_v1/03_models_and_verification.md",
+      "sha256": "2ffe6b0e5e72af959b99110f57f265dee569f04b582590f1925b3c9d8826e3f1"
+    },
+    {
+      "path": "reports/track1/att_fusion/beat_sequence_v1/bs3_models/README.md",
+      "sha256": "4b972342e1b4ec1afc49fae1dc23959b9c7a07c8ecaacd5da3b034f85baac0ee"
+    }
+  ],
+  "finalizer": {
+    "path": "results/track1/att_fusion/beat_sequence_v1/bs3_finalize_delivery.py",
+    "sha256": "d0e8d70df8730b1165495852fbe575317341265a091a39934a627e26fbeaeafe"
+  },
+  "frozen_sources": {
+    "created_utc": "2026-10-16T12:41:50.755291+00:00",
+    "sources": {
+      "scripts/run_track1_att_fusion_beat_models.py": "a9b88bdbd9c1264b377997fdea9e81c50fbb674cae74312b9d5dfed4541f4a0c",
+      "src/bp_monitor_att_fusion/beat_engine.py": "152cb2819e03f1faa5b580a9f4e13b51ce560224ad801a2b7a47c8c577ef5675",
+      "src/bp_monitor_att_fusion/beat_model_runs.py": "8b82022f229b5590dde8084f453d9783f790ad4321b1f50222726adee3c5da89",
+      "src/bp_monitor_att_fusion/beat_models.py": "6acdd66b473052f9dffa662b234b23f5498c7e38f822c28cc3f374f014b5ce51",
+      "src/bp_monitor_att_fusion/engine.py": "5e846298f5582e0d68c9f60c7a387da4eaeb6c9162b52784e15e23dbf3d8cad2",
+      "src/bp_monitor_att_fusion/models.py": "0bca503b533c8ef8650f8fa7901afe4eeda2f0af1c926b2bed9f898c83e003e4",
+      "src/bp_monitor_att_fusion/readout_engine.py": "8100c8f0526c38c0aa01999109adc2062b47c220a062bc910c5f51966938b403"
+    },
+    "tests": {
+      "src/bp_monitor_att_fusion/tests/test_beat_engine.py": "4fbb0ae6825bd89d7231e3671e722ed011ced8df8ce837adbd6231ee67761ffe",
+      "src/bp_monitor_att_fusion/tests/test_beat_model_runs.py": "b9eead28861f7eb30c57965c27e1ebaa7dca768f23dfe0a0e105bec673d09f06",
+      "src/bp_monitor_att_fusion/tests/test_beat_model_verification.py": "d45ae21c8f23fa6488076133a735e24973fd7b05e50a1cfb5892208b9d6294c8",
+      "src/bp_monitor_att_fusion/tests/test_beat_models.py": "e4dfb36acc2e0ecb17d98d83b6ee130941e99ed45681b72c2f5586ef03f1ba5e"
+    },
+    "verification_script_sha256": "2faf4f7fa30a4991b7bc410bce82727e9795218949ae2e091960a9f99b4c0510"
+  },
+  "milestone": "BS3",
+  "next_milestone": "BS4: twelve declared development fits; not started",
+  "preservation": {
+    "all_unchanged": true,
+    "before_sha256": "90bb9aa15d09c476990f200b34ee4d757c88f1d05feb565556aa671dc8d2791a",
+    "installed_distributions": 63,
+    "protected_files": 17396
+  },
+  "registered_optimizer_updates": 80,
+  "runtime_cause_resolved": false,
+  "schema_version": 1,
+  "status": "complete",
+  "tests": {
+    "new_BS3_tests": 66,
+    "suites": {
+      "attention": {
+        "passed": 444,
+        "path": "results/track1/att_fusion/beat_sequence_v1/bs3_attention_tests.log",
+        "sha256": "c4a5639bba5980d019378272a1cfade93bd2a2e969e1196211aed92b6e807d24"
+      },
+      "hybrid": {
+        "passed": 52,
+        "path": "results/track1/att_fusion/beat_sequence_v1/bs3_hybrid_tests.log",
+        "sha256": "4c5735f7234e86ffe7ccd26c740778133da4c3e1280a006e4f569118fe865059"
+      },
+      "original": {
+        "passed": 118,
+        "path": "results/track1/att_fusion/beat_sequence_v1/bs3_original_tests.log",
+        "sha256": "e3ceb8be7ef6384473986e50999edbd6a9f88265afeee26db7d77eaa197d61b4"
+      }
+    },
+    "synthetic_unit_test_updates_are_separate_from_registered_real_model_QA": true,
+    "total_passed": 614
+  }
+}

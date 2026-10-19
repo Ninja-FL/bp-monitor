@@ -1,0 +1,64 @@
+schema_version: 1
+method: m6_mean_beat_final_v1
+protocol: dev_plans/att_fusion/07_mean_beat_final_refit.md
+protocol_sha256: 6634aa1dbf10752af0ec528dd585f44dd3543f15e962db82e76e3c59b74deba4
+paths:
+  data_root: data/bhi-2026-data-challenge-competition-track1
+  parent_cache: data/processed/track1/hybrid_upstream/f746ab28e8401e7d538bb82906e7c9b96823f74d1fba91f52c5233b0379d5d72
+  labelled_cache: data/processed/track1/att_fusion/beat_sequence_v1/bs2_guarded_full_v3
+  bs1_config: configs/methods/att_fusion/beat_sequence_v1.yaml
+  split_manifest: reproducibility/track1/subject_holdout_80_20_seed42.json
+  upstream_run: results/track1/hybrid_upstream/20261012_holdout_v1
+  development_results: docs/methods/att_fusion/m6_mean_beat_hybrid_v1.results.json
+  preservation_before: results/track1/att_fusion/m6_mean_beat_final_v1/preservation_before.json
+expected_hashes:
+  dev_plans/att_fusion/07_mean_beat_final_refit.md: 6634aa1dbf10752af0ec528dd585f44dd3543f15e962db82e76e3c59b74deba4
+  configs/methods/att_fusion/beat_sequence_v1.yaml: 375cb8901f38f5b771ef945621eb6ad0b9bae5463189d4b4b5f1d68b23d89dc8
+  reproducibility/track1/subject_holdout_80_20_seed42.json: 57a84f3927aee0e4c241b004d5d0c4a0204844b65714d0c1ee81b498560d267a
+  docs/methods/att_fusion/m6_mean_beat_hybrid_v1.results.json: d7c822b95abfd477a407ea1362b95a20c8e8dbb321a6c82fab7ed95497811275
+  results/track1/att_fusion/m6_mean_beat_final_v1/preservation_before.json: 29003eb2caf4c500ad75c78d8fb6f16c52ac90ef7b81cdf5fd1e3762d4e56b76
+  data/processed/track1/hybrid_upstream/f746ab28e8401e7d538bb82906e7c9b96823f74d1fba91f52c5233b0379d5d72/manifest.json: 00a2305228d80694d6ed019be1c1f03059e5a66a19370db404178e66ae4f6675
+  data/processed/track1/att_fusion/beat_sequence_v1/bs2_guarded_full_v3/manifest.json: ca2193d535eb053581ba75eb15b97da2da7f0ed0f1c75b48a16fe38794aa2bd1
+  results/track1/hybrid_upstream/20261012_holdout_v1/final/bundle.json: 7c31ce6376d38259ce4ce7e01558bfa4ba946fe07ea20bb592db4f09aaa2b924
+  results/track1/hybrid_upstream/20261012_holdout_v1/final/models/manifest.json: 11cbfab4dd1b3ecdfb74f75c9f5eab154ccd55868ed168614ed3f923ef5ddd67
+  results/track1/hybrid_upstream/20261012_holdout_v1/final/calibration.json: a4318d93af0abfebc3341065d034f05617fdd77fb31367c3948b5b83bb4680c4
+  results/track1/hybrid_upstream/20261012_holdout_v1/final/test_predictions.npz: e326cbde2fad32f85c771aa002d1c4ab5d5607250e296fd627213210b6c31fe0
+  results/track1/hybrid_upstream/20261012_holdout_v1/final/test_predictions.csv: b32a485d871a714caf77148055905c076f93f372b975e5c2267e0d48c53f6441
+  data/bhi-2026-data-challenge-competition-track1/Sample_Submission.csv: c04f2ce6c5160c5e38e6022b4e4b50ca3741e456c7972465ee9b1e8ee4486091
+  docs/methods/att_fusion/bs2_extraction_acceptance.json: 0401b23535a835f8230a7304dd2cb3dfda3f0284c17387127b71345f6cfe9c24
+  docs/methods/att_fusion/bs4_development_acceptance.json: bd7010ff595550179945f10d588a330615c82c675b605bb9be65faac41f48932
+settings:
+  variant: mean_beat_embeddings
+  seeds:
+  - 1000
+  - 1001
+  - 1002
+  - 1003
+  - 1004
+  epochs: 11
+  schedule_epochs: 32
+  batch_size: 64
+  updates_per_epoch: 57
+  updates_per_fit: 627
+  total_updates: 3135
+  scheduled_steps_per_fit: 1824
+  max_learning_rate: 0.002
+  target_scale: 12.0
+  blend_weight: 0.7000000000000001
+  high_bp_factor: 1.3
+  checkpoint: fixed_final_epoch
+  precision: float32
+  inference_views: 5
+  ensemble_arithmetic: float64_mean_of_float32_per_seed_mmHg_predictions
+  train_subjects: 900
+  train_recordings: 3620
+  test_subjects: 100
+  test_recordings: 401
+  gbm_seeds:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+  test_selection: false
+  upload: false

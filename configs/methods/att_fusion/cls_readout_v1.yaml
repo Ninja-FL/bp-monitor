@@ -1,0 +1,60 @@
+schema_version: 1
+method: att_fusion
+study: m5_cls_readout_v1
+protocol: dev_plans/att_fusion/05_mechanism_study.md
+base_config: configs/methods/att_fusion/temporal_patch_v1.yaml
+prepared: results/track1/att_fusion/temporal_patch_v1/m2_20261015_prepared
+control_study: results/track1/att_fusion/m4_extra_lr32_v1/20261015_gpu
+control_manifest_sha256: 2ebfd9fa3a69292e8aad1cc3b854f8e6ec3800b728cf2c34d24fd5f34ce21ef8
+control_verification: results/track1/att_fusion/m4_extra_lr32_v1/independent_verification/verification.json
+preservation_before: results/track1/att_fusion/m5_cls_readout_v1/preservation_before.json
+readouts: [cls_plus_globals, cls_only]
+variants: [matched_global_v1, temporal_patch_v1]
+seeds: [0, 1, 2]
+max_learning_rate: 0.002
+epochs: 32
+batch_size: 64
+updates_per_epoch: 46
+updates_per_fit: 1472
+new_development_fits: 6
+reused_control_fits: 6
+new_development_updates: 8832
+active_parameters:
+  cls_plus_globals: 417218
+  cls_only: 361794
+initialization:
+  shared: fresh_frozen_M3_seed_initialization_exact
+  replacement_head: private_cpu_generator_uniform_fan_in64
+  head_seed_offset: 30000
+  preserve_global_rng: true
+device: cuda:0
+precision: float32
+checkpoint:
+  primary: final_epoch_32
+  secondary: per_fit_best_validation_weighted_mae
+  minimum_improvement: 1.0e-9
+  tie: earliest_epoch
+  recovery: one_rolling_full_state_at_completed_epoch_boundaries
+  keep_all_epoch_model_files: false
+  save_all_epoch_predictions_and_metrics: true
+  early_stopping: false
+comparison:
+  primary: final
+  secondary: best_validation_selected
+  seed_ensemble: float64_mean_predictions_then_score
+  bootstrap_draws: 10000
+  bootstrap_seed: 20261012
+  bootstrap_unit: validation_subject_with_all_recordings
+  bootstrap_weighting: recordings_with_sampled_subject_multiplicity
+  interval: pointwise_percentile_2.5_97.5_linear
+  contrasts: [readout_global, readout_temporal, tokens_cls_plus_globals, tokens_cls_only, interaction]
+  selection_status: exploratory_development_selection
+  automatic_promotion: false
+exclusions:
+  cross_validation: true
+  additional_search: true
+  early_stopping: true
+  blending: true
+  postprocessing: true
+  final_refit: true
+  test_prediction: true

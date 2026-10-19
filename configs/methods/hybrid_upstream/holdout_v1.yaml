@@ -1,0 +1,13 @@
+schema_version: 1
+method: hybrid_upstream_holdout_v1
+upstream_commit: f6b0c58c47bd7a958dab013472b2908128d65020
+data_root: data/bhi-2026-data-challenge-competition-track1
+manifest_dir: reproducibility/track1
+split_manifest: reproducibility/track1/subject_holdout_80_20_seed42.json
+cache_root: data/processed/track1/hybrid_upstream
+result_root: results/track1/hybrid_upstream
+workers: 4
+device: auto
+extraction: {}
+comparison_study: results/track1/feat2lab_study/20261006_101137_376986
+comparison_cnn: results/track1/cnn_bilstm/20261006_114047_904409_holdout_seed42

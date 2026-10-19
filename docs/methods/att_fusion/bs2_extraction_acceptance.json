@@ -1,0 +1,40 @@
+{
+  "acceptance_scope": "guarded_cache_data_only",
+  "all_bs2_tests": {
+    "count": 95,
+    "log": "results/track1/att_fusion/beat_sequence_v1/bs2_focused_guarded_tests.log",
+    "sha256": "a621a5061f90023f584f08713a960e918475e571360530916250fb5aba21afd8"
+  },
+  "basis": "Two independent official loads; raw values exact before and unchanged after both calls; exactly two complete output traces equal; both satisfy unchanged historical scalar/template anchors; serialized proofs verified independently before BS2 acceptance.",
+  "created_utc": "2026-10-16T11:23:55.855801+00:00",
+  "excluded_attempts": [
+    "bs2_diagnostic_full_v1",
+    "bs2_diagnostic_full_v2"
+  ],
+  "extraction_source_sha256": "0ff54a9dcedd01c29421760b10b293f2a44ecec35fab7c7943e7a933ef93d728",
+  "failure_policy": "Preserve both raw/output traces and stop; no automatic retry. Explicit checksum-bound technical review permits only fresh guarded extraction of uncommitted subjects. Rejected outputs are never accepted.",
+  "guard_policy": "two_independent_official_loads_exact_replay_v1",
+  "guard_source_sha256": "8b314d9caae7856672d22535f34ad8ab03506cf38ed61f205d423d0e5adb0bea",
+  "guard_tests": {
+    "count": 11,
+    "path": "src/bp_monitor_att_fusion/tests/test_beat_guard.py",
+    "sha256": "dc88a96c0de544c8c117d994906acfdac5eb158482f6854296b45168b38386f6"
+  },
+  "guard_verification_passed": true,
+  "limitations": [
+    "The original corruption origin remains unknown.",
+    "Historical rejected calls and single-pass diagnostic shards are not exonerated or promoted.",
+    "This data guard does not implement models or establish BP performance."
+  ],
+  "operational_amendment": "D028",
+  "prior_gate": {
+    "path": "results/track1/att_fusion/beat_sequence_v1/bs2_attempt02_sources/docs/methods/att_fusion/bs2_extraction_acceptance.json",
+    "sha256": "460bfa6621f8597cff0beaa3fe2331f0ac5782ba4c3186e24e1005b2517e8af7",
+    "status": "open"
+  },
+  "remaining_acceptance": "Full new cache, preparation, independent proofs/replay/relocation and historical preservation must pass before declaring BS2 complete.",
+  "schema_version": 1,
+  "scientific_protocol_changed": false,
+  "status": "passed",
+  "underlying_cause_resolved": false
+}

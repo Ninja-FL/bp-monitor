@@ -1,0 +1,188 @@
+{
+  "completed_stage_resume_exact": true,
+  "context_and_target_statistics_training_only": true,
+  "context_arrays_match_unchanged_M2": true,
+  "created_utc": "2026-10-16T12:03:21.429175+00:00",
+  "diagnostic_only": false,
+  "extraction_acceptance": {
+    "record": {
+      "acceptance_scope": "guarded_cache_data_only",
+      "all_bs2_tests": {
+        "count": 95,
+        "log": "results/track1/att_fusion/beat_sequence_v1/bs2_focused_guarded_tests.log",
+        "sha256": "a621a5061f90023f584f08713a960e918475e571360530916250fb5aba21afd8"
+      },
+      "basis": "Two independent official loads; raw values exact before and unchanged after both calls; exactly two complete output traces equal; both satisfy unchanged historical scalar/template anchors; serialized proofs verified independently before BS2 acceptance.",
+      "created_utc": "2026-10-16T11:23:55.855801+00:00",
+      "excluded_attempts": [
+        "bs2_diagnostic_full_v1",
+        "bs2_diagnostic_full_v2"
+      ],
+      "extraction_source_sha256": "0ff54a9dcedd01c29421760b10b293f2a44ecec35fab7c7943e7a933ef93d728",
+      "failure_policy": "Preserve both raw/output traces and stop; no automatic retry. Explicit checksum-bound technical review permits only fresh guarded extraction of uncommitted subjects. Rejected outputs are never accepted.",
+      "guard_policy": "two_independent_official_loads_exact_replay_v1",
+      "guard_source_sha256": "8b314d9caae7856672d22535f34ad8ab03506cf38ed61f205d423d0e5adb0bea",
+      "guard_tests": {
+        "count": 11,
+        "path": "src/bp_monitor_att_fusion/tests/test_beat_guard.py",
+        "sha256": "dc88a96c0de544c8c117d994906acfdac5eb158482f6854296b45168b38386f6"
+      },
+      "guard_verification_passed": true,
+      "limitations": [
+        "The original corruption origin remains unknown.",
+        "Historical rejected calls and single-pass diagnostic shards are not exonerated or promoted.",
+        "This data guard does not implement models or establish BP performance."
+      ],
+      "operational_amendment": "D028",
+      "prior_gate": {
+        "path": "results/track1/att_fusion/beat_sequence_v1/bs2_attempt02_sources/docs/methods/att_fusion/bs2_extraction_acceptance.json",
+        "sha256": "460bfa6621f8597cff0beaa3fe2331f0ac5782ba4c3186e24e1005b2517e8af7",
+        "status": "open"
+      },
+      "remaining_acceptance": "Full new cache, preparation, independent proofs/replay/relocation and historical preservation must pass before declaring BS2 complete.",
+      "schema_version": 1,
+      "scientific_protocol_changed": false,
+      "status": "passed",
+      "underlying_cause_resolved": false
+    },
+    "sha256": "0401b23535a835f8230a7304dd2cb3dfda3f0284c17387127b71345f6cfe9c24"
+  },
+  "independent_guard_proof_checks": {
+    "cached_arrays_match_both_passes": true,
+    "incident_recovery": {
+      "accepted_rows_still_require_two_fresh_matching_outputs": true,
+      "all_rejected_evidence_checksum_reviewed": true,
+      "distinct_recordings_with_rejected_events": 10,
+      "post_extraction_rejections_two_calls": 8,
+      "post_serialization_events_without_raw_call_traces": 1,
+      "raw_preflight_rejections_zero_calls": 1,
+      "rejected_event_stages": {
+        "guarded_extraction": 9,
+        "post_serialization_proof_check": 1
+      },
+      "rejected_recording_events": 10,
+      "retained_incident_files": 20,
+      "technical_review_receipts": 9
+    },
+    "independent_extractions_per_record": 2,
+    "proofs_sha256": "e8b615ac51dd7e3d76fc2aaa97c8bbb4c6ccd0167d6551828951612236fd406b",
+    "raw_pre_and_post_signatures_exact": true,
+    "records": 3620,
+    "status": "passed",
+    "underlying_runtime_cause_resolved": false,
+    "unquantized_outputs_and_scalar_signatures_exact": true
+  },
+  "limitations": [
+    "No model implementation, training, validation score or test prediction is included.",
+    "Validation waveform checks enforce the already frozen BS1 rules, not design choices.",
+    "Accepted data satisfy the two-pass extraction guard; the unguarded extractor's intermittent numerical cause remains unresolved."
+  ],
+  "milestone": "BS2",
+  "milestone_complete": true,
+  "partition_checks": {
+    "train": {
+      "all_five_view_batches_sha256": "e8d97447d1b90905177c570b379c5df4d7844f584946031a55be1d0a2b931735",
+      "all_full_pools_sha256": "aedd1d27115e4cb43c439f37105b3f525324c53d98c0d2b9eded1e9a8f17c952",
+      "coverage": {
+        "full": 2698,
+        "partial": 112,
+        "rows": 2896,
+        "unavailable": 86
+      },
+      "ids_sha256": "fb573d2c3f6f7f0da916106a8169562869279aa97fb869f8a0e175d91db5594f",
+      "independent_normalization_selection_timestamp_mask_checks": true,
+      "inference_views": 5,
+      "recordings": 2896,
+      "subjects": 720,
+      "unchanged_M2_context_batches": true
+    },
+    "validation": {
+      "all_five_view_batches_sha256": "39500f0910635882a6ac3516c723d2b07d386ca859f9a3ccaf484f8f996c33eb",
+      "all_full_pools_sha256": "54992f08c03480653f6215de5c90a9aabc8a2c6c0fa05e5be2f656317f3251f9",
+      "coverage": {
+        "full": 672,
+        "partial": 26,
+        "rows": 724,
+        "unavailable": 26
+      },
+      "ids_sha256": "6c24d5b7fd7dc78e8edff58c47562d0df0cf91bbffbcac5d7b03f9c1363db44e",
+      "independent_normalization_selection_timestamp_mask_checks": true,
+      "inference_views": 5,
+      "recordings": 724,
+      "subjects": 180,
+      "unchanged_M2_context_batches": true
+    }
+  },
+  "preservation": {
+    "all_file_hashes_unchanged": true,
+    "all_installed_versions_unchanged": true,
+    "before_manifest_sha256": "789f06662c7d144a47ae4e74d15b3ec69cd49d80592b173df33588a7b03015d7",
+    "installed_distribution_count": 63,
+    "protected_file_count": 11823
+  },
+  "production_accepted": true,
+  "provenance": {
+    "bs2_sources": {
+      "scripts/run_track1_att_fusion_beats.py": "54cd7c69e1509146bf433226f9e08555c00eae912eebe8c2f57a23c5ccfa345e",
+      "src/bp_monitor_att_fusion/beat_cache.py": "01cd706f2d34c4af64970002638b9dabceccd044db378adef4316114d5274250",
+      "src/bp_monitor_att_fusion/beat_data.py": "11e3dfe8b307d8d04b51d7f34b7a9373f5928d79a6f5cf59e39357777ba2be01",
+      "src/bp_monitor_att_fusion/beat_extraction.py": "0ff54a9dcedd01c29421760b10b293f2a44ecec35fab7c7943e7a933ef93d728",
+      "src/bp_monitor_att_fusion/beat_guard.py": "8b314d9caae7856672d22535f34ad8ab03506cf38ed61f205d423d0e5adb0bea",
+      "src/bp_monitor_att_fusion/beat_preparation.py": "c71021787a80f627c28f075da96103bd1baf8a0bf7a019f047355d73eb42556e",
+      "src/bp_monitor_att_fusion/beat_runtime.py": "c63cb948624da6d607fc812e926be3d1f2fb0b3126b00fb8190b644ff048a625"
+    },
+    "bundle_manifest_sha256": "0f07adb5e0a03d6acaddd9b8e5fcc5782367507f0f75e7d088717e5fc4a8e3a2",
+    "cache_manifest_sha256": "ca2193d535eb053581ba75eb15b97da2da7f0ed0f1c75b48a16fe38794aa2bd1",
+    "configuration_sha256": "375cb8901f38f5b771ef945621eb6ad0b9bae5463189d4b4b5f1d68b23d89dc8",
+    "split_manifest_sha256": "57a84f3927aee0e4c241b004d5d0c4a0204844b65714d0c1ee81b498560d267a",
+    "verification_script_sha256": "65f120a1faab3ae8d6b276648691533a8d92ab67ac3d5e25f6424f09815538c9"
+  },
+  "rejection_checks": {
+    "completed_cache": true,
+    "completed_preparation": true,
+    "corrupt_preprocessing": true,
+    "incompatible_config": true
+  },
+  "relocation": {
+    "full_input_identity_verified": true,
+    "raw_files_linked": 1003,
+    "saved_state_and_replay_exact": true,
+    "temporary_links_removed": true
+  },
+  "saved_preprocessing_replay_without_refitting": true,
+  "schema_version": 1,
+  "selection_performed": false,
+  "source_IDs_subjects_and_partitions_exact": true,
+  "status": "passed",
+  "test_prepared": false,
+  "training_epoch_dry_runs": [
+    {
+      "augmented_epoch_sha256": "6159bf3fb9c3e2f1f83e80db2953706a3339e990a6efd2c78ed15590a649d167",
+      "batches": 46,
+      "beat_rng_sha256": "7e3a16babd0059375556a3189244dab9840e1bbb7114d7c1efb42b7e3eda2600",
+      "context_rng_sha256": "70ec74c3172a9190501809ee672b33a8c5c14febde623d859eb780b79adf7d39",
+      "last_batch": 16,
+      "rows": 2896,
+      "seed": 0
+    },
+    {
+      "augmented_epoch_sha256": "e1436287057fc7bc6c0716778d561fdb66ebd478d6ef911d251288e41dc1fece",
+      "batches": 46,
+      "beat_rng_sha256": "52bc608611e9b2dc0d372b182be6386b70c95b6da3115bf4bc5954b07e441a88",
+      "context_rng_sha256": "8d5a5cefa8ce3b00fd02084070538fedfd592fa06dfdf868cdde93ee2845a3b8",
+      "last_batch": 16,
+      "rows": 2896,
+      "seed": 1
+    },
+    {
+      "augmented_epoch_sha256": "8afd056630a963929a4230e024c1c822c484700d80e6206ab7d659f0ccf4b808",
+      "batches": 46,
+      "beat_rng_sha256": "fd728536cd86052120280f614db29be96b38a21d6b300ec3d7f21d9aa191ec02",
+      "context_rng_sha256": "1030f2398029c1bd3f35458c72cb55ac3658f0e8c982723c0ef9ca6e4f00c7bf",
+      "last_batch": 16,
+      "rows": 2896,
+      "seed": 2
+    }
+  ],
+  "training_performed": false
+}

@@ -1,0 +1,65 @@
+{
+  "backend": {
+    "cpu_threads": 4,
+    "cublas_workspace_config": ":4096:8",
+    "cuda_available": true,
+    "cuda_version": "12.8",
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true,
+    "cudnn_tf32": false,
+    "cudnn_version": 91900,
+    "deterministic_algorithms": true,
+    "device": "cuda:0",
+    "device_name": "NVIDIA GeForce RTX 4090",
+    "device_type": "cuda",
+    "matmul_tf32": false,
+    "mixed_precision": false,
+    "nondeterministic_operation": "error",
+    "precision": "float32",
+    "torch_version": "2.11.0+cu128"
+  },
+  "checks": {
+    "matched_global_v1": {
+      "checkpoint_file_count_each": 3,
+      "completed_training_only_fits": 3,
+      "exact_epoch_boundary_resume": true,
+      "final_and_best_saved_predictions_exact": true,
+      "intentional_interruption_after_epoch": 1,
+      "monitoring_on_off_identical_training": true,
+      "optimizer_updates": 12,
+      "parameter_count": 361794,
+      "shared_initialization_matches_M4": true
+    },
+    "temporal_patch_v1": {
+      "checkpoint_file_count_each": 3,
+      "completed_training_only_fits": 3,
+      "exact_epoch_boundary_resume": true,
+      "final_and_best_saved_predictions_exact": true,
+      "intentional_interruption_after_epoch": 1,
+      "monitoring_on_off_identical_training": true,
+      "optimizer_updates": 12,
+      "parameter_count": 361794,
+      "shared_initialization_matches_M4": true
+    }
+  },
+  "control_manifest_sha256": "2ebfd9fa3a69292e8aad1cc3b854f8e6ec3800b728cf2c34d24fd5f34ce21ef8",
+  "local_receipt": "results/track1/att_fusion/m5_cls_readout_v1/cuda_preflight/verification.json",
+  "local_receipt_sha256": "d9c4181ae3bdc7fc5917c35a650854844d1d3b6a35d11cb8204d56f019700559",
+  "prepared_manifest_sha256": "8f0a4b21c4486db41bf7be629f91b6d77105209aa205ff44e578d946b440e616",
+  "preprocessing_state_sha256": "d9d00edde7c0bca07723ad717519fc35d4b1023a564e92c1ba988f453a5b96a3",
+  "qa_final_scores_not_development_results": true,
+  "schema_version": 1,
+  "scope": "training_only_cuda_prerequisite",
+  "script_sha256": "b9154a534ebf04a5ccfb5421484e337e24e39128c4b618263dfdb382dae3cb26",
+  "sources": {
+    "scripts/run_track1_att_fusion_readout.py": "e77a89b76523fd2eafdbfa83abd8b50cc95e046866aeff5ab27cca1d1b5decec",
+    "src/bp_monitor_att_fusion/readout_analysis.py": "718a7b8107516a9659c855f70ddb9b563144bd7a9bee280f6621e494b6429544",
+    "src/bp_monitor_att_fusion/readout_engine.py": "8100c8f0526c38c0aa01999109adc2062b47c220a062bc910c5f51966938b403",
+    "src/bp_monitor_att_fusion/readout_models.py": "2a30742bb043e961f4be01cc83d3565592559a5cea10248e48f242ddde64f211",
+    "src/bp_monitor_att_fusion/readout_study.py": "d25220d5be3bc049b1e89935f133d0ace889eaa73aae6b1966d134b75159f8de"
+  },
+  "status": "passed",
+  "total_optimizer_updates": 24,
+  "total_training_only_fits": 6,
+  "validation_subjects_used_for_fitting_or_monitoring": false
+}

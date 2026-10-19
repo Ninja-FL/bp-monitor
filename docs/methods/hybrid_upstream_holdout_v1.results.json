@@ -1,0 +1,232 @@
+{
+  "run": "20261012_holdout_v1",
+  "status": "complete",
+  "upstream_commit": "f6b0c58c47bd7a958dab013472b2908128d65020",
+  "device": "cpu",
+  "cache_fingerprint": "f746ab28e8401e7d538bb82906e7c9b96823f74d1fba91f52c5233b0379d5d72",
+  "weight": 0.6000000000000001,
+  "validation_metrics": {
+    "blend_high_bp": {
+      "DBP_MAE": 5.28116838642637,
+      "SBP_MAE": 7.587828222541793,
+      "weighted_MAE": 6.665164288095625
+    },
+    "blend_raw": {
+      "DBP_MAE": 5.3800471726429535,
+      "SBP_MAE": 7.696911600260256,
+      "weighted_MAE": 6.770165829213335
+    },
+    "blend_round_corrected": {
+      "DBP_MAE": 5.212583181755376,
+      "SBP_MAE": 7.504289125554181,
+      "weighted_MAE": 6.587606748034659
+    },
+    "blend_subject_average": {
+      "DBP_MAE": 5.2117818419173085,
+      "SBP_MAE": 7.534046364948632,
+      "weighted_MAE": 6.605140555736103
+    },
+    "fusion_raw": {
+      "DBP_MAE": 5.422430222864309,
+      "SBP_MAE": 7.9772390081078965,
+      "weighted_MAE": 6.955315494010462
+    },
+    "fusion_subject_average": {
+      "DBP_MAE": 5.153570023426035,
+      "SBP_MAE": 7.670702213477037,
+      "weighted_MAE": 6.663849337456636
+    },
+    "gbm_raw": {
+      "DBP_MAE": 5.568892435762448,
+      "SBP_MAE": 7.643654005768036,
+      "weighted_MAE": 6.8137493777658005
+    },
+    "gbm_subject_average": {
+      "DBP_MAE": 5.444289145589543,
+      "SBP_MAE": 7.566037759276412,
+      "weighted_MAE": 6.7173383138016645
+    }
+  },
+  "existing_comparisons": [
+    {
+      "DBP_MAE": 5.54732275868272,
+      "SBP_MAE": 7.706091875117639,
+      "model": "Existing lgbm (all)",
+      "source_sha256": "fccd43506b60b8c10cf6d92043d30081d4d788f703ad653440568db5913c5265",
+      "weighted_MAE": 6.842584228543671
+    },
+    {
+      "DBP_MAE": 5.949272011077037,
+      "SBP_MAE": 9.004402706393417,
+      "model": "Existing ridge (ppg_ecg_pat_demo)",
+      "source_sha256": "bf0a0ea443cc12193df13073621296ac5f9c530457ed4f66265a5ca248247735",
+      "weighted_MAE": 7.782350428266865
+    },
+    {
+      "DBP_MAE": 6.380303350291252,
+      "SBP_MAE": 8.084780959576737,
+      "model": "Existing svr (demo)",
+      "source_sha256": "3f19ae7c33a1bfcf8ba0276d38f8439cb237809ac13b79879b4a16333210f0c7",
+      "weighted_MAE": 7.402989915862543
+    },
+    {
+      "DBP_MAE": 6.302614486019914,
+      "SBP_MAE": 8.198015371080261,
+      "model": "Existing CNN\u2013BiLSTM",
+      "source_sha256": "e695d0277da1e9eb181e2af118f38c327456a7c03d6d95ea3c1338aa7e75d6df",
+      "weighted_MAE": 7.439855017056122
+    }
+  ],
+  "counts": {
+    "train_subjects": 720,
+    "validation_subjects": 180,
+    "train_records": 2896,
+    "validation_records": 724,
+    "final_train_records": 3620,
+    "test_records": 401,
+    "failed_extraction_records": 0
+  },
+  "environment": {
+    "packages": {
+      "PyYAML": "6.0.3",
+      "joblib": "1.6.0",
+      "lightgbm": "4.7.0",
+      "numpy": "2.5.3",
+      "pandas": "3.0.6",
+      "pytorch-lightning": "2.6.6",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "torch": "2.11.0+cu128"
+    },
+    "platform": "Linux-7.0.0-34-generic-x86_64-with-glibc2.39",
+    "python": "3.13.15"
+  },
+  "implementation_sources": {
+    "scripts/run_track1_hybrid.py": "8f35c8f713ee618c52db6ae909d984e1885d8029ca67974c19e1065ed7af89a0",
+    "src/bp_monitor_hybrid/__init__.py": "ff884a265c1f0d2b0c56347c0cddb8a2174bbce57e3bb486102d26246072e053",
+    "src/bp_monitor_hybrid/blending.py": "38ec745f31076ed3ee0133beb64f02514400bb1defdf875121f73ac8d79a7616",
+    "src/bp_monitor_hybrid/experiment.py": "a67a6a3373cfdbf7d9e8e3b0c70847696136104be927a2c61727af3064f0c026",
+    "src/bp_monitor_hybrid/extraction.py": "f7683555668290b38576caad75e2cb3f68a235ca198276877e773535fc015e6f",
+    "src/bp_monitor_hybrid/models.py": "f129bc4b11f8eb2200d3a2e1c2a390fe98eb34ade7f49a52c4a4240f43876799",
+    "src/bp_monitor_hybrid/runtime.py": "70fa803b760b0d7e99290b18b95501ea7a402ca29f5c02bc5e3e61fdd1f7569d",
+    "src/bp_monitor_hybrid/upstream/01_extract.py": "fe8fb01291236e637836a2b7ce7f41ed5777803e8d2c85ea1ac543a7c2b2c594",
+    "src/bp_monitor_hybrid/upstream/02_train_gbm.py": "d2fc899bf9a459a34b0a38c1f74c28680d4d5f96a92642cefad19866a2e6beba",
+    "src/bp_monitor_hybrid/upstream/03_train_fusion.py": "b7e11acee70892c69431053484b0a3f56c1124775293d48fbd68d00bede0c7f9",
+    "src/bp_monitor_hybrid/upstream/04_blend.py": "052b59480a1093ccd699dc87733b5634820c5c3bb197e3ba98f16e2be3ac31f5",
+    "src/bp_monitor_hybrid/upstream/NOTICE.md": "73a573b8ef7503c67c6b4d178183cb205a25e9f42fdae607656fd2cf623e2730",
+    "src/bp_monitor_hybrid/upstream/manifest.json": "1ebf7de2b949f682f733664e536b5f2c291d81a604728cdfeae5c2106b8d764b",
+    "src/bp_monitor_hybrid/upstream/t1_common.py": "da2b53287c974ce978bab631f77bec35bf642d3e75af66485d40039727eb5336"
+  },
+  "acceptance": {
+    "status": "passed",
+    "unchanged_historical_files": 3213,
+    "unchanged_existing_packages": 62,
+    "added_packages": {
+      "pandas": "3.0.6"
+    },
+    "changed_historical_files": [],
+    "changed_existing_packages": {},
+    "original_tests": {
+      "passed": 118
+    },
+    "hybrid_tests": {
+      "passed": 52
+    },
+    "pip_check": "passed",
+    "run": "20261012_holdout_v1",
+    "saved_model_verification": {
+      "development": {
+        "bundle_sha256": "369494637b8bd7a80fcaee6aae6ac7be7d0d99232374e89f3e89398ec108403a",
+        "metrics": {
+          "blend_high_bp": {
+            "DBP_MAE": 5.28116838642637,
+            "SBP_MAE": 7.587828222541793,
+            "weighted_MAE": 6.665164288095625
+          },
+          "blend_raw": {
+            "DBP_MAE": 5.3800471726429535,
+            "SBP_MAE": 7.696911600260256,
+            "weighted_MAE": 6.770165829213335
+          },
+          "blend_round_corrected": {
+            "DBP_MAE": 5.212583181755376,
+            "SBP_MAE": 7.504289125554181,
+            "weighted_MAE": 6.587606748034659
+          },
+          "blend_subject_average": {
+            "DBP_MAE": 5.2117818419173085,
+            "SBP_MAE": 7.534046364948632,
+            "weighted_MAE": 6.605140555736103
+          },
+          "fusion_raw": {
+            "DBP_MAE": 5.422430222864309,
+            "SBP_MAE": 7.9772390081078965,
+            "weighted_MAE": 6.955315494010462
+          },
+          "fusion_subject_average": {
+            "DBP_MAE": 5.153570023426035,
+            "SBP_MAE": 7.670702213477037,
+            "weighted_MAE": 6.663849337456636
+          },
+          "gbm_raw": {
+            "DBP_MAE": 5.568892435762448,
+            "SBP_MAE": 7.643654005768036,
+            "weighted_MAE": 6.8137493777658005
+          },
+          "gbm_subject_average": {
+            "DBP_MAE": 5.444289145589543,
+            "SBP_MAE": 7.566037759276412,
+            "weighted_MAE": 6.7173383138016645
+          }
+        },
+        "prediction_max_absolute_difference": {
+          "fusion": 0.0,
+          "fusion_per_seed": 0.0,
+          "gbm": 0.0,
+          "gbm_per_seed": 0.0,
+          "stage_blend_high_bp": 0.0,
+          "stage_blend_raw": 0.0,
+          "stage_blend_round_corrected": 0.0,
+          "stage_blend_subject_average": 0.0,
+          "stage_fusion_raw": 0.0,
+          "stage_fusion_subject_average": 0.0,
+          "stage_gbm_raw": 0.0,
+          "stage_gbm_subject_average": 0.0
+        },
+        "records": 724,
+        "status": "passed"
+      },
+      "final": {
+        "bundle_sha256": "7c31ce6376d38259ce4ce7e01558bfa4ba946fe07ea20bb592db4f09aaa2b924",
+        "metrics": {},
+        "prediction_max_absolute_difference": {
+          "fusion": 0.0,
+          "fusion_per_seed": 0.0,
+          "gbm": 0.0,
+          "gbm_per_seed": 0.0,
+          "stage_blend_high_bp": 0.0,
+          "stage_blend_raw": 0.0,
+          "stage_blend_round_corrected": 0.0,
+          "stage_blend_subject_average": 0.0,
+          "stage_fusion_raw": 0.0,
+          "stage_fusion_subject_average": 0.0,
+          "stage_gbm_raw": 0.0,
+          "stage_gbm_subject_average": 0.0
+        },
+        "records": 401,
+        "status": "passed"
+      }
+    },
+    "upstream_real_data_gbm_parity": {
+      "maximum_absolute_difference_mmhg": 0.0,
+      "reference": "Pinned upstream gbm_fit_predict, seed0, n_jobs4 execution limit; no algorithm changes",
+      "status": "passed",
+      "validation_records": 724
+    }
+  },
+  "submission_sha256": {
+    "sub_blend.csv": "1e534b3dec56c596848d7a12d2024e0bc8e91c23c5791e4e104aa7bc9bd9f9de",
+    "sub_blend_aami.csv": "e4a2ff8158071b6a2db6543a8467f68009e187b02d21aaa1a14b4dcaaf3d04b3"
+  },
+  "local_artifacts": "results/track1/hybrid_upstream/20261012_holdout_v1"
+}

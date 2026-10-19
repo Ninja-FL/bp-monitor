@@ -1,0 +1,225 @@
+{
+  "created_utc": "2026-10-16T10:03:49.712933+00:00",
+  "delivered_files": [
+    {
+      "path": "scripts/audit_track1_att_fusion_bs1.py",
+      "sha256": "3d4ed28cf2ad6646ce1b0dccb9888126160f9f78b38a83024561cb93379bb583"
+    },
+    {
+      "path": "src/bp_monitor_att_fusion/tests/test_bs1_audit.py",
+      "sha256": "eefdc6804ed23801d0278434f1f564d8a231abc5fcf2d6e0ce7f7e36dc86902f"
+    },
+    {
+      "path": "src/bp_monitor_att_fusion/tests/test_bs1_protocol.py",
+      "sha256": "58aa6922aab624d49827ad35150c2f1716d86137f787756e42a5b69a94db6a1d"
+    },
+    {
+      "path": "configs/methods/att_fusion/beat_sequence_v1.yaml",
+      "sha256": "375cb8901f38f5b771ef945621eb6ad0b9bae5463189d4b4b5f1d68b23d89dc8"
+    },
+    {
+      "path": "dev_plans/att_fusion/README.md",
+      "sha256": "8c4e8455a6cc718a2588e9baccb5de68f6bf1e9d971a9cbebdd200ea5313e331"
+    },
+    {
+      "path": "dev_plans/att_fusion/beat_sequence_v1/01_input_audit_and_protocol.md",
+      "sha256": "cb09da83958f85ac1aefb4755dec8adf29ba5846e4d7da3fe26270759d2bbf46"
+    }
+  ],
+  "frozen_comparison": {
+    "arms": [
+      "average_waveform",
+      "mean_beat_embeddings",
+      "unordered_beat_attention",
+      "timed_beat_attention"
+    ],
+    "beats_per_recording": 32,
+    "epochs": 32,
+    "fits": 12,
+    "learning_rate": 0.002,
+    "new_development_fits_executed": 0,
+    "primary_checkpoint": "final_epoch",
+    "primary_contrasts": [
+      "mean_beat_embeddings minus average_waveform",
+      "timed_beat_attention minus unordered_beat_attention"
+    ],
+    "secondary_checkpoint": "earliest_best_validation",
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "total_development_updates": 17664,
+    "updates_per_fit": 1472
+  },
+  "implementation_complete": true,
+  "input_audit": {
+    "accepted_completion": {
+      "path": "results/track1/att_fusion/beat_sequence_v1/bs1_audit/complete.json",
+      "sha256": "31ebe66849395575f1aaa359b2559cbf1e313624b942ac98ac463e07296e98b6"
+    },
+    "aggregate": {
+      "path": "docs/methods/att_fusion/bs1_input_audit.json",
+      "sha256": "61cf514c989e25037a7d3f6d84e1f29a655f2b86a5ffd57ab646beeae40a2d51"
+    },
+    "all_parent_scalar_features_exact": true,
+    "all_parent_templates_exact": true,
+    "counts": {
+      "boundary_rejected_beats": 2785,
+      "decreasing_candidate_steps": 0,
+      "decreasing_in_bounds_steps": 0,
+      "direct_r_recordings": 2010,
+      "duplicate_candidate_centres": 0,
+      "duplicate_in_bounds_centres": 0,
+      "effective_pool_near_zero_scale_channels": 0,
+      "effective_upstream_all_beat_fallback_recordings": 1,
+      "effective_upstream_pool_beats": 194343,
+      "extraction_failures": 0,
+      "guided_r_recordings": 800,
+      "in_bounds_beats": 208880,
+      "nonfinite_correlations": 0,
+      "quality_rejected_beats": 14600,
+      "quality_retained_beats": 194280,
+      "recordings": 2896,
+      "subjects": 720,
+      "unavailable_r_recordings": 86,
+      "usable_r_but_zero_retained_beats": 0,
+      "zero_acc_with_usable_r": 12
+    },
+    "independent_check_count": 37443,
+    "independent_verification": {
+      "path": "results/track1/att_fusion/beat_sequence_v1/bs1_independent_verification.json",
+      "sha256": "bb2e2740b94d7ddf179a6424906eb19381a71d17e153133f4c7a2c1406fc46ab"
+    },
+    "k32": {
+      "available_sequences_with_padding": 112,
+      "full_sequences": 2698,
+      "median_selected_span_seconds": 57.11,
+      "unavailable_sequences": 86
+    },
+    "status": "accepted_run_checks_passed",
+    "status_limitation": "Accepted inventory checks and independent summary recomputation do not resolve the failed numerical replays."
+  },
+  "method": "att_fusion",
+  "milestone": "BS1",
+  "milestone_complete": false,
+  "numerical_replay": {
+    "cause": "Not established; no claim of harmless rounding.",
+    "earlier_exact_parity_attempts_retained": 2,
+    "final_bounded_instrumented_replay": {
+      "interpretation": "This full pass succeeded; it does not establish the cause or downstream impact of prior failed calls.",
+      "receipt": {
+        "path": "results/track1/att_fusion/beat_sequence_v1/bs1_full_diagnostic/diagnostics.json",
+        "sha256": "7f1b6f75f987478a03ca021a8880bfec520766ec74de4272b7fbaf518a919f18"
+      },
+      "status": "no_anomaly_reproduced_in_this_bounded_diagnostic",
+      "summary": {
+        "all_accepted_descriptors_exact": true,
+        "all_parent_templates_exact": true,
+        "anomaly_recordings": 0,
+        "descriptor_mismatch_recordings": 0,
+        "elapsed_seconds": 222.66938549099723,
+        "maximum_scalar_absolute_difference": 0.0,
+        "recordings": 2896,
+        "scalar_discrepancy_keys": [],
+        "scalar_discrepancy_recordings": 0,
+        "subjects": 720,
+        "template_mismatch_recordings": 0
+      }
+    },
+    "fixed_scalar_tolerance": {
+      "atol": 1e-12,
+      "rtol": 1e-10
+    },
+    "focused_replay": {
+      "anomaly_reproduced": false,
+      "receipt": {
+        "path": "results/track1/att_fusion/beat_sequence_v1/bs1_replay_diagnostics/diagnostics.json",
+        "sha256": "d04a22b935e0a0d8f34a26cca3d385cb2a0316e825d080af0de7f3e4fb273593"
+      },
+      "recording_executions": 160
+    },
+    "independent_serial_replay": {
+      "feature": "ppg_regular",
+      "first_observed_absolute_scalar_difference": 3.6453819585169356e-07,
+      "original_failed_calls_downstream_array_impact": "Unknown: scalar guard rejected calls before their template/beat comparisons.",
+      "receipt": {
+        "path": "results/track1/att_fusion/beat_sequence_v1/bs1_serial_verification/verification.json",
+        "sha256": "8ef0f1950ec9b4b8605751d36f36704f5f4495f3423703f7e9b8eb84270cd434"
+      },
+      "recordings_committed": 2876,
+      "subjects_committed": 715,
+      "subjects_rejected": 5
+    },
+    "resume_incident": {
+      "path": "results/track1/att_fusion/beat_sequence_v1/bs1_audit_resume_incident.json",
+      "sha256": "b27caa1f180ed9eafadddecbc68dfbaf6332614ae3a32230c3c345cda11bee55"
+    },
+    "status": "unresolved",
+    "tolerance_widened_after_final_source_failures": false
+  },
+  "participant_level_artifacts": "Retained only under ignored local result/report namespaces; this portable record contains aggregate counts and hashes.",
+  "remaining_acceptance_gate": {
+    "existing_context_inputs": "Continue reading the unchanged verified parent cache.",
+    "prohibited_shortcuts": [
+      "Do not widen tolerances to accept discrepant production shards.",
+      "Do not substitute successful repeated runs for evidence about failed executions.",
+      "Do not accept a production beat cache or begin model fitting through this unresolved gate."
+    ],
+    "requirement": "Capture a recurrence before rejection and establish its effect on detector period/landmarks, paired beat arrays, timestamps and quality masks, or establish a verified deterministic extraction fix.",
+    "status": "open"
+  },
+  "schema_version": 1,
+  "scope": "Training-only individual-beat input audit and frozen comparison protocol; no production beat cache or new development fits.",
+  "status": "implementation_delivered_acceptance_open",
+  "study": "beat_sequence_v1",
+  "verification": {
+    "new_bs1_tests": 18,
+    "preservation": {
+      "before_snapshot": {
+        "path": "results/track1/att_fusion/beat_sequence_v1/bs1_preservation_before.json",
+        "sha256": "2da7472992f807c4e857e9018393135ab311086c6209505761bead34c5c21f27"
+      },
+      "changed_protected_files": 0,
+      "installed_distribution_count": 63,
+      "living_guide": "Updated as requested; pre-edit hash retained separately in the before snapshot.",
+      "package_inventory_unchanged": true,
+      "protected_file_count": 5313,
+      "status": "passed"
+    },
+    "status": "passed_with_separate_open_raw_replay_gate",
+    "test_total": 451,
+    "tests": [
+      {
+        "command": "/home/hshi/anaconda3/envs/bp-monitor/bin/python -m unittest discover -s tests -q",
+        "count": 118,
+        "log": {
+          "path": "results/track1/att_fusion/beat_sequence_v1/bs1_original_tests.log",
+          "sha256": "6b5267bf93f2e81806eca64bcc065084802a360376d7bcb062c9533e502dfe82"
+        },
+        "status": "passed",
+        "suite": "original"
+      },
+      {
+        "command": "/home/hshi/anaconda3/envs/bp-monitor/bin/python -m unittest discover -s src/bp_monitor_hybrid/tests -q",
+        "count": 52,
+        "log": {
+          "path": "results/track1/att_fusion/beat_sequence_v1/bs1_hybrid_tests.log",
+          "sha256": "e524131b8b47505bf640af5727975fc78ccd60551c784ce495856a69cd9c0432"
+        },
+        "status": "passed",
+        "suite": "hybrid"
+      },
+      {
+        "command": "/home/hshi/anaconda3/envs/bp-monitor/bin/python -m unittest discover -s src/bp_monitor_att_fusion/tests -q",
+        "count": 281,
+        "log": {
+          "path": "results/track1/att_fusion/beat_sequence_v1/bs1_attention_tests.log",
+          "sha256": "86dcbeb0e61712b5cc1baf012769fce6627fcf759d7ff5836a84878e0a9766f3"
+        },
+        "status": "passed",
+        "suite": "attention"
+      }
+    ]
+  }
+}

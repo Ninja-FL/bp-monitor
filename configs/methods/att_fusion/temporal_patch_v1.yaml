@@ -1,0 +1,150 @@
+# M1 protocol specification; the att_fusion training entry point is not implemented.
+schema_version: 1
+method: att_fusion
+study: temporal_patch_v1
+protocol_date: '2026-10-12'
+protocol: dev_plans/att_fusion/01_protocol_and_alignment.md
+upstream_commit: f6b0c58c47bd7a958dab013472b2908128d65020
+data_root: data/bhi-2026-data-challenge-competition-track1
+parent_cache: data/processed/track1/hybrid_upstream/f746ab28e8401e7d538bb82906e7c9b96823f74d1fba91f52c5233b0379d5d72
+parent_manifest_sha256: 00a2305228d80694d6ed019be1c1f03059e5a66a19370db404178e66ae4f6675
+split_manifest: reproducibility/track1/subject_holdout_80_20_seed42.json
+split_manifest_sha256: 57a84f3927aee0e4c241b004d5d0c4a0204844b65714d0c1ee81b498560d267a
+historical_run: results/track1/hybrid_upstream/20261012_holdout_v1
+result_root: results/track1/att_fusion/temporal_patch_v1
+report_root: reports/track1/att_fusion/temporal_patch_v1
+partitions:
+  train: {subjects: 720, recordings: 2896}
+  validation: {subjects: 180, recordings: 724}
+  test_use: inventory_integrity_only
+inputs:
+  stream_order: [tab, ppg_morph, ecg_r, ppg_r, acc]
+  tab_values: 309
+  ppg_morph_channels: 16
+  paired_cache_key: ecg
+  paired_channel_order: [ecg, infrared, red, green, blue]
+  paired_ecg_channels: 1
+  paired_ppg_channels: 4
+  acc_channels: 3
+  acc_scalars: 7
+  views: 5
+  samples_per_view: 120
+  sample_rate_hz: 100
+  split_pair_after: view_selection_and_noise
+  preprocessing: upstream_make_arrays_with_training_only_statistics_and_target_center
+  availability: upstream_ecg_ok_for_ecg_r_ppg_r_acc
+  zero_signal_availability_heuristic: false
+  retain_all_recordings: true
+architecture:
+  variants: [matched_global_v1, temporal_patch_v1]
+  wave_backbone: upstream_wave_encoder_convolutions_and_derivative
+  paired_width: 48
+  pair_feature_shape: [96, 30]
+  global_summary: upstream_mean_max_dropout_linear_gelu
+  local_projection: dropout_linear_96_to_64_gelu
+  position:
+    kind: fixed_sinusoidal
+    coordinate: j_minus_5
+    denominator_base: 10000
+    dimension: 64
+    applied_before_global_compression: true
+    applied_to: present_paired_streams_only
+  attention_tokens:
+    matched_global_v1: mean_of_position_encoded_tokens_per_paired_stream
+    temporal_patch_v1: all_30_position_encoded_tokens_per_paired_stream
+  sequence_lengths: {matched_global_v1: 6, temporal_patch_v1: 64}
+  stream_type_embeddings: learned_5_by_64_normal_std_0.02
+  missing_stream: one_learned_token_with_type_and_no_position
+  missing_temporal_padding: mask_remaining_29_keys
+  transformer:
+    layers: 2
+    dimension: 64
+    heads: 4
+    feedforward: 128
+    dropout: 0.2
+    norm_first: true
+    activation: gelu
+    initialization: upstream_style_cloned_layer
+  readout: updated_cls_plus_same_five_original_global_summaries
+  head: dropout_linear_384_to_96_gelu_dropout_linear_96_to_2
+  dropout: 0.2
+  expected_parameters_each: 417218
+training:
+  seeds: [0, 1, 2]
+  epochs: 8
+  checkpoint: final_epoch
+  batch_size: 64
+  optimizer: AdamW
+  learning_rate: 0.002
+  weight_decay: 0.05
+  betas: [0.9, 0.999]
+  epsilon: 1.0e-8
+  amsgrad: false
+  scheduler:
+    name: OneCycleLR
+    total_steps: 368
+    max_lr: 0.002
+    pct_start: 0.15
+    anneal_strategy: cos
+    cycle_momentum: true
+    base_momentum: 0.85
+    max_momentum: 0.95
+    div_factor: 25.0
+    final_div_factor: 10000.0
+    three_phase: false
+  gradient_clip_norm: 1.0
+  loss: mean_over_recordings_of_weighted_absolute_standardized_error
+  target_order: [sbp, dbp]
+  target_weights: [0.6, 0.4]
+  target_center: training_partition_mean_float32
+  target_scale: 12.0
+  waveform_noise_std: 0.03
+  waveform_noise_order: [ppg, ecg, acc]
+  view_draw_order: [ppg, ecg, acc]
+  modality_dropout: 0.15
+  dropout_group_order: [ppg_morph, paired_ecg_ppg, acc]
+  data_rng: cpu_torch_generator_seed_10000_plus_model_seed
+  data_draw_order: epoch_permutation_then_each_batch_views_noise_modality_dropout
+  model_rng: torch_and_numpy_model_seed
+  precision: float32
+  mixed_precision: false
+  deterministic_algorithms: true
+  nondeterministic_operation: error
+  cudnn_benchmark: false
+  cudnn_deterministic: true
+  tf32: false
+  cublas_workspace_config: ':4096:8'
+  cpu_threads: 4
+  device: auto_cuda_else_cpu_fixed_for_entire_comparison
+  validation_during_epochs: false
+  early_stopping: false
+inference:
+  batch_size: 512
+  view_policy: same_fixed_view_across_all_streams_then_mean_predictions_over_5_views
+  seed_ensemble: mean_predictions_over_3_seeds
+  postprocessing: none
+budget:
+  development_fits: 6
+  additional_search: false
+  cross_validation: false
+  final_refit: false
+  test_prediction: false
+  smoke_scope: training_only_correctness_no_model_selection
+selection:
+  primary: raw_recording_weighted_mae
+  delta: temporal_minus_matched_global
+  numerical_tolerance: 1.0e-9
+  bootstrap:
+    unit: validation_subject
+    draws: 10000
+    seed: 20261012
+    rng: numpy_default_rng
+    subject_order: sorted_frozen_validation_subject_ids
+    interval: percentile_2.5_97.5_linear_quantiles
+    statistic: recording_weighted_mae_difference_of_fixed_seed_ensembles
+  promising: upper_ci_below_negative_tolerance_and_two_of_three_seeds_improve_and_neither_target_worsens
+  negative: lower_ci_above_positive_tolerance
+  otherwise: inconclusive
+  advance_temporal_only_if: promising
+  default_comparator: matched_global_v1
+  automatic_follow_up_training: false

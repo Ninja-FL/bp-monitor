@@ -1,0 +1,13 @@
+{
+  "repository": "https://github.com/Ninja-FL/Hybrid-model-BP",
+  "commit": "f6b0c58c47bd7a958dab013472b2908128d65020",
+  "files": {
+    "01_extract.py": "fe8fb01291236e637836a2b7ce7f41ed5777803e8d2c85ea1ac543a7c2b2c594",
+    "02_train_gbm.py": "d2fc899bf9a459a34b0a38c1f74c28680d4d5f96a92642cefad19866a2e6beba",
+    "03_train_fusion.py": "b7e11acee70892c69431053484b0a3f56c1124775293d48fbd68d00bede0c7f9",
+    "04_blend.py": "052b59480a1093ccd699dc87733b5634820c5c3bb197e3ba98f16e2be3ac31f5",
+    "t1_common.py": "da2b53287c974ce978bab631f77bec35bf642d3e75af66485d40039727eb5336",
+    "README.md": "437a660dd7948519c9f43a139183d8565a158adb5734745d857dd659caf08e12",
+    "requirements.txt": "5d83259d5fb789c68d29ee1ed10ad0d7fc3c69cda49e95087c2ed1b760c579cb"
+  }
+}
