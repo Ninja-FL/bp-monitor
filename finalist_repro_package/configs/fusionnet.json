@@ -1,0 +1,18 @@
+{
+  "method": "fusionnet",
+  "label": "FusionNet: mean beat embeddings",
+  "reference_csv": "reference_submissions/02_fusionnet_mean_beat_embeddings_full900_per_record.csv",
+  "component_directories": [
+    "neural"
+  ],
+  "component_aggregation": "equal mean over three seeds",
+  "lightgbm_weight": 0.0,
+  "fusionnet_weight": 1.0,
+  "stretch_k": 1.0,
+  "stretch_medians": [
+    115.0,
+    74.5
+  ],
+  "subject_averaging": false,
+  "round_correction": false
+}

@@ -1,0 +1,258 @@
+{
+  "checks": {
+    "aggregate_copy_exact": true,
+    "local_markdown_links": 33,
+    "phase2_completion_unchanged": true,
+    "renderer_compile": true,
+    "report_manifest": true,
+    "selected_components_and_alpha_match_acceptance": true
+  },
+  "created_utc": "2026-10-22T15:04:53.223636+00:00",
+  "csv_rows": {
+    "dnn_raw_metrics.csv": 232,
+    "seed_spread.csv": 174
+  },
+  "documentation": {
+    "README.md": "eb83f607f1934a760ced4fed59d71b4df4f3b6f981b01f8f9180dfa30d55ceff",
+    "dev_plans/report_comparison_v1/05_phase3_results.md": "d6ee36ecaffb0b5774db0d1694db582b4ce6d929701bc33d74090e0fcc98b819",
+    "dev_plans/report_comparison_v1/phase3_input_provenance.md": "fc93ff28f4a7d3af261fae491bd3a669f7bdccc123e851716820c3e253106ff9",
+    "dev_plans/report_comparison_v1/phase3_results.json": "8d77f63b1180d5db152721a25d5e94f233c531a7438945ace7bd0f4a019420d3"
+  },
+  "execution_accounting": {
+    "completed_fits": 2,
+    "discarded_updates": 25,
+    "failed_attempts": 1,
+    "training_attempts": 3
+  },
+  "frozen_pins": {
+    "artifact_audit": {
+      "path": "dev_plans/report_comparison_v1/artifact_audit.json",
+      "sha256": "4d790dbabb4c97320442fc9a606fb62b951b418fc486cdc05760d8e863734f5d"
+    },
+    "inventory": {
+      "path": "dev_plans/report_comparison_v1/inventory.json",
+      "sha256": "57a6a6ef1731901d683549e65052e4584074f18dc538dd647a9008f68d4375f5"
+    },
+    "protocol": {
+      "path": "dev_plans/report_comparison_v1/01_protocol.md",
+      "sha256": "bbe5b41c0ef0ab719c741e066817f715b3f2175d338d14e51d3fc40fabe4a66c"
+    },
+    "split": {
+      "path": "reproducibility/track1/subject_holdout_80_20_seed42.json",
+      "sha256": "57a84f3927aee0e4c241b004d5d0c4a0204844b65714d0c1ee81b498560d267a"
+    }
+  },
+  "historical_preservation": {
+    "existing_files_checked": 602,
+    "expected_absent_files": 9,
+    "status": "passed"
+  },
+  "local_links": [
+    {
+      "source": "dev_plans/report_comparison_v1/05_phase3_results.md",
+      "target": "03_remaining_experiments.md"
+    },
+    {
+      "source": "dev_plans/report_comparison_v1/05_phase3_results.md",
+      "target": "phase3_input_provenance.md"
+    },
+    {
+      "source": "dev_plans/report_comparison_v1/05_phase3_results.md",
+      "target": "../../results/track1/report_neural_v1/20261022_baseline_v4/execution_amendment.json"
+    },
+    {
+      "source": "dev_plans/report_comparison_v1/05_phase3_results.md",
+      "target": "04_phase2_results.md"
+    },
+    {
+      "source": "dev_plans/report_comparison_v1/05_phase3_results.md",
+      "target": "phase3_results.json"
+    },
+    {
+      "source": "dev_plans/report_comparison_v1/05_phase3_results.md",
+      "target": "../../reports/track1/report_comparison_v1/20261022_raw/README.md"
+    },
+    {
+      "source": "dev_plans/report_comparison_v1/05_phase3_results.md",
+      "target": "../../results/track1/report_comparison_v1/20261022_raw_verification/verification.json"
+    },
+    {
+      "source": "dev_plans/report_comparison_v1/05_phase3_results.md",
+      "target": "phase3_verification.json"
+    },
+    {
+      "source": "dev_plans/report_comparison_v1/05_phase3_results.md",
+      "target": "../../results/track1/report_neural_v1/20261022_baseline_v4"
+    },
+    {
+      "source": "dev_plans/report_comparison_v1/05_phase3_results.md",
+      "target": "../../results/track1/report_neural_v1/20261022_baseline_v4_verification/verification.json"
+    },
+    {
+      "source": "dev_plans/report_comparison_v1/05_phase3_results.md",
+      "target": "../../results/track1/report_neural_v1/20261022_existing_v3"
+    },
+    {
+      "source": "dev_plans/report_comparison_v1/05_phase3_results.md",
+      "target": "../../results/track1/report_comparison_v1/20261022_raw"
+    },
+    {
+      "source": "dev_plans/report_comparison_v1/05_phase3_results.md",
+      "target": "../../configs/methods/report_neural_v1.json"
+    },
+    {
+      "source": "dev_plans/report_comparison_v1/05_phase3_results.md",
+      "target": "../../src/bp_monitor_report/neural_baseline.py"
+    },
+    {
+      "source": "dev_plans/report_comparison_v1/05_phase3_results.md",
+      "target": "../../src/bp_monitor_report/neural_existing.py"
+    },
+    {
+      "source": "dev_plans/report_comparison_v1/05_phase3_results.md",
+      "target": "../../src/bp_monitor_report/neural_comparison.py"
+    },
+    {
+      "source": "dev_plans/report_comparison_v1/05_phase3_results.md",
+      "target": "../../src/bp_monitor_report/neural_baseline_verify.py"
+    },
+    {
+      "source": "dev_plans/report_comparison_v1/05_phase3_results.md",
+      "target": "../../src/bp_monitor_report/neural_verify.py"
+    },
+    {
+      "source": "dev_plans/report_comparison_v1/05_phase3_results.md",
+      "target": "../../src/bp_monitor_report/neural_reporting.py"
+    },
+    {
+      "source": "README.md",
+      "target": "docs/results/track1/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "docs/REPRODUCIBILITY.md"
+    },
+    {
+      "source": "README.md",
+      "target": "docs/HYBRID_AND_ATTENTION_REPRODUCTION.md"
+    },
+    {
+      "source": "README.md",
+      "target": "dev_plans/att_fusion/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "dev_plans/att_fusion/12_updated_gbm_mean_beats_results.md"
+    },
+    {
+      "source": "README.md",
+      "target": "dev_plans/report_comparison_v1/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "dev_plans/report_comparison_v1/04_phase2_results.md"
+    },
+    {
+      "source": "README.md",
+      "target": "dev_plans/report_comparison_v1/05_phase3_results.md"
+    },
+    {
+      "source": "README.md",
+      "target": "scripts/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "docs/REPOSITORY_STRUCTURE.md"
+    },
+    {
+      "source": "README.md",
+      "target": "PROJECT_OVERVIEW.md"
+    },
+    {
+      "source": "README.md",
+      "target": "reproducibility/track1/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "references/TRACK1_METHODS_SURVEY.md"
+    },
+    {
+      "source": "README.md",
+      "target": "THIRD_PARTY_NOTICES.md"
+    }
+  ],
+  "phase": 3,
+  "phase4_pending": true,
+  "schema_version": 1,
+  "scientific_verification": {
+    "cnn": {
+      "max_prediction_difference_mmHg": 0.0,
+      "numerical_warning_count": 0,
+      "partition_replays": 12,
+      "path": "/home/hshi/Documents/MyRepos/bp-monitor/results/track1/report_neural_v1/20261022_baseline_v4_verification/verification.json",
+      "sha256": "802777a61ec43e603a6f6f879428d3a241382cb243bf2e308880bc59365f6028"
+    },
+    "comparison": {
+      "metric_sets": 352,
+      "path": "/home/hshi/Documents/MyRepos/bp-monitor/results/track1/report_comparison_v1/20261022_raw_verification/verification.json",
+      "sha256": "26c11ccb385299a4c0853dcf39f1c3be4fc16d6e10eaa84a033a2e119d9ea6e7"
+    },
+    "existing": {
+      "checkpoint_validation_states": 81,
+      "path": "/home/hshi/Documents/MyRepos/bp-monitor/results/track1/report_neural_v1/20261022_existing_v3/verification.json",
+      "sha256": "4e60677f77c8b8b7c12ec6865b2ff602da6f220de6d7d153f00ac1b1915a3335"
+    }
+  },
+  "selection": {
+    "alpha": 0.4,
+    "alpha_index": 4,
+    "best_by_architecture": {
+      "N01": "N01-01",
+      "N02": "N02-01",
+      "N03": "N03-02",
+      "N04": "N04-02",
+      "N05": "N05-01",
+      "N06": "N06-01",
+      "N07": "N07-01",
+      "N08": "N08-01",
+      "N09": "N09-01",
+      "N10": "N10-01"
+    },
+    "classical": "C09",
+    "dnn": "N08-01",
+    "tolerance": 1e-09
+  },
+  "source_files": {
+    "configs/methods/report_neural_v1.json": "bc955c1c2ab722939342d263a35756732b309b07c085c0ee5909c5dd750b5026",
+    "scripts/export_track1_report_neural.py": "2ccc24f3ec6c109fa1dc287b2cad7bcd5db0654307c2aedcf40c85cc9b3b2bf1",
+    "scripts/report_track1_report_comparison.py": "1b8ec0777efe35819d7b7afc075c9c985e8d681e8675244b8c2e317acb685e76",
+    "scripts/run_track1_report_baseline.py": "f8198dcd9707c8230ba8f372b863195c3aa3de6529084d72925a4b86f1340880",
+    "scripts/run_track1_report_comparison.py": "9b952664e8376af170fb45e75d689655537d86638c67afa016e910f36228ee27",
+    "scripts/verify_track1_report_baseline.py": "74f9a54f65add83d7a98b90a0b3ac7f0fd8a45290af5b812b2d8a2ca3f1dca96",
+    "scripts/verify_track1_report_neural.py": "22337ba17dcb32c19d80d5362dedc16d58043f962869aecea9103d0e2c57ee27",
+    "src/bp_monitor_report/neural_baseline.py": "5a4ee4dc3d9e50e8afc436cec491cf6b786f8bd3de86cf5bd72dcd3504577baf",
+    "src/bp_monitor_report/neural_baseline_verify.py": "f1d53348849e36868b7423f1aba4758e351e9ea567d8b3edd450731ff28b4a83",
+    "src/bp_monitor_report/neural_comparison.py": "3c7c4d11de99ab9f01d02429e1cfeeae77a617c119e98a7b62f2c559344243e5",
+    "src/bp_monitor_report/neural_existing.py": "9b05d2e1b57b1f88a13b58de6d45239cead8bd884877d245f366341d77a6157e",
+    "src/bp_monitor_report/neural_reporting.py": "40593f92007501a44ec6eba2363943053f104233c974cfcca24ef8e2ddb51e65",
+    "src/bp_monitor_report/neural_verify.py": "3afd24e436190ff57bafe011b5eede66537f64dd7483a8f8e3c9d305316d3050"
+  },
+  "status": "passed",
+  "study": "report_comparison_v1",
+  "unit_tests": {
+    "execution": "Separate targeted runs during implementation; no scientific fits in these tests",
+    "status": "passed",
+    "suites": {
+      "src/bp_monitor_report/tests/test_neural_baseline.py": 12,
+      "src/bp_monitor_report/tests/test_neural_baseline_verify.py": 10,
+      "src/bp_monitor_report/tests/test_neural_comparison.py": 8,
+      "src/bp_monitor_report/tests/test_neural_verify.py": 9,
+      "tests/test_report_neural_existing.py": 5
+    },
+    "total": 44
+  },
+  "zero_fit_stops": {
+    "preflight": 1,
+    "replay_startup": 1
+  }
+}

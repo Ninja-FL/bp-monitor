@@ -129,6 +129,17 @@ boosting rounds, refits on all 3,620 labeled recordings and checks its saved-mod
 prediction round trip. Pass `--resume` only for compatible interrupted outputs;
 use `--feature-cache` or `--sample-submission` for relocated copies of the inputs.
 
+## Matched FusionNet training and verification
+
+Run these commands from the repository root in the `bp-monitor` environment. The training launcher defaults to `configs/methods/report_matched_training_v2.json` and looks for the dataset under `data/` in the current checkout. The verifier resolves this dataset path from its working directory.
+
+```bash
+python scripts/run_track1_matched_fusion.py --output results/track1/matched_run --device cuda:0
+python scripts/verify_track1_matched_fusion.py --run results/track1/matched_run --output results/track1/matched_verification --device cuda
+```
+
+Use fresh output directories for new runs. To resume an interrupted v1 run, pass its existing training directory and `--config configs/methods/report_matched_training_v1.json`. The 23 October 2026 training manifest pins that configuration by SHA-256.
+
 ## Track 1 baseline runner
 
 Run the downloaded CNN–BiLSTM with batch progress bars, persistent training records,

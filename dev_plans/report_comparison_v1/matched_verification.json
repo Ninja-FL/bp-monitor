@@ -1,0 +1,172 @@
+{
+  "checks": {
+    "all_fits_completed_before_checkpoint_replay": true,
+    "bootstrap_draws": 10000,
+    "focused_tests_passed": 12,
+    "historical_preservation_independent_review": {
+      "all_24_contrast_points_and_intervals_identical": true,
+      "audited_files_intact": 602,
+      "expected_absences_preserved": 9,
+      "shared_result_rows_identical": 43,
+      "source_and_pin_paths_intact": 31
+    },
+    "maximum_prediction_replay_difference_mmHg": 0.0015106201171875,
+    "metric_replay_tolerance_mmHg": 0.0002,
+    "metric_rows": 45,
+    "paired_contrasts": 24,
+    "prediction_replay_tolerance_mmHg": 0.002,
+    "prepared_M2_tensor_hash_matches": 14,
+    "replayed_checkpoint_states": 6,
+    "replayed_partitions": 12
+  },
+  "created_utc": "2026-10-23T22:18:53.372727+00:00",
+  "documents": {
+    "07_matched_fusion_protocol.md": {
+      "path": "dev_plans/report_comparison_v1/07_matched_fusion_protocol.md",
+      "sha256": "859c5bee8a7d487088e7fc06a83ad214e35526054931cf3249b3ca290ece6778"
+    },
+    "08_matched_fusion_results.md": {
+      "path": "dev_plans/report_comparison_v1/08_matched_fusion_results.md",
+      "sha256": "268d42aa19a3bfa606cd44c31a80a247d31a90181d0aff8f5164cef02bfbd3ae"
+    },
+    "matched_results.json": {
+      "path": "dev_plans/report_comparison_v1/matched_results.json",
+      "sha256": "2ecb5a20bd8903155222d456f01c54e79b9ba2c3b6d289fc8ea2685853bd03c1"
+    },
+    "study_report_matched.md": {
+      "path": "dev_plans/report_comparison_v1/study_report_matched.md",
+      "sha256": "56617c253571ecae668829a58e159440c9890ac4a4ef7c3127caebe1cc4976a0"
+    }
+  },
+  "epochs_per_fit": 32,
+  "new_fits": 3,
+  "optimizer_updates_per_fit": 1472,
+  "report": {
+    "manifest": {
+      "path": "reports/track1/report_matched_fusion_v1/20261023_final/manifest.json",
+      "sha256": "2123236850939e0bf135c705005efbfc7874ec1fc3e643bf6dd68171d932bc68"
+    },
+    "summary": {
+      "path": "reports/track1/report_matched_fusion_v1/20261023_final/summary.json",
+      "sha256": "d914bf1082590440fe0273365261cb4e7771d535a3b0feecc53fb712f2c655c6"
+    },
+    "visual_QA": {
+      "PDFs": [
+        {
+          "path": "reports/track1/report_matched_fusion_v1/20261023_final/figures/learning_curves.pdf",
+          "sha256": "d04a68f899403016f2eb6e240b625dd73f2b4eaf64fbb58f7fe02b34efa5cab4"
+        },
+        {
+          "path": "reports/track1/report_matched_fusion_v1/20261023_final/figures/raw_family_comparison.pdf",
+          "sha256": "5fa6316ecaf74f8efc176955373aa8154753aee7ee1a27cf15429d8a414cf61e"
+        },
+        {
+          "path": "reports/track1/report_matched_fusion_v1/20261023_final/figures/selected_hybrid_agreement.pdf",
+          "sha256": "3a8e251054318e466b2b2e5f6d103f77a2608896ff61b4baf7d8890a13d983ee"
+        },
+        {
+          "path": "reports/track1/report_matched_fusion_v1/20261023_final/figures/selected_pipeline_stages.pdf",
+          "sha256": "e74e9fbdad5fab0b2a2d9b807addced75e801091a6ef8304bc1651c18681145d"
+        },
+        {
+          "path": "reports/track1/report_matched_fusion_v1/20261023_final/figures/standard_paired_contrasts.pdf",
+          "sha256": "16b872c06bd331d70ac3a7e2a504604a428bd990f5f010df46389bfac02d70f2"
+        }
+      ],
+      "method": "pdftoppm at 90 DPI; all five complete pages visually inspected",
+      "status": "passed"
+    }
+  },
+  "schema_version": 1,
+  "scope": "Completion of the matched development comparison. No competition-test evaluation; conditional validation estimates retain selection uncertainty.",
+  "selected_epochs": {
+    "0": {
+      "final": 32,
+      "main": 13
+    },
+    "1": {
+      "final": 32,
+      "main": 16
+    },
+    "2": {
+      "final": 32,
+      "main": 22
+    }
+  },
+  "selection": {
+    "alpha": 0.4,
+    "alpha_index": 4,
+    "best_by_architecture": {
+      "N01": "N01-01",
+      "N02": "N02-02",
+      "N03": "N03-02",
+      "N04": "N04-02",
+      "N05": "N05-01",
+      "N06": "N06-01",
+      "N07": "N07-01",
+      "N08": "N08-01",
+      "N09": "N09-01",
+      "N10": "N10-01"
+    },
+    "candidate_pool": [
+      "N01-01",
+      "N02-02",
+      "N03-02",
+      "N04-02",
+      "N05-01",
+      "N06-01",
+      "N07-01",
+      "N08-01",
+      "N09-01",
+      "N10-01"
+    ],
+    "classical": "C09",
+    "dnn": "N08-01",
+    "official_baseline_eligible": true,
+    "tolerance": 1e-09
+  },
+  "sources": {
+    "final": {
+      "completion": {
+        "path": "results/track1/report_matched_fusion_v1/20261023_final/complete.json",
+        "sha256": "2f66dfa58cb66d1813b22206880fc198be8657160fa56ea89d6f50e5d74509be"
+      },
+      "verification": {
+        "path": "results/track1/report_matched_fusion_v1/20261023_final_verification/verification.json",
+        "sha256": "490441d512e90d9a11ee40632058cf1e06e021edbad17b63e53b288f0ea3ed8b"
+      }
+    },
+    "raw": {
+      "completion": {
+        "path": "results/track1/report_matched_fusion_v1/20261023_raw/complete.json",
+        "sha256": "97729de3d503d78ca39ee14a7810441e04c8785c8eef99e4b147a4b86920ac62"
+      },
+      "verification": {
+        "path": "results/track1/report_matched_fusion_v1/20261023_raw_verification/verification.json",
+        "sha256": "700bef714d66de2d6745fbffd68f901204f4f73b96a9a9f2e37b1be40f407b6b"
+      }
+    },
+    "training": {
+      "completion": {
+        "path": "results/track1/report_matched_fusion_v1/20261023_upstream32/complete.json",
+        "sha256": "1bf6eac8a4470c11e85d803cce7041e384482dcd82896918f9c9c031f6d37b97"
+      },
+      "verification": {
+        "path": "results/track1/report_matched_fusion_v1/20261023_upstream32_verification/verification.json",
+        "sha256": "6899c94d36241e58721ad19df9c9c092396d9bf5211d4fc1f06add3fbed3f069"
+      }
+    }
+  },
+  "status": "passed",
+  "study": "report_matched_fusion_v1",
+  "tests": {
+    "count": 12,
+    "modules": [
+      "bp_monitor_report.tests.test_matched_analysis",
+      "bp_monitor_report.tests.test_matched_verification",
+      "bp_monitor_report.tests.test_matched_fusion_adapter"
+    ],
+    "runner": "python -m unittest",
+    "status": "passed"
+  }
+}

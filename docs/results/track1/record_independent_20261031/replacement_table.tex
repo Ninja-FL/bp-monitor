@@ -1,0 +1,22 @@
+\begin{table*}[t]
+\centering
+\caption{Validation performance of independently processed recordings (mmHg).}
+\label{tab:hybrid_postprocessing}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{@{}Xcccc@{}}
+\toprule
+Model & SBP MAE & DBP MAE & WMAE [95\% CI] & Public-test WMAE \\
+\midrule
+CNN--BiLSTM (supplied baseline) & 8.080 & 6.128 & 7.300 [6.557, 8.097] & 11.317 \\
+LightGBM (core + ECG shape + aux.) & 7.336 & 5.377 & 6.552 [5.904, 7.237] & --- \\
+FusionNet (mean beat embeddings) & 7.712 & 5.316 & 6.754 [6.117, 7.424] & --- \\
+Hybrid (50/50) & 7.307 & 5.227 & \textbf{6.475} [5.852, 7.132] & --- \\
+Hybrid + stretch $k=1.3$ & 7.483 & 5.304 & 6.611 [5.985, 7.256] & --- \\
+Hybrid + stretch $k=1.7$ & 8.370 & 5.673 & 7.291 [6.583, 8.012] & --- \\
+\bottomrule
+\end{tabularx}
+\vspace{2pt}
+\parbox{\textwidth}{\footnotesize
+Three-seed component ensembles trained on 720 subjects; hybrid weights fixed at 50/50. No subject averaging or round correction. Stretch uses training medians (SBP 115, DBP 75 mmHg). Brackets: 95\% CIs from 10,000 subject-bootstrap resamples. Revised test scores are pending; the baseline test value is the separately reported organisers' reference.}
+\end{table*}

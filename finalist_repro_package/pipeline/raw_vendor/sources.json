@@ -1,0 +1,31 @@
+{
+  "Data_Loader.py": {
+    "sha256": "d29c705c715acf59dca2e0370cdb10e4c0c1fc78a8c7fc06d031a5ea7f5c1180",
+    "source": "data/bhi-2026-data-challenge-competition-track1/Data_Loader.py",
+    "modifications": "none"
+  },
+  "original_extract.py": {
+    "sha256": "fe8fb01291236e637836a2b7ce7f41ed5777803e8d2c85ea1ac543a7c2b2c594",
+    "source": "src/bp_monitor_hybrid/upstream/01_extract.py",
+    "modifications": "none"
+  },
+  "updated_extract.py": {
+    "sha256": "a2f5e9aed0e362956bd56400e1d37f137afe44062324d61eb99c6ba162ea1565",
+    "source": "Ninja-FL/Hybrid-model-BP@7b19de2d7416fbb5b92e6c7b49d3d4821b264049/best_submission_LB0.10650_20261016/01_extract.py",
+    "modifications": "none"
+  },
+  "beat_extraction.py": {
+    "sha256": "0ff54a9dcedd01c29421760b10b293f2a44ecec35fab7c7943e7a933ef93d728",
+    "source": "src/bp_monitor_att_fusion/beat_extraction.py",
+    "modifications": "none"
+  },
+  "NOTICE.md": {
+    "sha256": "73a573b8ef7503c67c6b4d178183cb205a25e9f42fdae607656fd2cf623e2730",
+    "source": "src/bp_monitor_hybrid/upstream/NOTICE.md",
+    "modifications": "none"
+  },
+  "raw_feature_columns.json": {
+    "source": "Original upstream feature CSV header; schema only, no record values",
+    "sha256": "6b33cedce92301abc68db099e09e1bde3d51fb3274cd22798925131bffedc69b"
+  }
+}

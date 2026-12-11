@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "source_repository": "bp-monitor",
+  "source_repository_base_commit": "ce0ac327ded23b206b3c2715f12fc68fadd9cf80",
+  "source_tree_note": "The working tree also contains uncommitted final900 scripts and results. Per-file SHA-256 values, not the base commit alone, identify copied sources.",
+  "upstream_snapshots": [
+    {
+      "repository": "https://github.com/Ninja-FL/Hybrid-model-BP",
+      "commit": "f6b0c58c47bd7a958dab013472b2908128d65020",
+      "role": "original shared features, context-template definitions and neural ancestry"
+    },
+    {
+      "repository": "https://github.com/Ninja-FL/Hybrid-model-BP",
+      "commit": "7b19de2d7416fbb5b92e6c7b49d3d4821b264049",
+      "subdirectory": "best_submission_LB0.10650_20261016",
+      "role": "ten additional ECG-shape measurements only"
+    }
+  ],
+  "runtime_policy": {
+    "original_repository_required": false,
+    "external_upstream_checkout_required": false,
+    "historical_feature_or_prediction_cache_required": false,
+    "raw_competition_data_included": false,
+    "organizer_loader_included": true
+  },
+  "files": {
+    "pipeline/raw_vendor/Data_Loader.py": {
+      "sha256": "d29c705c715acf59dca2e0370cdb10e4c0c1fc78a8c7fc06d031a5ea7f5c1180",
+      "source": "data/bhi-2026-data-challenge-competition-track1/Data_Loader.py",
+      "modifications": "none"
+    },
+    "pipeline/raw_vendor/original_extract.py": {
+      "sha256": "fe8fb01291236e637836a2b7ce7f41ed5777803e8d2c85ea1ac543a7c2b2c594",
+      "source": "src/bp_monitor_hybrid/upstream/01_extract.py",
+      "modifications": "none"
+    },
+    "pipeline/raw_vendor/updated_extract.py": {
+      "sha256": "a2f5e9aed0e362956bd56400e1d37f137afe44062324d61eb99c6ba162ea1565",
+      "source": "Ninja-FL/Hybrid-model-BP@7b19de2d7416fbb5b92e6c7b49d3d4821b264049/best_submission_LB0.10650_20261016/01_extract.py",
+      "modifications": "none"
+    },
+    "pipeline/raw_vendor/beat_extraction.py": {
+      "sha256": "0ff54a9dcedd01c29421760b10b293f2a44ecec35fab7c7943e7a933ef93d728",
+      "source": "src/bp_monitor_att_fusion/beat_extraction.py",
+      "modifications": "none"
+    },
+    "pipeline/raw_vendor/NOTICE.md": {
+      "sha256": "73a573b8ef7503c67c6b4d178183cb205a25e9f42fdae607656fd2cf623e2730",
+      "source": "src/bp_monitor_hybrid/upstream/NOTICE.md",
+      "modifications": "none"
+    },
+    "pipeline/raw_vendor/raw_feature_columns.json": {
+      "source": "Original upstream feature CSV header; schema only, no record values",
+      "sha256": "6b33cedce92301abc68db099e09e1bde3d51fb3274cd22798925131bffedc69b"
+    },
+    "pipeline/neural_core/models.py": {
+      "source": "src/bp_monitor_att_fusion/models.py",
+      "source_sha256": "0bca503b533c8ef8650f8fa7901afe4eeda2f0af1c926b2bed9f898c83e003e4",
+      "package_sha256": "ac0ba0f41a9c12b9eec04077deec74badf5d9099f4436a63f346ddd731309386",
+      "modifications": "Attribution docstring points to the portable package notices; model computation unchanged."
+    },
+    "pipeline/neural_core/beat_models.py": {
+      "source": "src/bp_monitor_att_fusion/beat_models.py",
+      "source_sha256": "6acdd66b473052f9dffa662b234b23f5498c7e38f822c28cc3f374f014b5ce51",
+      "package_sha256": "6acdd66b473052f9dffa662b234b23f5498c7e38f822c28cc3f374f014b5ce51",
+      "modifications": "none"
+    },
+    "pipeline/neural_core/beat_data.py": {
+      "source": "src/bp_monitor_att_fusion/beat_data.py",
+      "source_sha256": "11e3dfe8b307d8d04b51d7f34b7a9373f5928d79a6f5cf59e39357777ba2be01",
+      "package_sha256": "11e3dfe8b307d8d04b51d7f34b7a9373f5928d79a6f5cf59e39357777ba2be01",
+      "modifications": "none"
+    },
+    "pipeline/neural_core/sampling.py": {
+      "source": "src/bp_monitor_att_fusion/sampling.py",
+      "source_sha256": "9d8d4206e6cb4ffb45c330ab19f96ae83b759375fcab38ec60469b3fa771fa98",
+      "package_sha256": "9d8d4206e6cb4ffb45c330ab19f96ae83b759375fcab38ec60469b3fa771fa98",
+      "modifications": "none"
+    },
+    "pipeline/neural_core/data.py": {
+      "source": "src/bp_monitor_att_fusion/data.py: PreparedPartition",
+      "modifications": "Minimal standalone dataclass; historical orchestration dependencies removed."
+    },
+    "pipeline/neural_core/schema.json": {
+      "source": "Original full900 fitted preprocessing and feature schema",
+      "modifications": "Portable schema only; no raw records or predictions."
+    },
+    "pipeline/classical.py": {
+      "source": [
+        "scripts/fit_track1_final900_classical.py",
+        "src/bp_monitor_report/classical_data.py",
+        "src/bp_monitor_report/classical_training.py"
+      ],
+      "modifications": "Standalone inference and fixed full900 training entrypoints; portable model paths."
+    },
+    "pipeline/neural.py": {
+      "source": [
+        "src/bp_monitor_att_fusion/mean_beat_final_v2_engine.py",
+        "src/bp_monitor_att_fusion/mean_beat_final_data.py",
+        "src/bp_monitor_att_fusion/mean_beat_final_v2_data.py"
+      ],
+      "modifications": "Standalone raw-input preparation, fixed-epoch training and saved-weight inference; no original-repository imports."
+    },
+    "pipeline/preprocessing.py": {
+      "source": "New portability adapter around pinned raw_vendor sources",
+      "modifications": "Explicit data paths, test-only/train-only operation, record-local processing and checksummed optional signal/feature cache."
+    }
+  },
+  "weights": {
+    "classical": "model_weights/classical/training_provenance.json",
+    "neural": "model_weights/neural/manifest.json",
+    "policy": "Existing full900 checkpoints copied unchanged; all five pipelines share these two component ensembles."
+  },
+  "notices": {
+    "package": "THIRD_PARTY_NOTICES.md",
+    "source_upstream_notice_sha256": "73a573b8ef7503c67c6b4d178183cb205a25e9f42fdae607656fd2cf623e2730",
+    "source_attention_notice_sha256": "ebee32ef6f07223a7543f1d939a56c459bf02049edc1745420efe5f37c7e7375",
+    "source_repository_notice_sha256": "df355b41eaa7a2e5ccee902681e10d56e2e6a65b80c4ef1c5a1042ceedd54272"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "method": "hybrid",
+  "label": "50/50 LightGBM--FusionNet hybrid",
+  "reference_csv": "reference_submissions/03_hybrid_50pct_lightgbm_50pct_mean_beats_full900_per_record.csv",
+  "component_directories": [
+    "classical",
+    "neural"
+  ],
+  "component_aggregation": "equal mean over three seeds",
+  "lightgbm_weight": 0.5,
+  "fusionnet_weight": 0.5,
+  "stretch_k": 1.0,
+  "stretch_medians": [
+    115.0,
+    74.5
+  ],
+  "subject_averaging": false,
+  "round_correction": false
+}

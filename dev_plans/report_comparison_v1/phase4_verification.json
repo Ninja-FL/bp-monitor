@@ -1,0 +1,148 @@
+{
+  "aggregate_result_matches_analysis": true,
+  "analysis_complete": {
+    "path": "results/track1/report_comparison_v1/20261023_final/complete.json",
+    "sha256": "b190586f93d447f3b758b089e14ca79baa11f04a01eeaef70f3997be3970a095"
+  },
+  "calibration_fit_count": 1,
+  "created_utc": "2026-10-23T20:05:14.958611+00:00",
+  "documents": {
+    "README.md": "74f11115e0ebf851b9dfe85ec8e1d180ce2b99532c24deeb7aae3eda99808975",
+    "dev_plans/report_comparison_v1/06_phase4_results.md": "a2f64be949810ad977d3d14b4dd7fbfb06523f7ab23abca8530b0062e756ff16",
+    "dev_plans/report_comparison_v1/phase4_results.json": "0a525e9f51d8f0fa4cad77509732477cdd0884eb249a8d92c8f5d4c40f5fdfb2",
+    "dev_plans/report_comparison_v1/study_report.md": "27634cbcbdeafb00430b3f81ac07dc6ff2d5116bf343ae0fab75050582686e81",
+    "reports/track1/report_comparison_v1/20261023_final/README.md": "6c431f0956b26f3ae1ad0c1e7e3988c9892ba3c27ef273eae084d2c2e950635e"
+  },
+  "environment": {
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.3",
+    "python": "3.13.15"
+  },
+  "final_document_checks": {
+    "local_links_checked": 75,
+    "markdown_documents_checked": 5,
+    "new_python_files_syntax_and_whitespace": 8,
+    "unfilled_template_markers": 0
+  },
+  "independent_acceptance": {
+    "path": "results/track1/report_comparison_v1/20261023_final_verification/verification.json",
+    "sha256": "4a5f96ad4916e1b4e68a528c8dc895a02679b10666b1ec180e08403ab62d4e53"
+  },
+  "independent_reconstruction": {
+    "bootstrap_draws": 10000,
+    "bootstrap_subjects": 180,
+    "error_interval_sets": 54,
+    "exploratory_contrasts": 10,
+    "maximum_numeric_difference_mmHg": 2.842170943040401e-14,
+    "paired_contrasts": 24,
+    "prediction_arrays": 108,
+    "raw_and_processed_rows": 54,
+    "recording_weighted_subject_multiplicity": "passed",
+    "shared_draws_and_linear_percentiles": "passed",
+    "standard_contrasts": 14,
+    "train_only_calibration": "passed",
+    "train_validation_metric_sets": 108
+  },
+  "limitations": [
+    "Conditional pointwise development intervals, no selection adjustment",
+    "No independent test or clinical-compliance evidence",
+    "Subject averaging changes the information setting",
+    "Original fixed-final ablation interpretation retained"
+  ],
+  "manuscript_review": {
+    "checks": [
+      "Current numerical prose and table claims agree with accepted arrays and contrast intervals",
+      "Selected/final epochs and metrics, calibration offsets and cohort summaries match",
+      "Nine archived ablation/extra-LR/readout claims and beat paired-seed counts match source reports",
+      "Conditional selection-sensitive intervals, unequal information/tuning, multi-recording setting and negative results are explicit"
+    ],
+    "independent_reviewer": "separate scientific-audit agent",
+    "status": "passed"
+  },
+  "model_forward_passes": 0,
+  "new_model_fits": 0,
+  "numeric_tolerance_mmHg": 1e-09,
+  "phase": 4,
+  "prose_manifest": {
+    "path": "reports/track1/report_comparison_v1/20261023_final/prose_manifest.json",
+    "sha256": "18bf0003a39f1a2636fe6994f901cfba24d34f340d9acb527db80120db51da29"
+  },
+  "report_manifest": {
+    "path": "reports/track1/report_comparison_v1/20261023_final/manifest.json",
+    "sha256": "2c7bf119630f1a6540668a34cbddc68a796fb7bcdc3b71e2835f9eb4232b1361"
+  },
+  "root_png_review": {
+    "count": 5,
+    "finding": "All five delivered PNGs visually inspected; readable labels/captions, no clipping or overlap.",
+    "status": "passed"
+  },
+  "schema_version": 1,
+  "source_files": {
+    "scripts/report_track1_report_analysis.py": "a36b81c99d7fbf675029559e4528ad03b8dbb8ceef61694ddd6a72dae1b655cb",
+    "scripts/run_track1_report_analysis.py": "0aa060f2880ff3cc67bdc5c855d9ec2164f1bd0cedf0e6f19f2278be088d4933",
+    "scripts/verify_track1_report_analysis.py": "912fb6a8311aeb8257700fa8ed598c77a90f5ef9bc0c596286a6401c987ac69f",
+    "src/bp_monitor_report/final_analysis.py": "72f261f2dd2ef4b44d5057ba8cc3bc702e61ccc4fbb58baf7ebe54e53745fc2c",
+    "src/bp_monitor_report/final_analysis_verify.py": "96fa5c3213bc241f0d01207b7b906da9c4b4fc63bba2117117159ce6b1a9a16b",
+    "src/bp_monitor_report/final_reporting.py": "ef4d4191f9d06d0707db60d497e04951157f70f95d4714aa7a7b1f20b1caac50",
+    "src/bp_monitor_report/tests/test_final_analysis.py": "ac0574de7e6f5b1a3d6826364b13d68e465bc4311e943aac94af57a34dddfa74",
+    "src/bp_monitor_report/tests/test_final_analysis_verify.py": "7a7c1491ce4d42398fc2faa6acd3f59692b9603297f06c4d5d86bc37c28beb79"
+  },
+  "source_pins_unchanged": 11,
+  "status": "passed",
+  "study": "report_comparison_v1",
+  "table_and_pdf_qa": {
+    "alpha_grid_rows": 11,
+    "clean_checkpoint_rows": 12,
+    "exact_numeric_table_cells": 3924,
+    "history_rows": 141,
+    "manifest_files_checked": 28,
+    "metric_table_rows": {
+      "all_methods": 54,
+      "neural_13_final_supplements": 13,
+      "neural_16_conditions": 16,
+      "raw_all_methods": 39,
+      "selected_exploratory_stages": 6,
+      "selected_standard_stages": 9
+    },
+    "paired_contrasts": 24,
+    "pdfs": {
+      "learning_curves.pdf": {
+        "pages": 1,
+        "sha256": "3af48be67a057946b94f9285250159fe86779f070c9d8d6cf15f010949caa038"
+      },
+      "raw_family_comparison.pdf": {
+        "pages": 1,
+        "sha256": "03e3f7932f4fbaf946d4eba7fd5e5eaaf67439cc89a3d7733a57ef3ad805eeec"
+      },
+      "selected_hybrid_agreement.pdf": {
+        "pages": 1,
+        "sha256": "6eefc55b271ed9ea4a66c597b526b6158c8085d03bc004d31cfa1c4a09807056"
+      },
+      "selected_pipeline_stages.pdf": {
+        "pages": 1,
+        "sha256": "296e6e55d6ac5728095d24162ea9ab6ef4003f33e49cc4985df116a3db1e1159"
+      },
+      "standard_paired_contrasts.pdf": {
+        "pages": 1,
+        "sha256": "d0d8e4e15c076e32608b4febf1e523d4cab241ba1e596587f4eccb900b742574"
+      }
+    },
+    "per_seed_rows": 228,
+    "report_manifest_sha256": "2c7bf119630f1a6540668a34cbddc68a796fb7bcdc3b71e2835f9eb4232b1361",
+    "seed_spread_rows": 76,
+    "source_hashes": {
+      "scripts/report_track1_report_analysis.py": "a36b81c99d7fbf675029559e4528ad03b8dbb8ceef61694ddd6a72dae1b655cb",
+      "src/bp_monitor_report/final_reporting.py": "ef4d4191f9d06d0707db60d497e04951157f70f95d4714aa7a7b1f20b1caac50"
+    },
+    "status": "passed",
+    "visual_inspection": "All five rendered PDF pages inspected; labels and captions readable, no clipping or overlap; target axes and uncertainty limitations explicit"
+  },
+  "unit_tests": {
+    "analysis_tests": 9,
+    "execution": "Focused suites run by their implementing agents before the full analysis/verification; no fits or model forwards.",
+    "independent_verifier_tests": 4,
+    "reproduction": "PYTHONPATH=src python -m unittest bp_monitor_report.tests.test_final_analysis bp_monitor_report.tests.test_final_analysis_verify",
+    "status": "passed",
+    "total": 13
+  }
+}

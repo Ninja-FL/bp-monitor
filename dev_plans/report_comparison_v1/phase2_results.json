@@ -1,0 +1,1110 @@
+{
+  "cohorts": {
+    "train": {
+      "recordings": 2896,
+      "subjects": 720
+    },
+    "validation": {
+      "recordings": 724,
+      "subjects": 180
+    }
+  },
+  "fit_counts": {
+    "age_full_models": 13,
+    "age_oof_models": 65,
+    "final_bp_models": 54,
+    "new_age_models": 78,
+    "new_bp_models": 64,
+    "new_models": 142,
+    "new_primary_jobs": 26,
+    "primary_configuration_seed_jobs": 27,
+    "reused_models": 2,
+    "reused_primary_jobs": 1,
+    "sbp_oof_models": 12,
+    "standard_bp_models": 48,
+    "total_model_records": 144
+  },
+  "methods": {
+    "C00": {
+      "ensemble": {
+        "train": {
+          "DBP_MAE": 7.2598411602209945,
+          "SBP_MAE": 11.877589779005525,
+          "weighted_MAE": 10.030490331491713
+        },
+        "validation": {
+          "DBP_MAE": 7.45303867403315,
+          "SBP_MAE": 12.986187845303867,
+          "weighted_MAE": 10.772928176795581
+        }
+      },
+      "features_dbp": 0,
+      "features_sbp": 0,
+      "name": "Training-target median reference",
+      "per_seed": {}
+    },
+    "C01": {
+      "ensemble": {
+        "train": {
+          "DBP_MAE": 4.906193863650453,
+          "SBP_MAE": 6.126275433750756,
+          "weighted_MAE": 5.638242805710635
+        },
+        "validation": {
+          "DBP_MAE": 6.353956403627056,
+          "SBP_MAE": 8.088504855002116,
+          "weighted_MAE": 7.394685474452092
+        }
+      },
+      "features_dbp": 9,
+      "features_sbp": 9,
+      "name": "Demographics",
+      "per_seed": {
+        "0": {
+          "train": {
+            "DBP_MAE": 4.91443554295946,
+            "SBP_MAE": 6.127293300792407,
+            "weighted_MAE": 5.6421501976592285
+          },
+          "validation": {
+            "DBP_MAE": 6.346610445361447,
+            "SBP_MAE": 8.089878690187808,
+            "weighted_MAE": 7.392571392257263
+          }
+        },
+        "1": {
+          "train": {
+            "DBP_MAE": 4.91041699348694,
+            "SBP_MAE": 6.135067438172425,
+            "weighted_MAE": 5.645207260298231
+          },
+          "validation": {
+            "DBP_MAE": 6.359323392942561,
+            "SBP_MAE": 8.074335145043582,
+            "weighted_MAE": 7.388330444203174
+          }
+        },
+        "2": {
+          "train": {
+            "DBP_MAE": 4.902554785981813,
+            "SBP_MAE": 6.126409412134799,
+            "weighted_MAE": 5.636867561673605
+          },
+          "validation": {
+            "DBP_MAE": 6.358488309474639,
+            "SBP_MAE": 8.119586881427843,
+            "weighted_MAE": 7.415147452646561
+          }
+        }
+      }
+    },
+    "C02": {
+      "ensemble": {
+        "train": {
+          "DBP_MAE": 3.985187863710588,
+          "SBP_MAE": 6.272923424328905,
+          "weighted_MAE": 5.357829200081579
+        },
+        "validation": {
+          "DBP_MAE": 6.225243022007722,
+          "SBP_MAE": 9.720842335630193,
+          "weighted_MAE": 8.322602610181205
+        }
+      },
+      "features_dbp": 153,
+      "features_sbp": 153,
+      "name": "Signals plus recording round",
+      "per_seed": {
+        "0": {
+          "train": {
+            "DBP_MAE": 3.997919918868199,
+            "SBP_MAE": 6.281880252662669,
+            "weighted_MAE": 5.368296119144881
+          },
+          "validation": {
+            "DBP_MAE": 6.242812397791352,
+            "SBP_MAE": 9.738822985583054,
+            "weighted_MAE": 8.340418750466373
+          }
+        },
+        "1": {
+          "train": {
+            "DBP_MAE": 3.9969758839106984,
+            "SBP_MAE": 6.287216098874864,
+            "weighted_MAE": 5.371120012889198
+          },
+          "validation": {
+            "DBP_MAE": 6.233951686598399,
+            "SBP_MAE": 9.688072046673845,
+            "weighted_MAE": 8.306423902643667
+          }
+        },
+        "2": {
+          "train": {
+            "DBP_MAE": 3.996683853114223,
+            "SBP_MAE": 6.28938076498404,
+            "weighted_MAE": 5.372302000236113
+          },
+          "validation": {
+            "DBP_MAE": 6.231207860740299,
+            "SBP_MAE": 9.772764827954758,
+            "weighted_MAE": 8.356142041068974
+          }
+        }
+      }
+    },
+    "C03": {
+      "ensemble": {
+        "train": {
+          "DBP_MAE": 3.458734490753968,
+          "SBP_MAE": 4.949635516353083,
+          "weighted_MAE": 4.353275106113437
+        },
+        "validation": {
+          "DBP_MAE": 5.487037506271741,
+          "SBP_MAE": 7.781848377137933,
+          "weighted_MAE": 6.863924028791456
+        }
+      },
+      "features_dbp": 125,
+      "features_sbp": 125,
+      "name": "Demographics + PPG",
+      "per_seed": {
+        "0": {
+          "train": {
+            "DBP_MAE": 3.451474206534624,
+            "SBP_MAE": 4.975823130868176,
+            "weighted_MAE": 4.366083561134754
+          },
+          "validation": {
+            "DBP_MAE": 5.488516414205575,
+            "SBP_MAE": 7.7750697004207385,
+            "weighted_MAE": 6.860448385934673
+          }
+        },
+        "1": {
+          "train": {
+            "DBP_MAE": 3.4678806081907907,
+            "SBP_MAE": 4.947574069305957,
+            "weighted_MAE": 4.355696684859891
+          },
+          "validation": {
+            "DBP_MAE": 5.494039164724278,
+            "SBP_MAE": 7.799696574829781,
+            "weighted_MAE": 6.8774336107875795
+          }
+        },
+        "2": {
+          "train": {
+            "DBP_MAE": 3.4922615104756884,
+            "SBP_MAE": 4.961478414007878,
+            "weighted_MAE": 4.373791652595003
+          },
+          "validation": {
+            "DBP_MAE": 5.508682319514102,
+            "SBP_MAE": 7.797641583941422,
+            "weighted_MAE": 6.882057878170494
+          }
+        }
+      }
+    },
+    "C04": {
+      "ensemble": {
+        "train": {
+          "DBP_MAE": 4.297903963804498,
+          "SBP_MAE": 5.497588679904524,
+          "weighted_MAE": 5.017714793464513
+        },
+        "validation": {
+          "DBP_MAE": 6.385043282978184,
+          "SBP_MAE": 7.76197410914952,
+          "weighted_MAE": 7.211201778680985
+        }
+      },
+      "features_dbp": 37,
+      "features_sbp": 37,
+      "name": "Demographics + ECG",
+      "per_seed": {
+        "0": {
+          "train": {
+            "DBP_MAE": 4.303477342839089,
+            "SBP_MAE": 5.529292373239535,
+            "weighted_MAE": 5.038966361079357
+          },
+          "validation": {
+            "DBP_MAE": 6.382873223735639,
+            "SBP_MAE": 7.721896249858173,
+            "weighted_MAE": 7.18628703940916
+          }
+        },
+        "1": {
+          "train": {
+            "DBP_MAE": 4.311694009034193,
+            "SBP_MAE": 5.489183014594016,
+            "weighted_MAE": 5.018187412370087
+          },
+          "validation": {
+            "DBP_MAE": 6.407950299841362,
+            "SBP_MAE": 7.818436259715029,
+            "weighted_MAE": 7.254241875765563
+          }
+        },
+        "2": {
+          "train": {
+            "DBP_MAE": 4.303988267470188,
+            "SBP_MAE": 5.498804544429762,
+            "weighted_MAE": 5.020878033645932
+          },
+          "validation": {
+            "DBP_MAE": 6.3788880562358985,
+            "SBP_MAE": 7.768200370545067,
+            "weighted_MAE": 7.2124754448214
+          }
+        }
+      }
+    },
+    "C05": {
+      "ensemble": {
+        "train": {
+          "DBP_MAE": 4.665732661186516,
+          "SBP_MAE": 5.851134883271786,
+          "weighted_MAE": 5.376973994437678
+        },
+        "validation": {
+          "DBP_MAE": 6.537955400160305,
+          "SBP_MAE": 8.094256930511431,
+          "weighted_MAE": 7.471736318370981
+        }
+      },
+      "features_dbp": 17,
+      "features_sbp": 17,
+      "name": "Demographics + accelerometry",
+      "per_seed": {
+        "0": {
+          "train": {
+            "DBP_MAE": 4.668825670167514,
+            "SBP_MAE": 5.860004473899007,
+            "weighted_MAE": 5.38353295240641
+          },
+          "validation": {
+            "DBP_MAE": 6.543693118205598,
+            "SBP_MAE": 8.10326061419267,
+            "weighted_MAE": 7.479433615797841
+          }
+        },
+        "1": {
+          "train": {
+            "DBP_MAE": 4.670453503753959,
+            "SBP_MAE": 5.859191101481342,
+            "weighted_MAE": 5.3836960623903884
+          },
+          "validation": {
+            "DBP_MAE": 6.546086967322945,
+            "SBP_MAE": 8.11918957360043,
+            "weighted_MAE": 7.4899485310894365
+          }
+        },
+        "2": {
+          "train": {
+            "DBP_MAE": 4.6769903232024355,
+            "SBP_MAE": 5.853153801784067,
+            "weighted_MAE": 5.382688410351415
+          },
+          "validation": {
+            "DBP_MAE": 6.5365700168759115,
+            "SBP_MAE": 8.080645903508987,
+            "weighted_MAE": 7.463015548855758
+          }
+        }
+      }
+    },
+    "C06": {
+      "ensemble": {
+        "train": {
+          "DBP_MAE": 3.4040570377055355,
+          "SBP_MAE": 4.807055983716137,
+          "weighted_MAE": 4.245856405311896
+        },
+        "validation": {
+          "DBP_MAE": 5.553227778938866,
+          "SBP_MAE": 7.540220112259176,
+          "weighted_MAE": 6.745423178931052
+        }
+      },
+      "features_dbp": 153,
+      "features_sbp": 153,
+      "name": "Demographics + PPG + ECG",
+      "per_seed": {
+        "0": {
+          "train": {
+            "DBP_MAE": 3.403333277783871,
+            "SBP_MAE": 4.813347354876553,
+            "weighted_MAE": 4.24934172403948
+          },
+          "validation": {
+            "DBP_MAE": 5.566906253005002,
+            "SBP_MAE": 7.630814988399158,
+            "weighted_MAE": 6.805251494241496
+          }
+        },
+        "1": {
+          "train": {
+            "DBP_MAE": 3.4274609211137825,
+            "SBP_MAE": 4.82307621312449,
+            "weighted_MAE": 4.264830096320207
+          },
+          "validation": {
+            "DBP_MAE": 5.582062014670607,
+            "SBP_MAE": 7.518471345072506,
+            "weighted_MAE": 6.743907612911746
+          }
+        },
+        "2": {
+          "train": {
+            "DBP_MAE": 3.415744770950193,
+            "SBP_MAE": 4.820045337639677,
+            "weighted_MAE": 4.258325110963883
+          },
+          "validation": {
+            "DBP_MAE": 5.546801516352308,
+            "SBP_MAE": 7.496490673272456,
+            "weighted_MAE": 6.7166150105043965
+          }
+        }
+      }
+    },
+    "C07": {
+      "ensemble": {
+        "train": {
+          "DBP_MAE": 3.3716143484288565,
+          "SBP_MAE": 4.746109111026063,
+          "weighted_MAE": 4.19631120598718
+        },
+        "validation": {
+          "DBP_MAE": 5.577117177283137,
+          "SBP_MAE": 7.649311233791004,
+          "weighted_MAE": 6.820433611187857
+        }
+      },
+      "features_dbp": 161,
+      "features_sbp": 161,
+      "name": "All original features",
+      "per_seed": {
+        "0": {
+          "train": {
+            "DBP_MAE": 3.3867304654127577,
+            "SBP_MAE": 4.75566447237581,
+            "weighted_MAE": 4.208090869590589
+          },
+          "validation": {
+            "DBP_MAE": 5.568892435762448,
+            "SBP_MAE": 7.643654005768036,
+            "weighted_MAE": 6.8137493777658005
+          }
+        },
+        "1": {
+          "train": {
+            "DBP_MAE": 3.376498311193063,
+            "SBP_MAE": 4.761800678013416,
+            "weighted_MAE": 4.207679731285275
+          },
+          "validation": {
+            "DBP_MAE": 5.60050215389215,
+            "SBP_MAE": 7.637206101292597,
+            "weighted_MAE": 6.822524522332419
+          }
+        },
+        "2": {
+          "train": {
+            "DBP_MAE": 3.3848190918903964,
+            "SBP_MAE": 4.759165768390448,
+            "weighted_MAE": 4.209427097790427
+          },
+          "validation": {
+            "DBP_MAE": 5.583865763890045,
+            "SBP_MAE": 7.693147630538467,
+            "weighted_MAE": 6.849434883879098
+          }
+        }
+      }
+    },
+    "C08": {
+      "ensemble": {
+        "train": {
+          "DBP_MAE": 3.3137657770089692,
+          "SBP_MAE": 4.650085911570211,
+          "weighted_MAE": 4.115557857745714
+        },
+        "validation": {
+          "DBP_MAE": 5.476017927807288,
+          "SBP_MAE": 7.511073614179253,
+          "weighted_MAE": 6.697051339630466
+        }
+      },
+      "features_dbp": 171,
+      "features_sbp": 171,
+      "name": "All original features + ECG shape",
+      "per_seed": {
+        "0": {
+          "train": {
+            "DBP_MAE": 3.316770616285894,
+            "SBP_MAE": 4.6523793053632065,
+            "weighted_MAE": 4.118135829732282
+          },
+          "validation": {
+            "DBP_MAE": 5.473749644082922,
+            "SBP_MAE": 7.506205938665408,
+            "weighted_MAE": 6.693223420832414
+          }
+        },
+        "1": {
+          "train": {
+            "DBP_MAE": 3.32095696393557,
+            "SBP_MAE": 4.66078422431031,
+            "weighted_MAE": 4.1248533201604145
+          },
+          "validation": {
+            "DBP_MAE": 5.508122707027892,
+            "SBP_MAE": 7.470626311499937,
+            "weighted_MAE": 6.68562486971112
+          }
+        },
+        "2": {
+          "train": {
+            "DBP_MAE": 3.339667597318512,
+            "SBP_MAE": 4.6780745545016265,
+            "weighted_MAE": 4.142711771628381
+          },
+          "validation": {
+            "DBP_MAE": 5.486066837630539,
+            "SBP_MAE": 7.583284665533487,
+            "weighted_MAE": 6.7443975343723075
+          }
+        }
+      }
+    },
+    "C09": {
+      "ensemble": {
+        "train": {
+          "DBP_MAE": 3.283596416001436,
+          "SBP_MAE": 4.633852109200306,
+          "weighted_MAE": 4.093749831920758
+        },
+        "validation": {
+          "DBP_MAE": 5.376700646215522,
+          "SBP_MAE": 7.33615571061028,
+          "weighted_MAE": 6.552373684852377
+        }
+      },
+      "features_dbp": 176,
+      "features_sbp": 175,
+      "name": "Updated full model, training-only adaptation",
+      "per_seed": {
+        "0": {
+          "train": {
+            "DBP_MAE": 3.357266135475717,
+            "SBP_MAE": 4.65479774220792,
+            "weighted_MAE": 4.135785099515039
+          },
+          "validation": {
+            "DBP_MAE": 5.3864212988391955,
+            "SBP_MAE": 7.338659700546738,
+            "weighted_MAE": 6.55776433986372
+          }
+        },
+        "1": {
+          "train": {
+            "DBP_MAE": 3.240075200626182,
+            "SBP_MAE": 4.641171144204692,
+            "weighted_MAE": 4.080732766773288
+          },
+          "validation": {
+            "DBP_MAE": 5.410706016201667,
+            "SBP_MAE": 7.372778314341346,
+            "weighted_MAE": 6.587949395085475
+          }
+        },
+        "2": {
+          "train": {
+            "DBP_MAE": 3.3108636238840248,
+            "SBP_MAE": 4.645465340399291,
+            "weighted_MAE": 4.111624653793184
+          },
+          "validation": {
+            "DBP_MAE": 5.372532561556168,
+            "SBP_MAE": 7.328416018077247,
+            "weighted_MAE": 6.5460626354688145
+          }
+        }
+      }
+    }
+  },
+  "metric": "raw recording-weighted 0.6SBP+0.4DBP MAE",
+  "phase": 2,
+  "postprocessing_performed": false,
+  "schema_version": 1,
+  "scope": "raw development results; no model selection or postprocessing",
+  "seed_spread": [
+    {
+      "method": "C01",
+      "metric": "SBP_MAE",
+      "partition": "train",
+      "seed_count": 3,
+      "seed_mae_max": 6.135067438172425,
+      "seed_mae_mean": 6.129590050366544,
+      "seed_mae_min": 6.126409412134799,
+      "seed_mae_std_population": 0.0038898712636602556
+    },
+    {
+      "method": "C01",
+      "metric": "DBP_MAE",
+      "partition": "train",
+      "seed_count": 3,
+      "seed_mae_max": 4.91443554295946,
+      "seed_mae_mean": 4.9091357741427375,
+      "seed_mae_min": 4.902554785981813,
+      "seed_mae_std_population": 0.004934182731817089
+    },
+    {
+      "method": "C01",
+      "metric": "weighted_MAE",
+      "partition": "train",
+      "seed_count": 3,
+      "seed_mae_max": 5.645207260298231,
+      "seed_mae_mean": 5.641408339877022,
+      "seed_mae_min": 5.636867561673605,
+      "seed_mae_std_population": 0.003444842329644238
+    },
+    {
+      "method": "C01",
+      "metric": "SBP_MAE",
+      "partition": "validation",
+      "seed_count": 3,
+      "seed_mae_max": 8.119586881427843,
+      "seed_mae_mean": 8.094600238886411,
+      "seed_mae_min": 8.074335145043582,
+      "seed_mae_std_population": 0.018773202142639625
+    },
+    {
+      "method": "C01",
+      "metric": "DBP_MAE",
+      "partition": "validation",
+      "seed_count": 3,
+      "seed_mae_max": 6.359323392942561,
+      "seed_mae_mean": 6.354807382592882,
+      "seed_mae_min": 6.346610445361447,
+      "seed_mae_std_population": 0.005806127572468294
+    },
+    {
+      "method": "C01",
+      "metric": "weighted_MAE",
+      "partition": "validation",
+      "seed_count": 3,
+      "seed_mae_max": 7.415147452646561,
+      "seed_mae_mean": 7.398683096368999,
+      "seed_mae_min": 7.388330444203174,
+      "seed_mae_std_population": 0.011770094330554867
+    },
+    {
+      "method": "C02",
+      "metric": "SBP_MAE",
+      "partition": "train",
+      "seed_count": 3,
+      "seed_mae_max": 6.28938076498404,
+      "seed_mae_mean": 6.286159038840524,
+      "seed_mae_min": 6.281880252662669,
+      "seed_mae_std_population": 0.003151978554062988
+    },
+    {
+      "method": "C02",
+      "metric": "DBP_MAE",
+      "partition": "train",
+      "seed_count": 3,
+      "seed_mae_max": 3.997919918868199,
+      "seed_mae_mean": 3.9971932186310397,
+      "seed_mae_min": 3.996683853114223,
+      "seed_mae_std_population": 0.0005275038214949015
+    },
+    {
+      "method": "C02",
+      "metric": "weighted_MAE",
+      "partition": "train",
+      "seed_count": 3,
+      "seed_mae_max": 5.372302000236113,
+      "seed_mae_mean": 5.37057271075673,
+      "seed_mae_min": 5.368296119144881,
+      "seed_mae_std_population": 0.0016805605309787566
+    },
+    {
+      "method": "C02",
+      "metric": "SBP_MAE",
+      "partition": "validation",
+      "seed_count": 3,
+      "seed_mae_max": 9.772764827954758,
+      "seed_mae_mean": 9.733219953403886,
+      "seed_mae_min": 9.688072046673845,
+      "seed_mae_std_population": 0.03480193746977041
+    },
+    {
+      "method": "C02",
+      "metric": "DBP_MAE",
+      "partition": "validation",
+      "seed_count": 3,
+      "seed_mae_max": 6.242812397791352,
+      "seed_mae_mean": 6.235990648376682,
+      "seed_mae_min": 6.231207860740299,
+      "seed_mae_std_population": 0.004952059766217956
+    },
+    {
+      "method": "C02",
+      "metric": "weighted_MAE",
+      "partition": "validation",
+      "seed_count": 3,
+      "seed_mae_max": 8.356142041068974,
+      "seed_mae_mean": 8.334328231393004,
+      "seed_mae_min": 8.306423902643667,
+      "seed_mae_std_population": 0.0207492030217516
+    },
+    {
+      "method": "C03",
+      "metric": "SBP_MAE",
+      "partition": "train",
+      "seed_count": 3,
+      "seed_mae_max": 4.975823130868176,
+      "seed_mae_mean": 4.961625204727337,
+      "seed_mae_min": 4.947574069305957,
+      "seed_mae_std_population": 0.011533098179384992
+    },
+    {
+      "method": "C03",
+      "metric": "DBP_MAE",
+      "partition": "train",
+      "seed_count": 3,
+      "seed_mae_max": 3.4922615104756884,
+      "seed_mae_mean": 3.470538775067034,
+      "seed_mae_min": 3.451474206534624,
+      "seed_mae_std_population": 0.016757096587250556
+    },
+    {
+      "method": "C03",
+      "metric": "weighted_MAE",
+      "partition": "train",
+      "seed_count": 3,
+      "seed_mae_max": 4.373791652595003,
+      "seed_mae_mean": 4.365190632863215,
+      "seed_mae_min": 4.355696684859891,
+      "seed_mae_std_population": 0.007414173588799205
+    },
+    {
+      "method": "C03",
+      "metric": "SBP_MAE",
+      "partition": "validation",
+      "seed_count": 3,
+      "seed_mae_max": 7.799696574829781,
+      "seed_mae_mean": 7.7908026197306475,
+      "seed_mae_min": 7.7750697004207385,
+      "seed_mae_std_population": 0.011156442365942112
+    },
+    {
+      "method": "C03",
+      "metric": "DBP_MAE",
+      "partition": "validation",
+      "seed_count": 3,
+      "seed_mae_max": 5.508682319514102,
+      "seed_mae_mean": 5.497079299481318,
+      "seed_mae_min": 5.488516414205575,
+      "seed_mae_std_population": 0.008508730760571263
+    },
+    {
+      "method": "C03",
+      "metric": "weighted_MAE",
+      "partition": "validation",
+      "seed_count": 3,
+      "seed_mae_max": 6.882057878170494,
+      "seed_mae_mean": 6.873313291630915,
+      "seed_mae_min": 6.860448385934673,
+      "seed_mae_std_population": 0.009290687492935334
+    },
+    {
+      "method": "C04",
+      "metric": "SBP_MAE",
+      "partition": "train",
+      "seed_count": 3,
+      "seed_mae_max": 5.529292373239535,
+      "seed_mae_mean": 5.505759977421104,
+      "seed_mae_min": 5.489183014594016,
+      "seed_mae_std_population": 0.01709724536899638
+    },
+    {
+      "method": "C04",
+      "metric": "DBP_MAE",
+      "partition": "train",
+      "seed_count": 3,
+      "seed_mae_max": 4.311694009034193,
+      "seed_mae_mean": 4.3063865397811565,
+      "seed_mae_min": 4.303477342839089,
+      "seed_mae_std_population": 0.003758739451696769
+    },
+    {
+      "method": "C04",
+      "metric": "weighted_MAE",
+      "partition": "train",
+      "seed_count": 3,
+      "seed_mae_max": 5.038966361079357,
+      "seed_mae_mean": 5.026010602365125,
+      "seed_mae_min": 5.018187412370087,
+      "seed_mae_std_population": 0.009226722914395665
+    },
+    {
+      "method": "C04",
+      "metric": "SBP_MAE",
+      "partition": "validation",
+      "seed_count": 3,
+      "seed_mae_max": 7.818436259715029,
+      "seed_mae_mean": 7.769510960039423,
+      "seed_mae_min": 7.721896249858173,
+      "seed_mae_std_population": 0.03942318784173847
+    },
+    {
+      "method": "C04",
+      "metric": "DBP_MAE",
+      "partition": "validation",
+      "seed_count": 3,
+      "seed_mae_max": 6.407950299841362,
+      "seed_mae_mean": 6.3899038599376325,
+      "seed_mae_min": 6.3788880562358985,
+      "seed_mae_std_population": 0.012864055475093374
+    },
+    {
+      "method": "C04",
+      "metric": "weighted_MAE",
+      "partition": "validation",
+      "seed_count": 3,
+      "seed_mae_max": 7.254241875765563,
+      "seed_mae_mean": 7.217668119998707,
+      "seed_mae_min": 7.18628703940916,
+      "seed_mae_std_population": 0.02798437483881736
+    },
+    {
+      "method": "C05",
+      "metric": "SBP_MAE",
+      "partition": "train",
+      "seed_count": 3,
+      "seed_mae_max": 5.860004473899007,
+      "seed_mae_mean": 5.857449792388138,
+      "seed_mae_min": 5.853153801784067,
+      "seed_mae_std_population": 0.003055819052797079
+    },
+    {
+      "method": "C05",
+      "metric": "DBP_MAE",
+      "partition": "train",
+      "seed_count": 3,
+      "seed_mae_max": 4.6769903232024355,
+      "seed_mae_mean": 4.672089832374636,
+      "seed_mae_min": 4.668825670167514,
+      "seed_mae_std_population": 0.003528320498603424
+    },
+    {
+      "method": "C05",
+      "metric": "weighted_MAE",
+      "partition": "train",
+      "seed_count": 3,
+      "seed_mae_max": 5.3836960623903884,
+      "seed_mae_mean": 5.383305808382738,
+      "seed_mae_min": 5.382688410351415,
+      "seed_mae_std_population": 0.0004416155670032668
+    },
+    {
+      "method": "C05",
+      "metric": "SBP_MAE",
+      "partition": "validation",
+      "seed_count": 3,
+      "seed_mae_max": 8.11918957360043,
+      "seed_mae_mean": 8.101032030434029,
+      "seed_mae_min": 8.080645903508987,
+      "seed_mae_std_population": 0.01581409846110849
+    },
+    {
+      "method": "C05",
+      "metric": "DBP_MAE",
+      "partition": "validation",
+      "seed_count": 3,
+      "seed_mae_max": 6.546086967322945,
+      "seed_mae_mean": 6.542116700801485,
+      "seed_mae_min": 6.5365700168759115,
+      "seed_mae_std_population": 0.004042021385958343
+    },
+    {
+      "method": "C05",
+      "metric": "weighted_MAE",
+      "partition": "validation",
+      "seed_count": 3,
+      "seed_mae_max": 7.4899485310894365,
+      "seed_mae_mean": 7.477465898581012,
+      "seed_mae_min": 7.463015548855758,
+      "seed_mae_std_population": 0.011083029558262184
+    },
+    {
+      "method": "C06",
+      "metric": "SBP_MAE",
+      "partition": "train",
+      "seed_count": 3,
+      "seed_mae_max": 4.82307621312449,
+      "seed_mae_mean": 4.818822968546907,
+      "seed_mae_min": 4.813347354876553,
+      "seed_mae_std_population": 0.004064751763747353
+    },
+    {
+      "method": "C06",
+      "metric": "DBP_MAE",
+      "partition": "train",
+      "seed_count": 3,
+      "seed_mae_max": 3.4274609211137825,
+      "seed_mae_mean": 3.4155129899492827,
+      "seed_mae_min": 3.403333277783871,
+      "seed_mae_std_population": 0.009851432551940322
+    },
+    {
+      "method": "C06",
+      "metric": "weighted_MAE",
+      "partition": "train",
+      "seed_count": 3,
+      "seed_mae_max": 4.264830096320207,
+      "seed_mae_mean": 4.257498977107857,
+      "seed_mae_min": 4.24934172403948,
+      "seed_mae_std_population": 0.0063500284428575455
+    },
+    {
+      "method": "C06",
+      "metric": "SBP_MAE",
+      "partition": "validation",
+      "seed_count": 3,
+      "seed_mae_max": 7.630814988399158,
+      "seed_mae_mean": 7.548592335581373,
+      "seed_mae_min": 7.496490673272456,
+      "seed_mae_std_population": 0.05882862659448972
+    },
+    {
+      "method": "C06",
+      "metric": "DBP_MAE",
+      "partition": "validation",
+      "seed_count": 3,
+      "seed_mae_max": 5.582062014670607,
+      "seed_mae_mean": 5.565256594675972,
+      "seed_mae_min": 5.546801516352308,
+      "seed_mae_std_population": 0.014442223163709704
+    },
+    {
+      "method": "C06",
+      "metric": "weighted_MAE",
+      "partition": "validation",
+      "seed_count": 3,
+      "seed_mae_max": 6.805251494241496,
+      "seed_mae_mean": 6.755258039219213,
+      "seed_mae_min": 6.7166150105043965,
+      "seed_mae_std_population": 0.037065084156927657
+    },
+    {
+      "method": "C07",
+      "metric": "SBP_MAE",
+      "partition": "train",
+      "seed_count": 3,
+      "seed_mae_max": 4.761800678013416,
+      "seed_mae_mean": 4.758876972926558,
+      "seed_mae_min": 4.75566447237581,
+      "seed_mae_std_population": 0.0025134049974380665
+    },
+    {
+      "method": "C07",
+      "metric": "DBP_MAE",
+      "partition": "train",
+      "seed_count": 3,
+      "seed_mae_max": 3.3867304654127577,
+      "seed_mae_mean": 3.3826826228320725,
+      "seed_mae_min": 3.376498311193063,
+      "seed_mae_std_population": 0.0044420430751164796
+    },
+    {
+      "method": "C07",
+      "metric": "weighted_MAE",
+      "partition": "train",
+      "seed_count": 3,
+      "seed_mae_max": 4.209427097790427,
+      "seed_mae_mean": 4.208399232888763,
+      "seed_mae_min": 4.207679731285275,
+      "seed_mae_std_population": 0.0007459393936855303
+    },
+    {
+      "method": "C07",
+      "metric": "SBP_MAE",
+      "partition": "validation",
+      "seed_count": 3,
+      "seed_mae_max": 7.693147630538467,
+      "seed_mae_mean": 7.6580025791997,
+      "seed_mae_min": 7.637206101292597,
+      "seed_mae_std_population": 0.024990329372706323
+    },
+    {
+      "method": "C07",
+      "metric": "DBP_MAE",
+      "partition": "validation",
+      "seed_count": 3,
+      "seed_mae_max": 5.60050215389215,
+      "seed_mae_mean": 5.5844201178482145,
+      "seed_mae_min": 5.568892435762448,
+      "seed_mae_std_population": 0.012910565474137978
+    },
+    {
+      "method": "C07",
+      "metric": "weighted_MAE",
+      "partition": "validation",
+      "seed_count": 3,
+      "seed_mae_max": 6.849434883879098,
+      "seed_mae_mean": 6.828569594659105,
+      "seed_mae_min": 6.8137493777658005,
+      "seed_mae_std_population": 0.015182687755394624
+    },
+    {
+      "method": "C08",
+      "metric": "SBP_MAE",
+      "partition": "train",
+      "seed_count": 3,
+      "seed_mae_max": 4.6780745545016265,
+      "seed_mae_mean": 4.663746028058381,
+      "seed_mae_min": 4.6523793053632065,
+      "seed_mae_std_population": 0.010697060909518772
+    },
+    {
+      "method": "C08",
+      "metric": "DBP_MAE",
+      "partition": "train",
+      "seed_count": 3,
+      "seed_mae_max": 3.339667597318512,
+      "seed_mae_mean": 3.325798392513325,
+      "seed_mae_min": 3.316770616285894,
+      "seed_mae_std_population": 0.009954814852025045
+    },
+    {
+      "method": "C08",
+      "metric": "weighted_MAE",
+      "partition": "train",
+      "seed_count": 3,
+      "seed_mae_max": 4.142711771628381,
+      "seed_mae_mean": 4.12856697384036,
+      "seed_mae_min": 4.118135829732282,
+      "seed_mae_std_population": 0.01037103812743408
+    },
+    {
+      "method": "C08",
+      "metric": "SBP_MAE",
+      "partition": "validation",
+      "seed_count": 3,
+      "seed_mae_max": 7.583284665533487,
+      "seed_mae_mean": 7.52003897189961,
+      "seed_mae_min": 7.470626311499937,
+      "seed_mae_std_population": 0.047021206490483795
+    },
+    {
+      "method": "C08",
+      "metric": "DBP_MAE",
+      "partition": "validation",
+      "seed_count": 3,
+      "seed_mae_max": 5.508122707027892,
+      "seed_mae_mean": 5.4893130629137845,
+      "seed_mae_min": 5.473749644082922,
+      "seed_mae_std_population": 0.014219243955450244
+    },
+    {
+      "method": "C08",
+      "metric": "weighted_MAE",
+      "partition": "validation",
+      "seed_count": 3,
+      "seed_mae_max": 6.7443975343723075,
+      "seed_mae_mean": 6.70774860830528,
+      "seed_mae_min": 6.68562486971112,
+      "seed_mae_std_population": 0.026099710486076823
+    },
+    {
+      "method": "C09",
+      "metric": "SBP_MAE",
+      "partition": "train",
+      "seed_count": 3,
+      "seed_mae_max": 4.65479774220792,
+      "seed_mae_mean": 4.647144742270634,
+      "seed_mae_min": 4.641171144204692,
+      "seed_mae_std_population": 0.005688370374105558
+    },
+    {
+      "method": "C09",
+      "metric": "DBP_MAE",
+      "partition": "train",
+      "seed_count": 3,
+      "seed_mae_max": 3.357266135475717,
+      "seed_mae_mean": 3.3027349866619744,
+      "seed_mae_min": 3.240075200626182,
+      "seed_mae_std_population": 0.04818703048222807
+    },
+    {
+      "method": "C09",
+      "metric": "weighted_MAE",
+      "partition": "train",
+      "seed_count": 3,
+      "seed_mae_max": 4.135785099515039,
+      "seed_mae_mean": 4.10938084002717,
+      "seed_mae_min": 4.080732766773288,
+      "seed_mae_std_population": 0.022530954414457485
+    },
+    {
+      "method": "C09",
+      "metric": "SBP_MAE",
+      "partition": "validation",
+      "seed_count": 3,
+      "seed_mae_max": 7.372778314341346,
+      "seed_mae_mean": 7.346618010988443,
+      "seed_mae_min": 7.328416018077247,
+      "seed_mae_std_population": 0.01896495647715979
+    },
+    {
+      "method": "C09",
+      "metric": "DBP_MAE",
+      "partition": "validation",
+      "seed_count": 3,
+      "seed_mae_max": 5.410706016201667,
+      "seed_mae_mean": 5.389886625532344,
+      "seed_mae_min": 5.372532561556168,
+      "seed_mae_std_population": 0.015775709740202242
+    },
+    {
+      "method": "C09",
+      "metric": "weighted_MAE",
+      "partition": "validation",
+      "seed_count": 3,
+      "seed_mae_max": 6.587949395085475,
+      "seed_mae_mean": 6.563925456806003,
+      "seed_mae_min": 6.5460626354688145,
+      "seed_mae_std_population": 0.017646428898001477
+    }
+  ],
+  "selection_performed": false,
+  "source_artifacts": {
+    "complete": {
+      "path": "/home/hshi/Documents/MyRepos/bp-monitor/results/track1/report_classical_v1/20261022_development/complete.json",
+      "sha256": "271b439c5d3ddf2eb115a0f3f2f4f3bb2fe12d2188ff85a7f5244ab94fcb9752"
+    },
+    "metrics": {
+      "path": "/home/hshi/Documents/MyRepos/bp-monitor/results/track1/report_classical_v1/20261022_development/metrics.json",
+      "sha256": "448a277943ae07ddc60745ce82d5aa27011a3622cb49d3da00b333d772ebf47d"
+    },
+    "verification": {
+      "path": "/home/hshi/Documents/MyRepos/bp-monitor/results/track1/report_classical_v1/20261022_development_verification/verification.json",
+      "sha256": "455f5f3287ed5fba7b3492040ff048fc936399535d435df6d64b8c5900809943"
+    }
+  },
+  "study": "report_classical_v1",
+  "target_order": [
+    "SBP",
+    "DBP"
+  ],
+  "test_performance_available": false
+}

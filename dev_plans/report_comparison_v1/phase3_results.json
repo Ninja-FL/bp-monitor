@@ -1,0 +1,2873 @@
+{
+  "candidates": {
+    "N01-01": {
+      "architecture_id": "N01",
+      "condition_id": "cnn_bilstm_e15_lr0p001_seed42",
+      "epochs": {
+        "final": {
+          "42": 15,
+          "43": 15,
+          "44": 15
+        },
+        "main": {
+          "42": 13,
+          "43": 15,
+          "44": 15
+        }
+      },
+      "final": {
+        "ensemble": {
+          "train": {
+            "DBP_MAE": 5.91809907714746,
+            "SBP_MAE": 7.463233163563145,
+            "weighted_MAE": 6.845179528996871
+          },
+          "validation": {
+            "DBP_MAE": 6.145107162152423,
+            "SBP_MAE": 8.089817415943466,
+            "weighted_MAE": 7.311933314427049
+          }
+        },
+        "per_seed": {
+          "42": {
+            "train": {
+              "DBP_MAE": 6.051370452122135,
+              "SBP_MAE": 7.606465911338343,
+              "weighted_MAE": 6.98442772765186
+            },
+            "validation": {
+              "DBP_MAE": 6.380145383803225,
+              "SBP_MAE": 8.28454388571049,
+              "weighted_MAE": 7.522784484947584
+            }
+          },
+          "43": {
+            "train": {
+              "DBP_MAE": 5.93343837353406,
+              "SBP_MAE": 7.467078933399685,
+              "weighted_MAE": 6.853622709453434
+            },
+            "validation": {
+              "DBP_MAE": 6.143404280941789,
+              "SBP_MAE": 8.053775513369734,
+              "weighted_MAE": 7.289627020398557
+            }
+          },
+          "44": {
+            "train": {
+              "DBP_MAE": 6.03685146405552,
+              "SBP_MAE": 7.491050116923633,
+              "weighted_MAE": 6.909370655776387
+            },
+            "validation": {
+              "DBP_MAE": 6.185789545596633,
+              "SBP_MAE": 8.095580886082097,
+              "weighted_MAE": 7.3316643498879115
+            }
+          }
+        }
+      },
+      "main": {
+        "ensemble": {
+          "train": {
+            "DBP_MAE": 5.942783638039121,
+            "SBP_MAE": 7.488175530020914,
+            "weighted_MAE": 6.870018773228196
+          },
+          "validation": {
+            "DBP_MAE": 6.128193792058623,
+            "SBP_MAE": 8.080463662331935,
+            "weighted_MAE": 7.29955571422261
+          }
+        },
+        "per_seed": {
+          "42": {
+            "train": {
+              "DBP_MAE": 6.072757533900646,
+              "SBP_MAE": 7.649111581770755,
+              "weighted_MAE": 7.018569962622711
+            },
+            "validation": {
+              "DBP_MAE": 6.302614486019914,
+              "SBP_MAE": 8.198015371080261,
+              "weighted_MAE": 7.439855017056122
+            }
+          },
+          "43": {
+            "train": {
+              "DBP_MAE": 5.93343837353406,
+              "SBP_MAE": 7.467078933399685,
+              "weighted_MAE": 6.853622709453434
+            },
+            "validation": {
+              "DBP_MAE": 6.143404280941789,
+              "SBP_MAE": 8.053775513369734,
+              "weighted_MAE": 7.289627020398557
+            }
+          },
+          "44": {
+            "train": {
+              "DBP_MAE": 6.03685146405552,
+              "SBP_MAE": 7.491050116923633,
+              "weighted_MAE": 6.909370655776387
+            },
+            "validation": {
+              "DBP_MAE": 6.185789545596633,
+              "SBP_MAE": 8.095580886082097,
+              "weighted_MAE": 7.3316643498879115
+            }
+          }
+        }
+      },
+      "main_policy": "best_validation_selected",
+      "name": "Supplied CNN\u2013BiLSTM",
+      "seeds": [
+        42,
+        43,
+        44
+      ]
+    },
+    "N02-01": {
+      "architecture_id": "N02",
+      "condition_id": "upstream_fusion_e8_lr0p002",
+      "epochs": {
+        "final": {
+          "0": 8,
+          "1": 8,
+          "2": 8
+        },
+        "main": {
+          "0": 8,
+          "1": 8,
+          "2": 8
+        }
+      },
+      "final": {
+        "ensemble": {
+          "train": {
+            "DBP_MAE": 4.4207714433828045,
+            "SBP_MAE": 5.553698196376012,
+            "weighted_MAE": 5.10052749517873
+          },
+          "validation": {
+            "DBP_MAE": 5.4224303229737645,
+            "SBP_MAE": 7.977239232915108,
+            "weighted_MAE": 6.955315668938571
+          }
+        },
+        "per_seed": {
+          "0": {
+            "train": {
+              "DBP_MAE": 4.536162508126781,
+              "SBP_MAE": 5.647625701862146,
+              "weighted_MAE": 5.203040424368
+            },
+            "validation": {
+              "DBP_MAE": 5.438854681194158,
+              "SBP_MAE": 8.105936988282599,
+              "weighted_MAE": 7.039104065447223
+            }
+          },
+          "1": {
+            "train": {
+              "DBP_MAE": 4.482545155846611,
+              "SBP_MAE": 5.691224899081235,
+              "weighted_MAE": 5.207753001787386
+            },
+            "validation": {
+              "DBP_MAE": 5.436578529315759,
+              "SBP_MAE": 7.948724767779777,
+              "weighted_MAE": 6.943866272394169
+            }
+          },
+          "2": {
+            "train": {
+              "DBP_MAE": 4.429327557758731,
+              "SBP_MAE": 5.573903797739777,
+              "weighted_MAE": 5.116073301747359
+            },
+            "validation": {
+              "DBP_MAE": 5.577725911008719,
+              "SBP_MAE": 8.037762014905391,
+              "weighted_MAE": 7.0537475733467225
+            }
+          }
+        }
+      },
+      "main": {
+        "ensemble": {
+          "train": {
+            "DBP_MAE": 4.4207714433828045,
+            "SBP_MAE": 5.553698196376012,
+            "weighted_MAE": 5.10052749517873
+          },
+          "validation": {
+            "DBP_MAE": 5.4224303229737645,
+            "SBP_MAE": 7.977239232915108,
+            "weighted_MAE": 6.955315668938571
+          }
+        },
+        "per_seed": {
+          "0": {
+            "train": {
+              "DBP_MAE": 4.536162508126781,
+              "SBP_MAE": 5.647625701862146,
+              "weighted_MAE": 5.203040424368
+            },
+            "validation": {
+              "DBP_MAE": 5.438854681194158,
+              "SBP_MAE": 8.105936988282599,
+              "weighted_MAE": 7.039104065447223
+            }
+          },
+          "1": {
+            "train": {
+              "DBP_MAE": 4.482545155846611,
+              "SBP_MAE": 5.691224899081235,
+              "weighted_MAE": 5.207753001787386
+            },
+            "validation": {
+              "DBP_MAE": 5.436578529315759,
+              "SBP_MAE": 7.948724767779777,
+              "weighted_MAE": 6.943866272394169
+            }
+          },
+          "2": {
+            "train": {
+              "DBP_MAE": 4.429327557758731,
+              "SBP_MAE": 5.573903797739777,
+              "weighted_MAE": 5.116073301747359
+            },
+            "validation": {
+              "DBP_MAE": 5.577725911008719,
+              "SBP_MAE": 8.037762014905391,
+              "weighted_MAE": 7.0537475733467225
+            }
+          }
+        }
+      },
+      "main_policy": "final",
+      "name": "Original upstream four-branch FusionNet",
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    "N03-01": {
+      "architecture_id": "N03",
+      "condition_id": "matched_global_v1_e8_lr0p002",
+      "epochs": {
+        "final": {
+          "0": 8,
+          "1": 8,
+          "2": 8
+        },
+        "main": {
+          "0": 8,
+          "1": 8,
+          "2": 8
+        }
+      },
+      "final": {
+        "ensemble": {
+          "train": {
+            "DBP_MAE": 4.383406384434706,
+            "SBP_MAE": 5.480752172171523,
+            "weighted_MAE": 5.0418138570767965
+          },
+          "validation": {
+            "DBP_MAE": 5.516357894321394,
+            "SBP_MAE": 7.979379868200036,
+            "weighted_MAE": 6.994171078648579
+          }
+        },
+        "per_seed": {
+          "0": {
+            "train": {
+              "DBP_MAE": 4.435637443763775,
+              "SBP_MAE": 5.585645823188909,
+              "weighted_MAE": 5.125642471418855
+            },
+            "validation": {
+              "DBP_MAE": 5.545807511766971,
+              "SBP_MAE": 8.007954276069093,
+              "weighted_MAE": 7.023095570348244
+            }
+          },
+          "1": {
+            "train": {
+              "DBP_MAE": 4.456817911474745,
+              "SBP_MAE": 5.547732295252342,
+              "weighted_MAE": 5.111366541741303
+            },
+            "validation": {
+              "DBP_MAE": 5.667951594400143,
+              "SBP_MAE": 8.12037027474925,
+              "weighted_MAE": 7.139402802609608
+            }
+          },
+          "2": {
+            "train": {
+              "DBP_MAE": 4.474283314541559,
+              "SBP_MAE": 5.596831811725764,
+              "weighted_MAE": 5.1478124128520815
+            },
+            "validation": {
+              "DBP_MAE": 5.553291415641321,
+              "SBP_MAE": 8.06876418603718,
+              "weighted_MAE": 7.0625750778788365
+            }
+          }
+        }
+      },
+      "main": {
+        "ensemble": {
+          "train": {
+            "DBP_MAE": 4.383406384434706,
+            "SBP_MAE": 5.480752172171523,
+            "weighted_MAE": 5.0418138570767965
+          },
+          "validation": {
+            "DBP_MAE": 5.516357894321394,
+            "SBP_MAE": 7.979379868200036,
+            "weighted_MAE": 6.994171078648579
+          }
+        },
+        "per_seed": {
+          "0": {
+            "train": {
+              "DBP_MAE": 4.435637443763775,
+              "SBP_MAE": 5.585645823188909,
+              "weighted_MAE": 5.125642471418855
+            },
+            "validation": {
+              "DBP_MAE": 5.545807511766971,
+              "SBP_MAE": 8.007954276069093,
+              "weighted_MAE": 7.023095570348244
+            }
+          },
+          "1": {
+            "train": {
+              "DBP_MAE": 4.456817911474745,
+              "SBP_MAE": 5.547732295252342,
+              "weighted_MAE": 5.111366541741303
+            },
+            "validation": {
+              "DBP_MAE": 5.667951594400143,
+              "SBP_MAE": 8.12037027474925,
+              "weighted_MAE": 7.139402802609608
+            }
+          },
+          "2": {
+            "train": {
+              "DBP_MAE": 4.474283314541559,
+              "SBP_MAE": 5.596831811725764,
+              "weighted_MAE": 5.1478124128520815
+            },
+            "validation": {
+              "DBP_MAE": 5.553291415641321,
+              "SBP_MAE": 8.06876418603718,
+              "weighted_MAE": 7.0625750778788365
+            }
+          }
+        }
+      },
+      "main_policy": "final",
+      "name": "Global tokens + CLS and global summaries",
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    "N03-02": {
+      "architecture_id": "N03",
+      "condition_id": "matched_global_v1_e32_lr_0p002",
+      "epochs": {
+        "final": {
+          "0": 32,
+          "1": 32,
+          "2": 32
+        },
+        "main": {
+          "0": 13,
+          "1": 11,
+          "2": 14
+        }
+      },
+      "final": {
+        "ensemble": {
+          "train": {
+            "DBP_MAE": 2.8666007597802063,
+            "SBP_MAE": 3.0772950934661227,
+            "weighted_MAE": 2.993017359991756
+          },
+          "validation": {
+            "DBP_MAE": 5.3667585098941,
+            "SBP_MAE": 8.116811808521144,
+            "weighted_MAE": 7.016790489070326
+          }
+        },
+        "per_seed": {
+          "0": {
+            "train": {
+              "DBP_MAE": 2.9952488472448526,
+              "SBP_MAE": 3.2633266053805694,
+              "weighted_MAE": 3.1560955021262824
+            },
+            "validation": {
+              "DBP_MAE": 5.424962755066256,
+              "SBP_MAE": 8.307885417622098,
+              "weighted_MAE": 7.154716352599761
+            }
+          },
+          "1": {
+            "train": {
+              "DBP_MAE": 2.9758078999282245,
+              "SBP_MAE": 3.2208545115771217,
+              "weighted_MAE": 3.122835866917563
+            },
+            "validation": {
+              "DBP_MAE": 5.375417472249237,
+              "SBP_MAE": 8.104617197869233,
+              "weighted_MAE": 7.012937307621234
+            }
+          },
+          "2": {
+            "train": {
+              "DBP_MAE": 2.9495201795799297,
+              "SBP_MAE": 3.205706680677214,
+              "weighted_MAE": 3.1032320802383
+            },
+            "validation": {
+              "DBP_MAE": 5.5618777722943555,
+              "SBP_MAE": 8.339167937389394,
+              "weighted_MAE": 7.228251871351379
+            }
+          }
+        }
+      },
+      "main": {
+        "ensemble": {
+          "train": {
+            "DBP_MAE": 3.765651182575119,
+            "SBP_MAE": 4.575637176331018,
+            "weighted_MAE": 4.251642778828659
+          },
+          "validation": {
+            "DBP_MAE": 5.270094039031819,
+            "SBP_MAE": 7.797765556180899,
+            "weighted_MAE": 6.786696949321266
+          }
+        },
+        "per_seed": {
+          "0": {
+            "train": {
+              "DBP_MAE": 3.9226126407391457,
+              "SBP_MAE": 4.854202088730111,
+              "weighted_MAE": 4.481566309533725
+            },
+            "validation": {
+              "DBP_MAE": 5.433874757250369,
+              "SBP_MAE": 8.120306204695728,
+              "weighted_MAE": 7.045733625717585
+            }
+          },
+          "1": {
+            "train": {
+              "DBP_MAE": 4.163528234260517,
+              "SBP_MAE": 5.101018692248434,
+              "weighted_MAE": 4.7260225090532675
+            },
+            "validation": {
+              "DBP_MAE": 5.367231816876659,
+              "SBP_MAE": 7.990018812990979,
+              "weighted_MAE": 6.94090401454525
+            }
+          },
+          "2": {
+            "train": {
+              "DBP_MAE": 3.8284297661228073,
+              "SBP_MAE": 4.830805889150715,
+              "weighted_MAE": 4.429855439939551
+            },
+            "validation": {
+              "DBP_MAE": 5.46143828439449,
+              "SBP_MAE": 8.083128681498996,
+              "weighted_MAE": 7.034452522657194
+            }
+          }
+        }
+      },
+      "main_policy": "best_validation_selected",
+      "name": "Global tokens + CLS and global summaries",
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    "N03-03": {
+      "architecture_id": "N03",
+      "condition_id": "matched_global_v1_e32_lr_0p004",
+      "epochs": {
+        "final": {
+          "0": 32,
+          "1": 32,
+          "2": 32
+        },
+        "main": {
+          "0": 16,
+          "1": 18,
+          "2": 15
+        }
+      },
+      "final": {
+        "ensemble": {
+          "train": {
+            "DBP_MAE": 2.620925621872231,
+            "SBP_MAE": 2.605559525568844,
+            "weighted_MAE": 2.611705964090199
+          },
+          "validation": {
+            "DBP_MAE": 5.371788802946031,
+            "SBP_MAE": 8.144200379457699,
+            "weighted_MAE": 7.035235748853031
+          }
+        },
+        "per_seed": {
+          "0": {
+            "train": {
+              "DBP_MAE": 2.7861855043232113,
+              "SBP_MAE": 2.7924721754716906,
+              "weighted_MAE": 2.789957507012299
+            },
+            "validation": {
+              "DBP_MAE": 5.636723655363473,
+              "SBP_MAE": 8.253286878048385,
+              "weighted_MAE": 7.20666158897442
+            }
+          },
+          "1": {
+            "train": {
+              "DBP_MAE": 2.766450868785711,
+              "SBP_MAE": 2.834228173145273,
+              "weighted_MAE": 2.807117251401448
+            },
+            "validation": {
+              "DBP_MAE": 5.502893173892195,
+              "SBP_MAE": 8.341329806417392,
+              "weighted_MAE": 7.205955153407313
+            }
+          },
+          "2": {
+            "train": {
+              "DBP_MAE": 2.7255488693384833,
+              "SBP_MAE": 2.769359823089937,
+              "weighted_MAE": 2.751835441589355
+            },
+            "validation": {
+              "DBP_MAE": 5.399070750283932,
+              "SBP_MAE": 8.35070122144499,
+              "weighted_MAE": 7.170049032980566
+            }
+          }
+        }
+      },
+      "main": {
+        "ensemble": {
+          "train": {
+            "DBP_MAE": 3.3122697434153143,
+            "SBP_MAE": 3.819206728680571,
+            "weighted_MAE": 3.6164319345744684
+          },
+          "validation": {
+            "DBP_MAE": 5.243786235760148,
+            "SBP_MAE": 7.871465061250971,
+            "weighted_MAE": 6.820393531054642
+          }
+        },
+        "per_seed": {
+          "0": {
+            "train": {
+              "DBP_MAE": 3.589659697443082,
+              "SBP_MAE": 4.2063660384541715,
+              "weighted_MAE": 3.959683502049736
+            },
+            "validation": {
+              "DBP_MAE": 5.347596168518066,
+              "SBP_MAE": 7.939278228506858,
+              "weighted_MAE": 6.902605404511341
+            }
+          },
+          "1": {
+            "train": {
+              "DBP_MAE": 3.353014268927811,
+              "SBP_MAE": 4.02728660330588,
+              "weighted_MAE": 3.757577669554652
+            },
+            "validation": {
+              "DBP_MAE": 5.357487926167019,
+              "SBP_MAE": 8.256564419572525,
+              "weighted_MAE": 7.096933822210323
+            }
+          },
+          "2": {
+            "train": {
+              "DBP_MAE": 3.6754988043347776,
+              "SBP_MAE": 4.403261556151164,
+              "weighted_MAE": 4.112156455424609
+            },
+            "validation": {
+              "DBP_MAE": 5.480034359252255,
+              "SBP_MAE": 8.116844546070414,
+              "weighted_MAE": 7.062120471343151
+            }
+          }
+        }
+      },
+      "main_policy": "best_validation_selected",
+      "name": "Global tokens + CLS and global summaries",
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    "N03-04": {
+      "architecture_id": "N03",
+      "condition_id": "matched_global_v1_e32_lr_0p008",
+      "epochs": {
+        "final": {
+          "0": 32,
+          "1": 32,
+          "2": 32
+        },
+        "main": {
+          "0": 17,
+          "1": 20,
+          "2": 18
+        }
+      },
+      "final": {
+        "ensemble": {
+          "train": {
+            "DBP_MAE": 2.7727781852525406,
+            "SBP_MAE": 2.6655554560666608,
+            "weighted_MAE": 2.7084445477410126
+          },
+          "validation": {
+            "DBP_MAE": 5.443976850140823,
+            "SBP_MAE": 8.227393988087691,
+            "weighted_MAE": 7.114027132908943
+          }
+        },
+        "per_seed": {
+          "0": {
+            "train": {
+              "DBP_MAE": 2.974698285371559,
+              "SBP_MAE": 2.9504979275866767,
+              "weighted_MAE": 2.9601780707006298
+            },
+            "validation": {
+              "DBP_MAE": 5.572556400825964,
+              "SBP_MAE": 8.433867934000427,
+              "weighted_MAE": 7.289343320730641
+            }
+          },
+          "1": {
+            "train": {
+              "DBP_MAE": 2.938800573348999,
+              "SBP_MAE": 2.8605623482340605,
+              "weighted_MAE": 2.891857638280036
+            },
+            "validation": {
+              "DBP_MAE": 5.622701091660979,
+              "SBP_MAE": 8.398385959435563,
+              "weighted_MAE": 7.28811201232573
+            }
+          },
+          "2": {
+            "train": {
+              "DBP_MAE": 2.87187442068237,
+              "SBP_MAE": 2.9179582227000873,
+              "weighted_MAE": 2.899524701893
+            },
+            "validation": {
+              "DBP_MAE": 5.542424923807218,
+              "SBP_MAE": 8.328963042622771,
+              "weighted_MAE": 7.214347795096549
+            }
+          }
+        }
+      },
+      "main": {
+        "ensemble": {
+          "train": {
+            "DBP_MAE": 3.599470875759369,
+            "SBP_MAE": 3.811311410935537,
+            "weighted_MAE": 3.72657519686507
+          },
+          "validation": {
+            "DBP_MAE": 5.405376009300049,
+            "SBP_MAE": 7.889998529058354,
+            "weighted_MAE": 6.896149521155031
+          }
+        },
+        "per_seed": {
+          "0": {
+            "train": {
+              "DBP_MAE": 3.998258324617839,
+              "SBP_MAE": 4.704636038996238,
+              "weighted_MAE": 4.4220849532448785
+            },
+            "validation": {
+              "DBP_MAE": 5.516831139833229,
+              "SBP_MAE": 8.193531447352626,
+              "weighted_MAE": 7.122851324344867
+            }
+          },
+          "1": {
+            "train": {
+              "DBP_MAE": 3.646575431138771,
+              "SBP_MAE": 3.833175432616176,
+              "weighted_MAE": 3.758535432025214
+            },
+            "validation": {
+              "DBP_MAE": 5.630718926698464,
+              "SBP_MAE": 8.264720842983182,
+              "weighted_MAE": 7.211120076469295
+            }
+          },
+          "2": {
+            "train": {
+              "DBP_MAE": 3.788712182756287,
+              "SBP_MAE": 4.4885061617055655,
+              "weighted_MAE": 4.208588570125854
+            },
+            "validation": {
+              "DBP_MAE": 5.472549417400887,
+              "SBP_MAE": 8.075438178046632,
+              "weighted_MAE": 7.034282673788334
+            }
+          }
+        }
+      },
+      "main_policy": "best_validation_selected",
+      "name": "Global tokens + CLS and global summaries",
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    "N04-01": {
+      "architecture_id": "N04",
+      "condition_id": "temporal_patch_v1_e8_lr0p002",
+      "epochs": {
+        "final": {
+          "0": 8,
+          "1": 8,
+          "2": 8
+        },
+        "main": {
+          "0": 8,
+          "1": 8,
+          "2": 8
+        }
+      },
+      "final": {
+        "ensemble": {
+          "train": {
+            "DBP_MAE": 4.4013242150758085,
+            "SBP_MAE": 5.5080828552527015,
+            "weighted_MAE": 5.0653793991819445
+          },
+          "validation": {
+            "DBP_MAE": 5.4809938697744665,
+            "SBP_MAE": 8.011027559171499,
+            "weighted_MAE": 6.9990140834126855
+          }
+        },
+        "per_seed": {
+          "0": {
+            "train": {
+              "DBP_MAE": 4.574772475174119,
+              "SBP_MAE": 5.621427462245878,
+              "weighted_MAE": 5.202765467417175
+            },
+            "validation": {
+              "DBP_MAE": 5.551280996417472,
+              "SBP_MAE": 8.119371825160243,
+              "weighted_MAE": 7.092135493663134
+            }
+          },
+          "1": {
+            "train": {
+              "DBP_MAE": 4.438454979691057,
+              "SBP_MAE": 5.556451689472515,
+              "weighted_MAE": 5.109253005559932
+            },
+            "validation": {
+              "DBP_MAE": 5.52294448726085,
+              "SBP_MAE": 8.018748067360557,
+              "weighted_MAE": 7.020426635320674
+            }
+          },
+          "2": {
+            "train": {
+              "DBP_MAE": 4.402054481084834,
+              "SBP_MAE": 5.546013292028101,
+              "weighted_MAE": 5.088429767650794
+            },
+            "validation": {
+              "DBP_MAE": 5.531328807219616,
+              "SBP_MAE": 8.038474414888666,
+              "weighted_MAE": 7.0356161718210455
+            }
+          }
+        }
+      },
+      "main": {
+        "ensemble": {
+          "train": {
+            "DBP_MAE": 4.4013242150758085,
+            "SBP_MAE": 5.5080828552527015,
+            "weighted_MAE": 5.0653793991819445
+          },
+          "validation": {
+            "DBP_MAE": 5.4809938697744665,
+            "SBP_MAE": 8.011027559171499,
+            "weighted_MAE": 6.9990140834126855
+          }
+        },
+        "per_seed": {
+          "0": {
+            "train": {
+              "DBP_MAE": 4.574772475174119,
+              "SBP_MAE": 5.621427462245878,
+              "weighted_MAE": 5.202765467417175
+            },
+            "validation": {
+              "DBP_MAE": 5.551280996417472,
+              "SBP_MAE": 8.119371825160243,
+              "weighted_MAE": 7.092135493663134
+            }
+          },
+          "1": {
+            "train": {
+              "DBP_MAE": 4.438454979691057,
+              "SBP_MAE": 5.556451689472515,
+              "weighted_MAE": 5.109253005559932
+            },
+            "validation": {
+              "DBP_MAE": 5.52294448726085,
+              "SBP_MAE": 8.018748067360557,
+              "weighted_MAE": 7.020426635320674
+            }
+          },
+          "2": {
+            "train": {
+              "DBP_MAE": 4.402054481084834,
+              "SBP_MAE": 5.546013292028101,
+              "weighted_MAE": 5.088429767650794
+            },
+            "validation": {
+              "DBP_MAE": 5.531328807219616,
+              "SBP_MAE": 8.038474414888666,
+              "weighted_MAE": 7.0356161718210455
+            }
+          }
+        }
+      },
+      "main_policy": "final",
+      "name": "Temporal tokens + CLS and global summaries",
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    "N04-02": {
+      "architecture_id": "N04",
+      "condition_id": "temporal_patch_v1_e32_lr_0p002",
+      "epochs": {
+        "final": {
+          "0": 32,
+          "1": 32,
+          "2": 32
+        },
+        "main": {
+          "0": 6,
+          "1": 20,
+          "2": 16
+        }
+      },
+      "final": {
+        "ensemble": {
+          "train": {
+            "DBP_MAE": 2.874763810173577,
+            "SBP_MAE": 3.1376608590394754,
+            "weighted_MAE": 3.032502039493116
+          },
+          "validation": {
+            "DBP_MAE": 5.381285795629788,
+            "SBP_MAE": 8.10976133469499,
+            "weighted_MAE": 7.0183711190689095
+          }
+        },
+        "per_seed": {
+          "0": {
+            "train": {
+              "DBP_MAE": 2.925718731643087,
+              "SBP_MAE": 3.2583116879120717,
+              "weighted_MAE": 3.1252745054044775
+            },
+            "validation": {
+              "DBP_MAE": 5.478086060581945,
+              "SBP_MAE": 8.24920752298766,
+              "weighted_MAE": 7.140758938025375
+            }
+          },
+          "1": {
+            "train": {
+              "DBP_MAE": 3.0113487744199636,
+              "SBP_MAE": 3.2794366541488396,
+              "weighted_MAE": 3.1722015022572894
+            },
+            "validation": {
+              "DBP_MAE": 5.433886807267837,
+              "SBP_MAE": 8.12569889047528,
+              "weighted_MAE": 7.048974057192302
+            }
+          },
+          "2": {
+            "train": {
+              "DBP_MAE": 2.9954104160077004,
+              "SBP_MAE": 3.3117493634724484,
+              "weighted_MAE": 3.185213784486549
+            },
+            "validation": {
+              "DBP_MAE": 5.562499525797302,
+              "SBP_MAE": 8.264804502877082,
+              "weighted_MAE": 7.1838825120451695
+            }
+          }
+        }
+      },
+      "main": {
+        "ensemble": {
+          "train": {
+            "DBP_MAE": 3.71341521480904,
+            "SBP_MAE": 4.414967715191359,
+            "weighted_MAE": 4.134346715038432
+          },
+          "validation": {
+            "DBP_MAE": 5.360536280257926,
+            "SBP_MAE": 7.834365201918465,
+            "weighted_MAE": 6.844833633254249
+          }
+        },
+        "per_seed": {
+          "0": {
+            "train": {
+              "DBP_MAE": 4.748052353358401,
+              "SBP_MAE": 6.115392821928414,
+              "weighted_MAE": 5.568456634500409
+            },
+            "validation": {
+              "DBP_MAE": 5.544533450300523,
+              "SBP_MAE": 8.063587241409891,
+              "weighted_MAE": 7.0559657249661445
+            }
+          },
+          "1": {
+            "train": {
+              "DBP_MAE": 3.345328234835883,
+              "SBP_MAE": 3.7851536866709674,
+              "weighted_MAE": 3.6092235059369333
+            },
+            "validation": {
+              "DBP_MAE": 5.409604441395122,
+              "SBP_MAE": 8.100197734095115,
+              "weighted_MAE": 7.023960417015118
+            }
+          },
+          "2": {
+            "train": {
+              "DBP_MAE": 3.644293090915153,
+              "SBP_MAE": 4.485583089333213,
+              "weighted_MAE": 4.149067089965989
+            },
+            "validation": {
+              "DBP_MAE": 5.565901050251492,
+              "SBP_MAE": 8.057995843623884,
+              "weighted_MAE": 7.061157926274927
+            }
+          }
+        }
+      },
+      "main_policy": "best_validation_selected",
+      "name": "Temporal tokens + CLS and global summaries",
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    "N04-03": {
+      "architecture_id": "N04",
+      "condition_id": "temporal_patch_v1_e32_lr_0p004",
+      "epochs": {
+        "final": {
+          "0": 32,
+          "1": 32,
+          "2": 32
+        },
+        "main": {
+          "0": 13,
+          "1": 19,
+          "2": 23
+        }
+      },
+      "final": {
+        "ensemble": {
+          "train": {
+            "DBP_MAE": 2.592332252481363,
+            "SBP_MAE": 2.586934517321219,
+            "weighted_MAE": 2.5890936113852767
+          },
+          "validation": {
+            "DBP_MAE": 5.440890489581756,
+            "SBP_MAE": 8.257821436086424,
+            "weighted_MAE": 7.131049057484557
+          }
+        },
+        "per_seed": {
+          "0": {
+            "train": {
+              "DBP_MAE": 2.7109411092094295,
+              "SBP_MAE": 2.7765074540238355,
+              "weighted_MAE": 2.750280916098073
+            },
+            "validation": {
+              "DBP_MAE": 5.5465134046354345,
+              "SBP_MAE": 8.397179882829361,
+              "weighted_MAE": 7.25691329155179
+            }
+          },
+          "1": {
+            "train": {
+              "DBP_MAE": 2.775648306746509,
+              "SBP_MAE": 2.812278478843731,
+              "weighted_MAE": 2.7976264100048422
+            },
+            "validation": {
+              "DBP_MAE": 5.604026773357918,
+              "SBP_MAE": 8.46659756233679,
+              "weighted_MAE": 7.321569246745241
+            }
+          },
+          "2": {
+            "train": {
+              "DBP_MAE": 2.7149945122102346,
+              "SBP_MAE": 2.7526610095197985,
+              "weighted_MAE": 2.737594410595973
+            },
+            "validation": {
+              "DBP_MAE": 5.557349642337356,
+              "SBP_MAE": 8.296494995032885,
+              "weighted_MAE": 7.200836853954673
+            }
+          }
+        }
+      },
+      "main": {
+        "ensemble": {
+          "train": {
+            "DBP_MAE": 3.109960343956289,
+            "SBP_MAE": 3.5177382843270486,
+            "weighted_MAE": 3.354627108178745
+          },
+          "validation": {
+            "DBP_MAE": 5.327078880745619,
+            "SBP_MAE": 8.086339701166025,
+            "weighted_MAE": 6.982635372997863
+          }
+        },
+        "per_seed": {
+          "0": {
+            "train": {
+              "DBP_MAE": 3.7844391343343324,
+              "SBP_MAE": 4.886042168127239,
+              "weighted_MAE": 4.445400954610077
+            },
+            "validation": {
+              "DBP_MAE": 5.43379826308614,
+              "SBP_MAE": 8.337428045536273,
+              "weighted_MAE": 7.17597613255622
+            }
+          },
+          "1": {
+            "train": {
+              "DBP_MAE": 3.3166757354420193,
+              "SBP_MAE": 3.6485252274992717,
+              "weighted_MAE": 3.5157854306763707
+            },
+            "validation": {
+              "DBP_MAE": 5.572363748076213,
+              "SBP_MAE": 8.211047883850435,
+              "weighted_MAE": 7.155574229540747
+            }
+          },
+          "2": {
+            "train": {
+              "DBP_MAE": 3.0059963589873764,
+              "SBP_MAE": 3.332356126268924,
+              "weighted_MAE": 3.201812219356305
+            },
+            "validation": {
+              "DBP_MAE": 5.4409154712824535,
+              "SBP_MAE": 8.319759832561346,
+              "weighted_MAE": 7.168222088049788
+            }
+          }
+        }
+      },
+      "main_policy": "best_validation_selected",
+      "name": "Temporal tokens + CLS and global summaries",
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    "N04-04": {
+      "architecture_id": "N04",
+      "condition_id": "temporal_patch_v1_e32_lr_0p008",
+      "epochs": {
+        "final": {
+          "0": 32,
+          "1": 32,
+          "2": 32
+        },
+        "main": {
+          "0": 13,
+          "1": 25,
+          "2": 24
+        }
+      },
+      "final": {
+        "ensemble": {
+          "train": {
+            "DBP_MAE": 2.818393875880792,
+            "SBP_MAE": 2.626441167863037,
+            "weighted_MAE": 2.703222251070139
+          },
+          "validation": {
+            "DBP_MAE": 5.548690499082672,
+            "SBP_MAE": 8.256813723738022,
+            "weighted_MAE": 7.173564433875882
+          }
+        },
+        "per_seed": {
+          "0": {
+            "train": {
+              "DBP_MAE": 2.972036158840959,
+              "SBP_MAE": 2.8061018306247436,
+              "weighted_MAE": 2.87247556191123
+            },
+            "validation": {
+              "DBP_MAE": 5.69509754391665,
+              "SBP_MAE": 8.459406699923521,
+              "weighted_MAE": 7.3536830375207725
+            }
+          },
+          "1": {
+            "train": {
+              "DBP_MAE": 2.9403849188135474,
+              "SBP_MAE": 2.8730998223657767,
+              "weighted_MAE": 2.9000138609448847
+            },
+            "validation": {
+              "DBP_MAE": 5.7646114918408475,
+              "SBP_MAE": 8.290114650410183,
+              "weighted_MAE": 7.279913386982449
+            }
+          },
+          "2": {
+            "train": {
+              "DBP_MAE": 2.983370547795164,
+              "SBP_MAE": 2.915667552315728,
+              "weighted_MAE": 2.9427487505075023
+            },
+            "validation": {
+              "DBP_MAE": 5.62225931915789,
+              "SBP_MAE": 8.453895063031444,
+              "weighted_MAE": 7.321240765482022
+            }
+          }
+        }
+      },
+      "main": {
+        "ensemble": {
+          "train": {
+            "DBP_MAE": 3.388946161305272,
+            "SBP_MAE": 3.484828878722363,
+            "weighted_MAE": 3.4464757917555264
+          },
+          "validation": {
+            "DBP_MAE": 5.467756887825812,
+            "SBP_MAE": 8.017024586433413,
+            "weighted_MAE": 6.997317506990372
+          }
+        },
+        "per_seed": {
+          "0": {
+            "train": {
+              "DBP_MAE": 4.401839301072432,
+              "SBP_MAE": 5.10198492239852,
+              "weighted_MAE": 4.821926673868084
+            },
+            "validation": {
+              "DBP_MAE": 5.654484237755201,
+              "SBP_MAE": 8.310531721589316,
+              "weighted_MAE": 7.24811272805567
+            }
+          },
+          "1": {
+            "train": {
+              "DBP_MAE": 3.1392272467112674,
+              "SBP_MAE": 3.163664609687763,
+              "weighted_MAE": 3.153889664497165
+            },
+            "validation": {
+              "DBP_MAE": 5.674296663610975,
+              "SBP_MAE": 8.181031991105053,
+              "weighted_MAE": 7.178337860107421
+            }
+          },
+          "2": {
+            "train": {
+              "DBP_MAE": 3.32584384001421,
+              "SBP_MAE": 3.314162549392953,
+              "weighted_MAE": 3.318835065641456
+            },
+            "validation": {
+              "DBP_MAE": 5.608231855360843,
+              "SBP_MAE": 8.251176876257796,
+              "weighted_MAE": 7.193998867899014
+            }
+          }
+        }
+      },
+      "main_policy": "best_validation_selected",
+      "name": "Temporal tokens + CLS and global summaries",
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    "N05-01": {
+      "architecture_id": "N05",
+      "condition_id": "matched_global_v1_cls_only_e32_lr0p002",
+      "epochs": {
+        "final": {
+          "0": 32,
+          "1": 32,
+          "2": 32
+        },
+        "main": {
+          "0": 24,
+          "1": 13,
+          "2": 27
+        }
+      },
+      "final": {
+        "ensemble": {
+          "train": {
+            "DBP_MAE": 2.9775572991063863,
+            "SBP_MAE": 3.0855274138968647,
+            "weighted_MAE": 3.0423393679806736
+          },
+          "validation": {
+            "DBP_MAE": 5.599230072555402,
+            "SBP_MAE": 7.944449802349503,
+            "weighted_MAE": 7.006361910431863
+          }
+        },
+        "per_seed": {
+          "0": {
+            "train": {
+              "DBP_MAE": 3.116888952518695,
+              "SBP_MAE": 3.295996017877568,
+              "weighted_MAE": 3.2243531917340187
+            },
+            "validation": {
+              "DBP_MAE": 5.845210849909493,
+              "SBP_MAE": 8.05112202259717,
+              "weighted_MAE": 7.168757553522099
+            }
+          },
+          "1": {
+            "train": {
+              "DBP_MAE": 3.1151329825596257,
+              "SBP_MAE": 3.2596276688970915,
+              "weighted_MAE": 3.201829794362105
+            },
+            "validation": {
+              "DBP_MAE": 5.827428517420648,
+              "SBP_MAE": 8.270282134166738,
+              "weighted_MAE": 7.293140687468302
+            }
+          },
+          "2": {
+            "train": {
+              "DBP_MAE": 3.1352728084964645,
+              "SBP_MAE": 3.2826607767389624,
+              "weighted_MAE": 3.2237055894419635
+            },
+            "validation": {
+              "DBP_MAE": 5.545345206287026,
+              "SBP_MAE": 8.094743149056619,
+              "weighted_MAE": 7.074983971948781
+            }
+          }
+        }
+      },
+      "main": {
+        "ensemble": {
+          "train": {
+            "DBP_MAE": 3.2855258146043727,
+            "SBP_MAE": 3.640650970501137,
+            "weighted_MAE": 3.4986009081424316
+          },
+          "validation": {
+            "DBP_MAE": 5.42744990606993,
+            "SBP_MAE": 7.776546355330046,
+            "weighted_MAE": 6.836907775625999
+          }
+        },
+        "per_seed": {
+          "0": {
+            "train": {
+              "DBP_MAE": 3.3078362217265598,
+              "SBP_MAE": 3.597679946962641,
+              "weighted_MAE": 3.4817424568682087
+            },
+            "validation": {
+              "DBP_MAE": 5.738706430677551,
+              "SBP_MAE": 7.991522003932553,
+              "weighted_MAE": 7.090395774630552
+            }
+          },
+          "1": {
+            "train": {
+              "DBP_MAE": 4.043723724165015,
+              "SBP_MAE": 5.072296461347717,
+              "weighted_MAE": 4.660867366474636
+            },
+            "validation": {
+              "DBP_MAE": 5.580374917931319,
+              "SBP_MAE": 8.133937804079846,
+              "weighted_MAE": 7.1125126496204345
+            }
+          },
+          "2": {
+            "train": {
+              "DBP_MAE": 3.1939287488631782,
+              "SBP_MAE": 3.4169417850220403,
+              "weighted_MAE": 3.3277365705584954
+            },
+            "validation": {
+              "DBP_MAE": 5.5601978143934385,
+              "SBP_MAE": 8.042484504741859,
+              "weighted_MAE": 7.04956982860249
+            }
+          }
+        }
+      },
+      "main_policy": "best_validation_selected",
+      "name": "Global tokens + CLS-only",
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    "N06-01": {
+      "architecture_id": "N06",
+      "condition_id": "temporal_patch_v1_cls_only_e32_lr0p002",
+      "epochs": {
+        "final": {
+          "0": 32,
+          "1": 32,
+          "2": 32
+        },
+        "main": {
+          "0": 8,
+          "1": 13,
+          "2": 14
+        }
+      },
+      "final": {
+        "ensemble": {
+          "train": {
+            "DBP_MAE": 2.8893652098393976,
+            "SBP_MAE": 3.0442267755118504,
+            "weighted_MAE": 2.9822821492428693
+          },
+          "validation": {
+            "DBP_MAE": 5.487353228293293,
+            "SBP_MAE": 8.272592755312415,
+            "weighted_MAE": 7.1584969445047655
+          }
+        },
+        "per_seed": {
+          "0": {
+            "train": {
+              "DBP_MAE": 3.0839439808334435,
+              "SBP_MAE": 3.3554482512711163,
+              "weighted_MAE": 3.246846543096047
+            },
+            "validation": {
+              "DBP_MAE": 5.633309796370195,
+              "SBP_MAE": 8.453893967096318,
+              "weighted_MAE": 7.325660298805868
+            }
+          },
+          "1": {
+            "train": {
+              "DBP_MAE": 2.975356840955618,
+              "SBP_MAE": 3.176843031993887,
+              "weighted_MAE": 3.0962485555785793
+            },
+            "validation": {
+              "DBP_MAE": 5.588005814104449,
+              "SBP_MAE": 8.434586635610675,
+              "weighted_MAE": 7.295954307008184
+            }
+          },
+          "2": {
+            "train": {
+              "DBP_MAE": 3.0846687996585067,
+              "SBP_MAE": 3.2527853665430904,
+              "weighted_MAE": 3.1855387397892567
+            },
+            "validation": {
+              "DBP_MAE": 5.729309024073142,
+              "SBP_MAE": 8.474418134320507,
+              "weighted_MAE": 7.376374490221561
+            }
+          }
+        }
+      },
+      "main": {
+        "ensemble": {
+          "train": {
+            "DBP_MAE": 3.9727796296388354,
+            "SBP_MAE": 4.963250362192509,
+            "weighted_MAE": 4.5670620691710395
+          },
+          "validation": {
+            "DBP_MAE": 5.305973611483913,
+            "SBP_MAE": 7.925205567923694,
+            "weighted_MAE": 6.877512785347781
+          }
+        },
+        "per_seed": {
+          "0": {
+            "train": {
+              "DBP_MAE": 4.939696259261495,
+              "SBP_MAE": 5.910823837828241,
+              "weighted_MAE": 5.522372806401542
+            },
+            "validation": {
+              "DBP_MAE": 5.6782646495334355,
+              "SBP_MAE": 8.003485347684576,
+              "weighted_MAE": 7.07339706842412
+            }
+          },
+          "1": {
+            "train": {
+              "DBP_MAE": 4.041565465663678,
+              "SBP_MAE": 5.136740734564007,
+              "weighted_MAE": 4.6986706270038745
+            },
+            "validation": {
+              "DBP_MAE": 5.582289153041102,
+              "SBP_MAE": 8.223775916336649,
+              "weighted_MAE": 7.1671812110184305
+            }
+          },
+          "2": {
+            "train": {
+              "DBP_MAE": 4.078996684669789,
+              "SBP_MAE": 4.734450817108154,
+              "weighted_MAE": 4.4722691641328085
+            },
+            "validation": {
+              "DBP_MAE": 5.398185392769661,
+              "SBP_MAE": 8.078465899051224,
+              "weighted_MAE": 7.006353696538599
+            }
+          }
+        }
+      },
+      "main_policy": "best_validation_selected",
+      "name": "Temporal tokens + CLS-only",
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    "N07-01": {
+      "architecture_id": "N07",
+      "condition_id": "average_waveform_e32_lr0p002",
+      "epochs": {
+        "final": {
+          "0": 32,
+          "1": 32,
+          "2": 32
+        },
+        "main": {
+          "0": 11,
+          "1": 21,
+          "2": 16
+        }
+      },
+      "final": {
+        "ensemble": {
+          "train": {
+            "DBP_MAE": 2.8636219641999814,
+            "SBP_MAE": 3.0335063240585285,
+            "weighted_MAE": 2.9655525801151095
+          },
+          "validation": {
+            "DBP_MAE": 5.378063484669611,
+            "SBP_MAE": 8.003330083183153,
+            "weighted_MAE": 6.953223443777736
+          }
+        },
+        "per_seed": {
+          "0": {
+            "train": {
+              "DBP_MAE": 3.0555872416628,
+              "SBP_MAE": 3.2112169766294363,
+              "weighted_MAE": 3.148965082642782
+            },
+            "validation": {
+              "DBP_MAE": 5.473283788775871,
+              "SBP_MAE": 8.02919101188196,
+              "weighted_MAE": 7.006828122639524
+            }
+          },
+          "1": {
+            "train": {
+              "DBP_MAE": 2.9499424333730455,
+              "SBP_MAE": 3.1849348874381893,
+              "weighted_MAE": 3.090937905812132
+            },
+            "validation": {
+              "DBP_MAE": 5.464483524554343,
+              "SBP_MAE": 8.122541606755547,
+              "weighted_MAE": 7.059318373875065
+            }
+          },
+          "2": {
+            "train": {
+              "DBP_MAE": 2.927861449468202,
+              "SBP_MAE": 3.241910457611084,
+              "weighted_MAE": 3.116290854353931
+            },
+            "validation": {
+              "DBP_MAE": 5.50761449929759,
+              "SBP_MAE": 8.304763309204777,
+              "weighted_MAE": 7.185903785241902
+            }
+          }
+        }
+      },
+      "main": {
+        "ensemble": {
+          "train": {
+            "DBP_MAE": 3.4515021277615565,
+            "SBP_MAE": 4.104233624965894,
+            "weighted_MAE": 3.843141026084159
+          },
+          "validation": {
+            "DBP_MAE": 5.306294119819086,
+            "SBP_MAE": 7.72664703102183,
+            "weighted_MAE": 6.758505866540732
+          }
+        },
+        "per_seed": {
+          "0": {
+            "train": {
+              "DBP_MAE": 4.308925722185419,
+              "SBP_MAE": 5.130004861736825,
+              "weighted_MAE": 4.801573205916263
+            },
+            "validation": {
+              "DBP_MAE": 5.519116301562905,
+              "SBP_MAE": 7.892240239770373,
+              "weighted_MAE": 6.942990664487385
+            }
+          },
+          "1": {
+            "train": {
+              "DBP_MAE": 3.2501775902279175,
+              "SBP_MAE": 3.8266074117376,
+              "weighted_MAE": 3.5960354831337273
+            },
+            "validation": {
+              "DBP_MAE": 5.398463417811947,
+              "SBP_MAE": 7.9658931711102055,
+              "weighted_MAE": 6.938921269790902
+            }
+          },
+          "2": {
+            "train": {
+              "DBP_MAE": 3.6455750847389683,
+              "SBP_MAE": 4.4240577655602555,
+              "weighted_MAE": 4.112664693231741
+            },
+            "validation": {
+              "DBP_MAE": 5.553424113363192,
+              "SBP_MAE": 7.9501043393467015,
+              "weighted_MAE": 6.991432248953298
+            }
+          }
+        }
+      },
+      "main_policy": "best_validation_selected",
+      "name": "A: averaged waveforms",
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    "N08-01": {
+      "architecture_id": "N08",
+      "condition_id": "mean_beat_embeddings_e32_lr0p002",
+      "epochs": {
+        "final": {
+          "0": 32,
+          "1": 32,
+          "2": 32
+        },
+        "main": {
+          "0": 11,
+          "1": 23,
+          "2": 9
+        }
+      },
+      "final": {
+        "ensemble": {
+          "train": {
+            "DBP_MAE": 2.875193273604024,
+            "SBP_MAE": 3.0151910052993194,
+            "weighted_MAE": 2.9591919126212014
+          },
+          "validation": {
+            "DBP_MAE": 5.4198534721388585,
+            "SBP_MAE": 8.130931039321933,
+            "weighted_MAE": 7.046500012448703
+          }
+        },
+        "per_seed": {
+          "0": {
+            "train": {
+              "DBP_MAE": 3.0559057649327905,
+              "SBP_MAE": 3.211098702572986,
+              "weighted_MAE": 3.149021527516908
+            },
+            "validation": {
+              "DBP_MAE": 5.443057360570075,
+              "SBP_MAE": 8.303286631462983,
+              "weighted_MAE": 7.1591949231058205
+            }
+          },
+          "1": {
+            "train": {
+              "DBP_MAE": 2.9158306174515363,
+              "SBP_MAE": 3.192652499478166,
+              "weighted_MAE": 3.0819237466675142
+            },
+            "validation": {
+              "DBP_MAE": 5.477085329551064,
+              "SBP_MAE": 8.155567495862423,
+              "weighted_MAE": 7.084174629337879
+            }
+          },
+          "2": {
+            "train": {
+              "DBP_MAE": 2.988534214746886,
+              "SBP_MAE": 3.138182929866222,
+              "weighted_MAE": 3.0783234438184874
+            },
+            "validation": {
+              "DBP_MAE": 5.658014518779944,
+              "SBP_MAE": 8.3934452625928,
+              "weighted_MAE": 7.299272965067658
+            }
+          }
+        }
+      },
+      "main": {
+        "ensemble": {
+          "train": {
+            "DBP_MAE": 3.7138259898233157,
+            "SBP_MAE": 4.447074961267127,
+            "weighted_MAE": 4.153775372689603
+          },
+          "validation": {
+            "DBP_MAE": 5.31643337439437,
+            "SBP_MAE": 7.711956853146493,
+            "weighted_MAE": 6.753747461645643
+          }
+        },
+        "per_seed": {
+          "0": {
+            "train": {
+              "DBP_MAE": 4.327030934022935,
+              "SBP_MAE": 5.266663008631922,
+              "weighted_MAE": 4.890810178788327
+            },
+            "validation": {
+              "DBP_MAE": 5.479412942960117,
+              "SBP_MAE": 7.893022674223336,
+              "weighted_MAE": 6.927578781718049
+            }
+          },
+          "1": {
+            "train": {
+              "DBP_MAE": 3.083057399612764,
+              "SBP_MAE": 3.538256953434391,
+              "weighted_MAE": 3.3561771319057403
+            },
+            "validation": {
+              "DBP_MAE": 5.407525557839409,
+              "SBP_MAE": 7.881700589511935,
+              "weighted_MAE": 6.892030576842924
+            }
+          },
+          "2": {
+            "train": {
+              "DBP_MAE": 4.438960404685847,
+              "SBP_MAE": 5.573011898862723,
+              "weighted_MAE": 5.119391301191973
+            },
+            "validation": {
+              "DBP_MAE": 5.525875592100028,
+              "SBP_MAE": 8.02195120121234,
+              "weighted_MAE": 7.023520957567415
+            }
+          }
+        }
+      },
+      "main_policy": "best_validation_selected",
+      "name": "B: mean beat embeddings",
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    "N09-01": {
+      "architecture_id": "N09",
+      "condition_id": "unordered_beat_attention_e32_lr0p002",
+      "epochs": {
+        "final": {
+          "0": 32,
+          "1": 32,
+          "2": 32
+        },
+        "main": {
+          "0": 9,
+          "1": 23,
+          "2": 15
+        }
+      },
+      "final": {
+        "ensemble": {
+          "train": {
+            "DBP_MAE": 2.8959940911217488,
+            "SBP_MAE": 3.0715739643595676,
+            "weighted_MAE": 3.00134201506444
+          },
+          "validation": {
+            "DBP_MAE": 5.4217386105223,
+            "SBP_MAE": 8.15806284179125,
+            "weighted_MAE": 7.0635331492836695
+          }
+        },
+        "per_seed": {
+          "0": {
+            "train": {
+              "DBP_MAE": 3.088984521054431,
+              "SBP_MAE": 3.209559880567519,
+              "weighted_MAE": 3.161329736762284
+            },
+            "validation": {
+              "DBP_MAE": 5.458955496055645,
+              "SBP_MAE": 8.174558302315559,
+              "weighted_MAE": 7.088317179811593
+            }
+          },
+          "1": {
+            "train": {
+              "DBP_MAE": 3.004366524311719,
+              "SBP_MAE": 3.212379489814379,
+              "weighted_MAE": 3.129174303613315
+            },
+            "validation": {
+              "DBP_MAE": 5.496700576655773,
+              "SBP_MAE": 8.223476104314814,
+              "weighted_MAE": 7.1327658932511975
+            }
+          },
+          "2": {
+            "train": {
+              "DBP_MAE": 2.981109346474073,
+              "SBP_MAE": 3.2910556345354784,
+              "weighted_MAE": 3.167077119310916
+            },
+            "validation": {
+              "DBP_MAE": 5.646320706572981,
+              "SBP_MAE": 8.465292862107082,
+              "weighted_MAE": 7.337703999893442
+            }
+          }
+        }
+      },
+      "main": {
+        "ensemble": {
+          "train": {
+            "DBP_MAE": 3.5778155827390536,
+            "SBP_MAE": 4.262779349999745,
+            "weighted_MAE": 3.9887938430954684
+          },
+          "validation": {
+            "DBP_MAE": 5.317847864842985,
+            "SBP_MAE": 7.87977906397473,
+            "weighted_MAE": 6.855006584322032
+          }
+        },
+        "per_seed": {
+          "0": {
+            "train": {
+              "DBP_MAE": 4.54989921585631,
+              "SBP_MAE": 5.729029550078166,
+              "weighted_MAE": 5.257377416389423
+            },
+            "validation": {
+              "DBP_MAE": 5.3673894471226475,
+              "SBP_MAE": 8.08267818893517,
+              "weighted_MAE": 6.99656269221016
+            }
+          },
+          "1": {
+            "train": {
+              "DBP_MAE": 3.1949097359378036,
+              "SBP_MAE": 3.4879881005260827,
+              "weighted_MAE": 3.3707567546907713
+            },
+            "validation": {
+              "DBP_MAE": 5.545705879590788,
+              "SBP_MAE": 8.062685181422786,
+              "weighted_MAE": 7.055893460689987
+            }
+          },
+          "2": {
+            "train": {
+              "DBP_MAE": 3.6886884112384437,
+              "SBP_MAE": 4.480324252534308,
+              "weighted_MAE": 4.163669916015962
+            },
+            "validation": {
+              "DBP_MAE": 5.453735425327364,
+              "SBP_MAE": 8.055520800595785,
+              "weighted_MAE": 7.014806650488417
+            }
+          }
+        }
+      },
+      "main_policy": "best_validation_selected",
+      "name": "C: unordered beat attention",
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    "N10-01": {
+      "architecture_id": "N10",
+      "condition_id": "timed_beat_attention_e32_lr0p002",
+      "epochs": {
+        "final": {
+          "0": 32,
+          "1": 32,
+          "2": 32
+        },
+        "main": {
+          "0": 11,
+          "1": 7,
+          "2": 15
+        }
+      },
+      "final": {
+        "ensemble": {
+          "train": {
+            "DBP_MAE": 2.897307426670424,
+            "SBP_MAE": 3.086991577078192,
+            "weighted_MAE": 3.011117916915085
+          },
+          "validation": {
+            "DBP_MAE": 5.377474684741614,
+            "SBP_MAE": 8.123669541782224,
+            "weighted_MAE": 7.02519159896598
+          }
+        },
+        "per_seed": {
+          "0": {
+            "train": {
+              "DBP_MAE": 3.030736011694808,
+              "SBP_MAE": 3.1832355978739195,
+              "weighted_MAE": 3.1222357634022746
+            },
+            "validation": {
+              "DBP_MAE": 5.407145078669595,
+              "SBP_MAE": 8.272105559459707,
+              "weighted_MAE": 7.126121367143662
+            }
+          },
+          "1": {
+            "train": {
+              "DBP_MAE": 3.0347626485877273,
+              "SBP_MAE": 3.2779144292378293,
+              "weighted_MAE": 3.1806537169777886
+            },
+            "validation": {
+              "DBP_MAE": 5.454282391795796,
+              "SBP_MAE": 8.2976621343286,
+              "weighted_MAE": 7.160310237315478
+            }
+          },
+          "2": {
+            "train": {
+              "DBP_MAE": 2.9672153931296332,
+              "SBP_MAE": 3.3034387451509084,
+              "weighted_MAE": 3.1689494043423982
+            },
+            "validation": {
+              "DBP_MAE": 5.595542027805392,
+              "SBP_MAE": 8.26070532614355,
+              "weighted_MAE": 7.194640006808287
+            }
+          }
+        }
+      },
+      "main": {
+        "ensemble": {
+          "train": {
+            "DBP_MAE": 3.9922028404573,
+            "SBP_MAE": 4.858750357373208,
+            "weighted_MAE": 4.512131350606845
+          },
+          "validation": {
+            "DBP_MAE": 5.385168010578192,
+            "SBP_MAE": 7.798645082758282,
+            "weighted_MAE": 6.8332542538862455
+          }
+        },
+        "per_seed": {
+          "0": {
+            "train": {
+              "DBP_MAE": 4.213366293775443,
+              "SBP_MAE": 5.243286148619257,
+              "weighted_MAE": 4.831318206681731
+            },
+            "validation": {
+              "DBP_MAE": 5.538284612624026,
+              "SBP_MAE": 7.924038418090146,
+              "weighted_MAE": 6.969736895903697
+            }
+          },
+          "1": {
+            "train": {
+              "DBP_MAE": 4.674831174355186,
+              "SBP_MAE": 5.819250098908145,
+              "weighted_MAE": 5.361482529086961
+            },
+            "validation": {
+              "DBP_MAE": 5.575879481615941,
+              "SBP_MAE": 8.043672614334696,
+              "weighted_MAE": 7.056555361247194
+            }
+          },
+          "2": {
+            "train": {
+              "DBP_MAE": 3.785406327379343,
+              "SBP_MAE": 4.64071910552557,
+              "weighted_MAE": 4.29859399426708
+            },
+            "validation": {
+              "DBP_MAE": 5.449472996411402,
+              "SBP_MAE": 8.072427486187845,
+              "weighted_MAE": 7.0232456902772675
+            }
+          }
+        }
+      },
+      "main_policy": "best_validation_selected",
+      "name": "D: timestamped beat attention",
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "classical": {
+    "C00": {
+      "ensemble": {
+        "train": {
+          "DBP_MAE": 7.2598411602209945,
+          "SBP_MAE": 11.877589779005525,
+          "weighted_MAE": 10.030490331491713
+        },
+        "validation": {
+          "DBP_MAE": 7.45303867403315,
+          "SBP_MAE": 12.986187845303867,
+          "weighted_MAE": 10.772928176795581
+        }
+      },
+      "features_dbp": 0,
+      "features_sbp": 0,
+      "name": "Training-target median reference",
+      "per_seed": {}
+    },
+    "C01": {
+      "ensemble": {
+        "train": {
+          "DBP_MAE": 4.906193863650453,
+          "SBP_MAE": 6.126275433750756,
+          "weighted_MAE": 5.638242805710635
+        },
+        "validation": {
+          "DBP_MAE": 6.353956403627056,
+          "SBP_MAE": 8.088504855002116,
+          "weighted_MAE": 7.394685474452092
+        }
+      },
+      "features_dbp": 9,
+      "features_sbp": 9,
+      "name": "Demographics",
+      "per_seed": {
+        "0": {
+          "train": {
+            "DBP_MAE": 4.91443554295946,
+            "SBP_MAE": 6.127293300792407,
+            "weighted_MAE": 5.6421501976592285
+          },
+          "validation": {
+            "DBP_MAE": 6.346610445361447,
+            "SBP_MAE": 8.089878690187808,
+            "weighted_MAE": 7.392571392257263
+          }
+        },
+        "1": {
+          "train": {
+            "DBP_MAE": 4.91041699348694,
+            "SBP_MAE": 6.135067438172425,
+            "weighted_MAE": 5.645207260298231
+          },
+          "validation": {
+            "DBP_MAE": 6.359323392942561,
+            "SBP_MAE": 8.074335145043582,
+            "weighted_MAE": 7.388330444203174
+          }
+        },
+        "2": {
+          "train": {
+            "DBP_MAE": 4.902554785981813,
+            "SBP_MAE": 6.126409412134799,
+            "weighted_MAE": 5.636867561673605
+          },
+          "validation": {
+            "DBP_MAE": 6.358488309474639,
+            "SBP_MAE": 8.119586881427843,
+            "weighted_MAE": 7.415147452646561
+          }
+        }
+      }
+    },
+    "C02": {
+      "ensemble": {
+        "train": {
+          "DBP_MAE": 3.985187863710588,
+          "SBP_MAE": 6.272923424328905,
+          "weighted_MAE": 5.357829200081579
+        },
+        "validation": {
+          "DBP_MAE": 6.225243022007722,
+          "SBP_MAE": 9.720842335630193,
+          "weighted_MAE": 8.322602610181205
+        }
+      },
+      "features_dbp": 153,
+      "features_sbp": 153,
+      "name": "Signals plus recording round",
+      "per_seed": {
+        "0": {
+          "train": {
+            "DBP_MAE": 3.997919918868199,
+            "SBP_MAE": 6.281880252662669,
+            "weighted_MAE": 5.368296119144881
+          },
+          "validation": {
+            "DBP_MAE": 6.242812397791352,
+            "SBP_MAE": 9.738822985583054,
+            "weighted_MAE": 8.340418750466373
+          }
+        },
+        "1": {
+          "train": {
+            "DBP_MAE": 3.9969758839106984,
+            "SBP_MAE": 6.287216098874864,
+            "weighted_MAE": 5.371120012889198
+          },
+          "validation": {
+            "DBP_MAE": 6.233951686598399,
+            "SBP_MAE": 9.688072046673845,
+            "weighted_MAE": 8.306423902643667
+          }
+        },
+        "2": {
+          "train": {
+            "DBP_MAE": 3.996683853114223,
+            "SBP_MAE": 6.28938076498404,
+            "weighted_MAE": 5.372302000236113
+          },
+          "validation": {
+            "DBP_MAE": 6.231207860740299,
+            "SBP_MAE": 9.772764827954758,
+            "weighted_MAE": 8.356142041068974
+          }
+        }
+      }
+    },
+    "C03": {
+      "ensemble": {
+        "train": {
+          "DBP_MAE": 3.458734490753968,
+          "SBP_MAE": 4.949635516353083,
+          "weighted_MAE": 4.353275106113437
+        },
+        "validation": {
+          "DBP_MAE": 5.487037506271741,
+          "SBP_MAE": 7.781848377137933,
+          "weighted_MAE": 6.863924028791456
+        }
+      },
+      "features_dbp": 125,
+      "features_sbp": 125,
+      "name": "Demographics + PPG",
+      "per_seed": {
+        "0": {
+          "train": {
+            "DBP_MAE": 3.451474206534624,
+            "SBP_MAE": 4.975823130868176,
+            "weighted_MAE": 4.366083561134754
+          },
+          "validation": {
+            "DBP_MAE": 5.488516414205575,
+            "SBP_MAE": 7.7750697004207385,
+            "weighted_MAE": 6.860448385934673
+          }
+        },
+        "1": {
+          "train": {
+            "DBP_MAE": 3.4678806081907907,
+            "SBP_MAE": 4.947574069305957,
+            "weighted_MAE": 4.355696684859891
+          },
+          "validation": {
+            "DBP_MAE": 5.494039164724278,
+            "SBP_MAE": 7.799696574829781,
+            "weighted_MAE": 6.8774336107875795
+          }
+        },
+        "2": {
+          "train": {
+            "DBP_MAE": 3.4922615104756884,
+            "SBP_MAE": 4.961478414007878,
+            "weighted_MAE": 4.373791652595003
+          },
+          "validation": {
+            "DBP_MAE": 5.508682319514102,
+            "SBP_MAE": 7.797641583941422,
+            "weighted_MAE": 6.882057878170494
+          }
+        }
+      }
+    },
+    "C04": {
+      "ensemble": {
+        "train": {
+          "DBP_MAE": 4.297903963804498,
+          "SBP_MAE": 5.497588679904524,
+          "weighted_MAE": 5.017714793464513
+        },
+        "validation": {
+          "DBP_MAE": 6.385043282978184,
+          "SBP_MAE": 7.76197410914952,
+          "weighted_MAE": 7.211201778680985
+        }
+      },
+      "features_dbp": 37,
+      "features_sbp": 37,
+      "name": "Demographics + ECG",
+      "per_seed": {
+        "0": {
+          "train": {
+            "DBP_MAE": 4.303477342839089,
+            "SBP_MAE": 5.529292373239535,
+            "weighted_MAE": 5.038966361079357
+          },
+          "validation": {
+            "DBP_MAE": 6.382873223735639,
+            "SBP_MAE": 7.721896249858173,
+            "weighted_MAE": 7.18628703940916
+          }
+        },
+        "1": {
+          "train": {
+            "DBP_MAE": 4.311694009034193,
+            "SBP_MAE": 5.489183014594016,
+            "weighted_MAE": 5.018187412370087
+          },
+          "validation": {
+            "DBP_MAE": 6.407950299841362,
+            "SBP_MAE": 7.818436259715029,
+            "weighted_MAE": 7.254241875765563
+          }
+        },
+        "2": {
+          "train": {
+            "DBP_MAE": 4.303988267470188,
+            "SBP_MAE": 5.498804544429762,
+            "weighted_MAE": 5.020878033645932
+          },
+          "validation": {
+            "DBP_MAE": 6.3788880562358985,
+            "SBP_MAE": 7.768200370545067,
+            "weighted_MAE": 7.2124754448214
+          }
+        }
+      }
+    },
+    "C05": {
+      "ensemble": {
+        "train": {
+          "DBP_MAE": 4.665732661186516,
+          "SBP_MAE": 5.851134883271786,
+          "weighted_MAE": 5.376973994437678
+        },
+        "validation": {
+          "DBP_MAE": 6.537955400160305,
+          "SBP_MAE": 8.094256930511431,
+          "weighted_MAE": 7.471736318370981
+        }
+      },
+      "features_dbp": 17,
+      "features_sbp": 17,
+      "name": "Demographics + accelerometry",
+      "per_seed": {
+        "0": {
+          "train": {
+            "DBP_MAE": 4.668825670167514,
+            "SBP_MAE": 5.860004473899007,
+            "weighted_MAE": 5.38353295240641
+          },
+          "validation": {
+            "DBP_MAE": 6.543693118205598,
+            "SBP_MAE": 8.10326061419267,
+            "weighted_MAE": 7.479433615797841
+          }
+        },
+        "1": {
+          "train": {
+            "DBP_MAE": 4.670453503753959,
+            "SBP_MAE": 5.859191101481342,
+            "weighted_MAE": 5.3836960623903884
+          },
+          "validation": {
+            "DBP_MAE": 6.546086967322945,
+            "SBP_MAE": 8.11918957360043,
+            "weighted_MAE": 7.4899485310894365
+          }
+        },
+        "2": {
+          "train": {
+            "DBP_MAE": 4.6769903232024355,
+            "SBP_MAE": 5.853153801784067,
+            "weighted_MAE": 5.382688410351415
+          },
+          "validation": {
+            "DBP_MAE": 6.5365700168759115,
+            "SBP_MAE": 8.080645903508987,
+            "weighted_MAE": 7.463015548855758
+          }
+        }
+      }
+    },
+    "C06": {
+      "ensemble": {
+        "train": {
+          "DBP_MAE": 3.4040570377055355,
+          "SBP_MAE": 4.807055983716137,
+          "weighted_MAE": 4.245856405311896
+        },
+        "validation": {
+          "DBP_MAE": 5.553227778938866,
+          "SBP_MAE": 7.540220112259176,
+          "weighted_MAE": 6.745423178931052
+        }
+      },
+      "features_dbp": 153,
+      "features_sbp": 153,
+      "name": "Demographics + PPG + ECG",
+      "per_seed": {
+        "0": {
+          "train": {
+            "DBP_MAE": 3.403333277783871,
+            "SBP_MAE": 4.813347354876553,
+            "weighted_MAE": 4.24934172403948
+          },
+          "validation": {
+            "DBP_MAE": 5.566906253005002,
+            "SBP_MAE": 7.630814988399158,
+            "weighted_MAE": 6.805251494241496
+          }
+        },
+        "1": {
+          "train": {
+            "DBP_MAE": 3.4274609211137825,
+            "SBP_MAE": 4.82307621312449,
+            "weighted_MAE": 4.264830096320207
+          },
+          "validation": {
+            "DBP_MAE": 5.582062014670607,
+            "SBP_MAE": 7.518471345072506,
+            "weighted_MAE": 6.743907612911746
+          }
+        },
+        "2": {
+          "train": {
+            "DBP_MAE": 3.415744770950193,
+            "SBP_MAE": 4.820045337639677,
+            "weighted_MAE": 4.258325110963883
+          },
+          "validation": {
+            "DBP_MAE": 5.546801516352308,
+            "SBP_MAE": 7.496490673272456,
+            "weighted_MAE": 6.7166150105043965
+          }
+        }
+      }
+    },
+    "C07": {
+      "ensemble": {
+        "train": {
+          "DBP_MAE": 3.3716143484288565,
+          "SBP_MAE": 4.746109111026063,
+          "weighted_MAE": 4.19631120598718
+        },
+        "validation": {
+          "DBP_MAE": 5.577117177283137,
+          "SBP_MAE": 7.649311233791004,
+          "weighted_MAE": 6.820433611187857
+        }
+      },
+      "features_dbp": 161,
+      "features_sbp": 161,
+      "name": "All original features",
+      "per_seed": {
+        "0": {
+          "train": {
+            "DBP_MAE": 3.3867304654127577,
+            "SBP_MAE": 4.75566447237581,
+            "weighted_MAE": 4.208090869590589
+          },
+          "validation": {
+            "DBP_MAE": 5.568892435762448,
+            "SBP_MAE": 7.643654005768036,
+            "weighted_MAE": 6.8137493777658005
+          }
+        },
+        "1": {
+          "train": {
+            "DBP_MAE": 3.376498311193063,
+            "SBP_MAE": 4.761800678013416,
+            "weighted_MAE": 4.207679731285275
+          },
+          "validation": {
+            "DBP_MAE": 5.60050215389215,
+            "SBP_MAE": 7.637206101292597,
+            "weighted_MAE": 6.822524522332419
+          }
+        },
+        "2": {
+          "train": {
+            "DBP_MAE": 3.3848190918903964,
+            "SBP_MAE": 4.759165768390448,
+            "weighted_MAE": 4.209427097790427
+          },
+          "validation": {
+            "DBP_MAE": 5.583865763890045,
+            "SBP_MAE": 7.693147630538467,
+            "weighted_MAE": 6.849434883879098
+          }
+        }
+      }
+    },
+    "C08": {
+      "ensemble": {
+        "train": {
+          "DBP_MAE": 3.3137657770089692,
+          "SBP_MAE": 4.650085911570211,
+          "weighted_MAE": 4.115557857745714
+        },
+        "validation": {
+          "DBP_MAE": 5.476017927807288,
+          "SBP_MAE": 7.511073614179253,
+          "weighted_MAE": 6.697051339630466
+        }
+      },
+      "features_dbp": 171,
+      "features_sbp": 171,
+      "name": "All original features + ECG shape",
+      "per_seed": {
+        "0": {
+          "train": {
+            "DBP_MAE": 3.316770616285894,
+            "SBP_MAE": 4.6523793053632065,
+            "weighted_MAE": 4.118135829732282
+          },
+          "validation": {
+            "DBP_MAE": 5.473749644082922,
+            "SBP_MAE": 7.506205938665408,
+            "weighted_MAE": 6.693223420832414
+          }
+        },
+        "1": {
+          "train": {
+            "DBP_MAE": 3.32095696393557,
+            "SBP_MAE": 4.66078422431031,
+            "weighted_MAE": 4.1248533201604145
+          },
+          "validation": {
+            "DBP_MAE": 5.508122707027892,
+            "SBP_MAE": 7.470626311499937,
+            "weighted_MAE": 6.68562486971112
+          }
+        },
+        "2": {
+          "train": {
+            "DBP_MAE": 3.339667597318512,
+            "SBP_MAE": 4.6780745545016265,
+            "weighted_MAE": 4.142711771628381
+          },
+          "validation": {
+            "DBP_MAE": 5.486066837630539,
+            "SBP_MAE": 7.583284665533487,
+            "weighted_MAE": 6.7443975343723075
+          }
+        }
+      }
+    },
+    "C09": {
+      "ensemble": {
+        "train": {
+          "DBP_MAE": 3.283596416001436,
+          "SBP_MAE": 4.633852109200306,
+          "weighted_MAE": 4.093749831920758
+        },
+        "validation": {
+          "DBP_MAE": 5.376700646215522,
+          "SBP_MAE": 7.33615571061028,
+          "weighted_MAE": 6.552373684852377
+        }
+      },
+      "features_dbp": 176,
+      "features_sbp": 175,
+      "name": "Updated full model, training-only adaptation",
+      "per_seed": {
+        "0": {
+          "train": {
+            "DBP_MAE": 3.357266135475717,
+            "SBP_MAE": 4.65479774220792,
+            "weighted_MAE": 4.135785099515039
+          },
+          "validation": {
+            "DBP_MAE": 5.3864212988391955,
+            "SBP_MAE": 7.338659700546738,
+            "weighted_MAE": 6.55776433986372
+          }
+        },
+        "1": {
+          "train": {
+            "DBP_MAE": 3.240075200626182,
+            "SBP_MAE": 4.641171144204692,
+            "weighted_MAE": 4.080732766773288
+          },
+          "validation": {
+            "DBP_MAE": 5.410706016201667,
+            "SBP_MAE": 7.372778314341346,
+            "weighted_MAE": 6.587949395085475
+          }
+        },
+        "2": {
+          "train": {
+            "DBP_MAE": 3.3108636238840248,
+            "SBP_MAE": 4.645465340399291,
+            "weighted_MAE": 4.111624653793184
+          },
+          "validation": {
+            "DBP_MAE": 5.372532561556168,
+            "SBP_MAE": 7.328416018077247,
+            "weighted_MAE": 6.5460626354688145
+          }
+        }
+      }
+    }
+  },
+  "execution_accounting": {
+    "completed_fits": 2,
+    "discarded_updates": 25,
+    "failed_attempts": 1,
+    "training_attempts": 3
+  },
+  "execution_amendment": {
+    "created_utc": "2026-10-22T14:35:28.140511+00:00",
+    "current_attempt": {
+      "expected_completed_fits": 2,
+      "expected_fit_starts": 2,
+      "new_training_seeds": [
+        43,
+        44
+      ]
+    },
+    "decode_retry_policy": {
+      "additional_exception_types": [
+        "zlib.error"
+      ],
+      "exact_message": "Expecting matrix here",
+      "exception_type": "TypeError",
+      "maximum_additional_reads": 2,
+      "no_record_skipping": true,
+      "same_file": true
+    },
+    "diagnostic_evidence": {
+      "fresh_single_batch26": {
+        "path": "/home/hshi/Documents/MyRepos/bp-monitor/results/track1/report_neural_v1/20261022_baseline_input_single/result.json",
+        "sha256": "a493986841838dbb38be7f176a7e50ff927635325a32ada7c1f3ee9800eb04a1"
+      },
+      "same_seed_workers4_first32": {
+        "path": "/home/hshi/Documents/MyRepos/bp-monitor/results/track1/report_neural_v1/20261022_baseline_input_workers4/result.json",
+        "sha256": "7441365e737bdece6be1fd671e8166cee15de18da94993386575f37ffbd7f804"
+      }
+    },
+    "export_order": "Complete both new seed fits before all clean checkpoint exports",
+    "preflight_stops": [
+      {
+        "attempt": "20261022_baseline_v3",
+        "fit_starts": 0,
+        "hash_diagnostic": {
+          "path": "/home/hshi/Documents/MyRepos/bp-monitor/results/track1/report_neural_v1/20261022_hash_diagnostic/result.json",
+          "sha256": "8969b0aa6e93d1a393957eb7d28db2c52f133602712d5ddb70bcea25afa4088d"
+        },
+        "optimizer_updates": 0,
+        "output_created": false,
+        "reason": "Raw training MAT identity mismatch before output creation",
+        "sources": {
+          "path": "/home/hshi/Documents/MyRepos/bp-monitor/results/track1/report_neural_v1/20261022_baseline_v3_preflight_sources/manifest.json",
+          "sha256": "efad974bf0b4851d22a5a7954fdc33af64ea63d0640a150c8780040e58c226ef"
+        }
+      }
+    ],
+    "previous_attempt": {
+      "batch_log": {
+        "path": "/home/hshi/Documents/MyRepos/bp-monitor/results/track1/report_neural_v1/20261022_baseline/seeds/seed43/batches.csv",
+        "sha256": "af5ca2836f9e5e0d2be27025d284289d5202c15e30f2d31b759a56eb04aa7f3e"
+      },
+      "completed_epochs": 0,
+      "completed_fits": 0,
+      "configuration": {
+        "path": "/home/hshi/Documents/MyRepos/bp-monitor/results/track1/report_neural_v1/20261022_baseline/configuration.json",
+        "sha256": "212723350ee0f763af6a6e59ff0c62733add41c30e6a059e304b514a9649b96e"
+      },
+      "failure": {
+        "path": "/home/hshi/Documents/MyRepos/bp-monitor/results/track1/report_neural_v1/20261022_baseline/failure.json",
+        "sha256": "b05a063e3c56ae358b08da7f25e256f267e38dfd7861a2d54320a679f5557f56"
+      },
+      "fit_starts": 1,
+      "optimizer_updates": 25,
+      "retained_checkpoints": 0,
+      "run": "/home/hshi/Documents/MyRepos/bp-monitor/results/track1/report_neural_v1/20261022_baseline",
+      "source_manifest": {
+        "path": "/home/hshi/Documents/MyRepos/bp-monitor/results/track1/report_neural_v1/20261022_baseline/failed_attempt_source_manifest.json",
+        "sha256": "14aad91892afdbdc40c1720238807088ee53eb453dc0824d4818ada711f3c097"
+      },
+      "training_seed": 43
+    },
+    "reason": "A MAT decode raised TypeError once; unchanged inputs subsequently decoded in fresh single-file and identical four-worker input checks; underlying cause is unconfirmed",
+    "schema_version": 1,
+    "scientific_recipe_unchanged": true,
+    "startup_failures": [
+      {
+        "completed_fits": 0,
+        "configuration": {
+          "path": "/home/hshi/Documents/MyRepos/bp-monitor/results/track1/report_neural_v1/20261022_baseline_v2/configuration.json",
+          "sha256": "5e3550e2bf27a6b337193b779f001d124d9d4b8517d99bfaebf04e8ccfab6f25"
+        },
+        "failure": {
+          "path": "/home/hshi/Documents/MyRepos/bp-monitor/results/track1/report_neural_v1/20261022_baseline_v2/failure.json",
+          "sha256": "824f4a22a5078e7027520eba1456ede17ea7c7fe265afb13f1108d02b746e8aa"
+        },
+        "fit_starts": 0,
+        "optimizer_updates": 0,
+        "reason": "zlib.error during reused seed42 clean export before any new fit",
+        "run": "/home/hshi/Documents/MyRepos/bp-monitor/results/track1/report_neural_v1/20261022_baseline_v2",
+        "source_manifest": {
+          "path": "/home/hshi/Documents/MyRepos/bp-monitor/results/track1/report_neural_v1/20261022_baseline_v2/failed_attempt_source_manifest.json",
+          "sha256": "55ceb775616abf74e71f1608051f988b493c8b63c8d052aea8550f7626554b5f"
+        }
+      }
+    ],
+    "study": "report_neural_baseline_v1",
+    "task_counts": {
+      "completed_fits": 2,
+      "discarded_updates": 25,
+      "failed_attempts": 1,
+      "training_attempts": 3
+    },
+    "task_counts_status": "planned_before_current_attempt",
+    "totals_after_completion": {
+      "aborted_fits": 1,
+      "aborted_optimizer_updates": 25,
+      "completed_fits": 2,
+      "fit_starts": 3
+    }
+  },
+  "hybrids": [
+    {
+      "alpha": 0.0,
+      "alpha_index": 0,
+      "train": {
+        "DBP_MAE": 3.283596416001436,
+        "SBP_MAE": 4.633852109200306,
+        "weighted_MAE": 4.093749831920758
+      },
+      "validation": {
+        "DBP_MAE": 5.376700646215522,
+        "SBP_MAE": 7.33615571061028,
+        "weighted_MAE": 6.552373684852377
+      }
+    },
+    {
+      "alpha": 0.1,
+      "alpha_index": 1,
+      "train": {
+        "DBP_MAE": 3.274570235937455,
+        "SBP_MAE": 4.543047503467775,
+        "weighted_MAE": 4.035656596455647
+      },
+      "validation": {
+        "DBP_MAE": 5.326196971086839,
+        "SBP_MAE": 7.303183736807256,
+        "weighted_MAE": 6.512389030519088
+      }
+    },
+    {
+      "alpha": 0.2,
+      "alpha_index": 2,
+      "train": {
+        "DBP_MAE": 3.2768227073506813,
+        "SBP_MAE": 4.4666212706665105,
+        "weighted_MAE": 3.990701845340179
+      },
+      "validation": {
+        "DBP_MAE": 5.285066196402629,
+        "SBP_MAE": 7.285897752951421,
+        "weighted_MAE": 6.485565130331905
+      }
+    },
+    {
+      "alpha": 0.3,
+      "alpha_index": 3,
+      "train": {
+        "DBP_MAE": 3.2919330186146105,
+        "SBP_MAE": 4.402533493052611,
+        "weighted_MAE": 3.9582933032774106
+      },
+      "validation": {
+        "DBP_MAE": 5.256572104743264,
+        "SBP_MAE": 7.280567533586157,
+        "weighted_MAE": 6.470969362049
+      }
+    },
+    {
+      "alpha": 0.4,
+      "alpha_index": 4,
+      "train": {
+        "DBP_MAE": 3.318131936683844,
+        "SBP_MAE": 4.350435911961898,
+        "weighted_MAE": 3.937514321850676
+      },
+      "validation": {
+        "DBP_MAE": 5.2380529855613585,
+        "SBP_MAE": 7.287172635872211,
+        "weighted_MAE": 6.4675247757478695
+      }
+    },
+    {
+      "alpha": 0.5,
+      "alpha_index": 5,
+      "train": {
+        "DBP_MAE": 3.3547018254939287,
+        "SBP_MAE": 4.314140016788997,
+        "weighted_MAE": 3.9303647402709694
+      },
+      "validation": {
+        "DBP_MAE": 5.226761442453027,
+        "SBP_MAE": 7.307058003300066,
+        "weighted_MAE": 6.47493937896125
+      }
+    },
+    {
+      "alpha": 0.6,
+      "alpha_index": 6,
+      "train": {
+        "DBP_MAE": 3.404465719399701,
+        "SBP_MAE": 4.297900018820779,
+        "weighted_MAE": 3.9405262990523475
+      },
+      "validation": {
+        "DBP_MAE": 5.222659737495715,
+        "SBP_MAE": 7.345501593588239,
+        "weighted_MAE": 6.496364851151229
+      }
+    },
+    {
+      "alpha": 0.7,
+      "alpha_index": 7,
+      "train": {
+        "DBP_MAE": 3.464712636960829,
+        "SBP_MAE": 4.300518845702513,
+        "weighted_MAE": 3.966196362205839
+      },
+      "validation": {
+        "DBP_MAE": 5.227972620504892,
+        "SBP_MAE": 7.4040211477189,
+        "weighted_MAE": 6.5336017368332975
+      }
+    },
+    {
+      "alpha": 0.8,
+      "alpha_index": 8,
+      "train": {
+        "DBP_MAE": 3.536300484387246,
+        "SBP_MAE": 4.325777677222129,
+        "weighted_MAE": 4.009986800088176
+      },
+      "validation": {
+        "DBP_MAE": 5.245978487332222,
+        "SBP_MAE": 7.482601733327988,
+        "weighted_MAE": 6.587952434929681
+      }
+    },
+    {
+      "alpha": 0.9,
+      "alpha_index": 9,
+      "train": {
+        "DBP_MAE": 3.6199885740008666,
+        "SBP_MAE": 4.373297156475253,
+        "weighted_MAE": 4.071973723485499
+      },
+      "validation": {
+        "DBP_MAE": 5.276311155353342,
+        "SBP_MAE": 7.5832253926191395,
+        "weighted_MAE": 6.66045969771282
+      }
+    },
+    {
+      "alpha": 1.0,
+      "alpha_index": 10,
+      "train": {
+        "DBP_MAE": 3.7138259898233157,
+        "SBP_MAE": 4.447074961267127,
+        "weighted_MAE": 4.153775372689603
+      },
+      "validation": {
+        "DBP_MAE": 5.31643337439437,
+        "SBP_MAE": 7.711956853146493,
+        "weighted_MAE": 6.753747461645643
+      }
+    }
+  ],
+  "phase": 3,
+  "schema_version": 1,
+  "selection": {
+    "alpha": 0.4,
+    "alpha_index": 4,
+    "best_by_architecture": {
+      "N01": "N01-01",
+      "N02": "N02-01",
+      "N03": "N03-02",
+      "N04": "N04-02",
+      "N05": "N05-01",
+      "N06": "N06-01",
+      "N07": "N07-01",
+      "N08": "N08-01",
+      "N09": "N09-01",
+      "N10": "N10-01"
+    },
+    "classical": "C09",
+    "dnn": "N08-01",
+    "tolerance": 1e-09
+  },
+  "source_artifacts": {
+    "complete": {
+      "path": "/home/hshi/Documents/MyRepos/bp-monitor/results/track1/report_comparison_v1/20261022_raw/complete.json",
+      "sha256": "159a9b50d47ea7a1994e19c9e8b7efeb2ad3f4715dab95930c328e5041aa4154"
+    },
+    "execution_amendment": {
+      "path": "/home/hshi/Documents/MyRepos/bp-monitor/results/track1/report_neural_v1/20261022_baseline_v4/execution_amendment.json",
+      "sha256": "b276cd2673e1499c39f97b7c43df578bf6142f8925a98b3a2390ad9fa085ed13"
+    },
+    "metrics": {
+      "path": "/home/hshi/Documents/MyRepos/bp-monitor/results/track1/report_comparison_v1/20261022_raw/metrics.json",
+      "sha256": "b3258db8c1ee794d44249be1235949b1850e411c4a805eb716e3d4674137c9ed"
+    },
+    "selection": {
+      "path": "/home/hshi/Documents/MyRepos/bp-monitor/results/track1/report_comparison_v1/20261022_raw/selection.json",
+      "sha256": "339526320d948e06acc25b0a493dbb789b04dad799a566df0c3503177e915323"
+    },
+    "verification": {
+      "path": "/home/hshi/Documents/MyRepos/bp-monitor/results/track1/report_comparison_v1/20261022_raw_verification/verification.json",
+      "sha256": "26c11ccb385299a4c0853dcf39f1c3be4fc16d6e10eaa84a033a2e119d9ea6e7"
+    }
+  },
+  "study": "report_comparison_v1",
+  "target_order": [
+    "SBP",
+    "DBP"
+  ]
+}

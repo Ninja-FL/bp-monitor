@@ -1,0 +1,85 @@
+{
+  "alpha_grid": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "baseline_ensemble_seeds": [
+    42,
+    43,
+    44
+  ],
+  "classical_candidates": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08",
+    "C09"
+  ],
+  "dnn_candidates": [
+    "N01-01",
+    "N02-01",
+    "N03-01",
+    "N03-02",
+    "N03-03",
+    "N03-04",
+    "N04-01",
+    "N04-02",
+    "N04-03",
+    "N04-04",
+    "N05-01",
+    "N06-01",
+    "N07-01",
+    "N08-01",
+    "N09-01",
+    "N10-01"
+  ],
+  "ensemble_arithmetic": "float64 equal average of three unrounded per-seed arrays",
+  "metric": "raw recording-weighted 0.6*SBP_MAE+0.4*DBP_MAE",
+  "new_model_fits": 2,
+  "new_training_seeds": [
+    43,
+    44
+  ],
+  "other_dnn_seeds": [
+    0,
+    1,
+    2
+  ],
+  "phase": 3,
+  "pins": {
+    "artifact_audit": {
+      "path": "dev_plans/report_comparison_v1/artifact_audit.json",
+      "sha256": "4d790dbabb4c97320442fc9a606fb62b951b418fc486cdc05760d8e863734f5d"
+    },
+    "inventory": {
+      "path": "dev_plans/report_comparison_v1/inventory.json",
+      "sha256": "57a6a6ef1731901d683549e65052e4584074f18dc538dd647a9008f68d4375f5"
+    },
+    "protocol": {
+      "path": "dev_plans/report_comparison_v1/01_protocol.md",
+      "sha256": "bbe5b41c0ef0ab719c741e066817f715b3f2175d338d14e51d3fc40fabe4a66c"
+    },
+    "split": {
+      "path": "reproducibility/track1/subject_holdout_80_20_seed42.json",
+      "sha256": "57a84f3927aee0e4c241b004d5d0c4a0204844b65714d0c1ee81b498560d267a"
+    }
+  },
+  "postprocessing": false,
+  "schema_version": 1,
+  "study": "report_comparison_v1",
+  "test_evaluation": false,
+  "tie_tolerance": 1e-09
+}

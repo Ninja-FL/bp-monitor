@@ -2,8 +2,8 @@
 
 These curated reports preserve completed experimental evidence in Git. Source
 run artifacts remain unchanged in the ignored `results/` and `reports/` trees.
-Each export's `manifest.json` records its origin, source hashes and exported-file
-checksums. Report wording and paths were made portable; copied tables and figures
+The original feature, classical and CNN–BiLSTM exports include a `manifest.json`
+with the source hashes and exported-file checksums. Report wording and paths were made portable; copied tables and figures
 retain their original bytes. Numerical validation scores are development-selection
 results, not independent test estimates or Kaggle scores.
 
@@ -14,6 +14,8 @@ results, not independent test estimates or Kaggle scores.
 | [CNN–BiLSTM validation](cnn_bilstm/20261006_114047_904409_holdout_seed42/report.md) | Same 720/180-subject split, 15 epochs, aggregate comparison and learning curves |
 | [PPG + demographics refit](feat2lab_lgbm/20261006_101137_376986/ppg_demo/final_fit/report.md) | Selected LightGBM refitted on all 900 subjects; submission metadata |
 | [PPG + ECG + PAT + demographics refit](feat2lab_lgbm/20261006_101137_376986/ppg_ecg_pat_demo/final_fit/report.md) | Selected LightGBM without motion, refitted on all 900 subjects; submission metadata |
+| [Record-independent validation](record_independent_20261031/validation_results.md) | Three-seed component ensembles and fixed 50/50 blend on 724 validation recordings, with paired subject-bootstrap intervals |
+| [Final 900-subject refit](final900_record_independent_20261031/report_update_notes.md) | Final model fits, inference setup and interpretation of the separate development results |
 
 Raw data, feature rows, per-record reference labels/predictions, submission CSVs,
 model binaries, detailed logs, annotated waveforms and prediction scatterplots

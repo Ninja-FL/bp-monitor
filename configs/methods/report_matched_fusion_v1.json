@@ -1,0 +1,43 @@
+{
+  "alpha_grid": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "candidate_ids": [
+    "N01-01",
+    "N02-02",
+    "N03-02",
+    "N04-02",
+    "N05-01",
+    "N06-01",
+    "N07-01",
+    "N08-01",
+    "N09-01",
+    "N10-01"
+  ],
+  "official_baseline_eligible": true,
+  "phase": 3,
+  "pins": {
+    "protocol": {
+      "path": "dev_plans/report_comparison_v1/07_matched_fusion_protocol.md",
+      "sha256": "859c5bee8a7d487088e7fc06a83ad214e35526054931cf3249b3ca290ece6778"
+    },
+    "split": {
+      "path": "reproducibility/track1/subject_holdout_80_20_seed42.json",
+      "sha256": "57a84f3927aee0e4c241b004d5d0c4a0204844b65714d0c1ee81b498560d267a"
+    }
+  },
+  "schema_version": 1,
+  "stage": "raw_comparison",
+  "study": "report_matched_fusion_v1",
+  "tie_tolerance": 1e-09
+}

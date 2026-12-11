@@ -1,0 +1,91 @@
+{
+  "exploratory_stretch_provenance": {
+    "1.3": "Fixed historical pipeline factor; exploratory in this study; not used to select a model or blend weight.",
+    "1.7": "Fixed factor with upstream public-leaderboard provenance; exploratory, not a new tuning result or competition-test estimate."
+  },
+  "fixed_selection": {
+    "alpha": 0.4,
+    "classical": "C09",
+    "dnn": "N08-01"
+  },
+  "input_run": "results/track1/report_comparison_v1/20261022_raw",
+  "phase": 4,
+  "pins": {
+    "historical_postprocessing_source": {
+      "path": "src/bp_monitor_hybrid/blending.py",
+      "sha256": "38ec745f31076ed3ee0133beb64f02514400bb1defdf875121f73ac8d79a7616"
+    },
+    "historical_stretch_provenance": {
+      "path": "configs/methods/att_fusion/updated_gbm_mean_beats_v1.yaml",
+      "sha256": "3c6e0e3f9a10bcaa13526b0c4fe2fa3721feed7ec4c84e76e6f2694711457f4d"
+    },
+    "inventory": {
+      "path": "dev_plans/report_comparison_v1/inventory.json",
+      "sha256": "57a6a6ef1731901d683549e65052e4584074f18dc538dd647a9008f68d4375f5"
+    },
+    "phase3_complete": {
+      "path": "results/track1/report_comparison_v1/20261022_raw/complete.json",
+      "sha256": "159a9b50d47ea7a1994e19c9e8b7efeb2ad3f4715dab95930c328e5041aa4154"
+    },
+    "phase3_metrics": {
+      "path": "results/track1/report_comparison_v1/20261022_raw/metrics.json",
+      "sha256": "b3258db8c1ee794d44249be1235949b1850e411c4a805eb716e3d4674137c9ed"
+    },
+    "phase3_predictions": {
+      "path": "results/track1/report_comparison_v1/20261022_raw/predictions.npz",
+      "sha256": "1130b1ad5a3400beceb72310754ff8c285121793d492049f1df5183d9a6a00ab"
+    },
+    "phase3_selection": {
+      "path": "results/track1/report_comparison_v1/20261022_raw/selection.json",
+      "sha256": "339526320d948e06acc25b0a493dbb789b04dad799a566df0c3503177e915323"
+    },
+    "phase3_source_manifest": {
+      "path": "results/track1/report_comparison_v1/20261022_raw/source_manifest.json",
+      "sha256": "45c780ed8a05c3ebef93a42c4ba84c620c7445eff7ecad4c0eaed922bafffe77"
+    },
+    "phase3_verification": {
+      "path": "results/track1/report_comparison_v1/20261022_raw_verification/verification.json",
+      "sha256": "26c11ccb385299a4c0853dcf39f1c3be4fc16d6e10eaa84a033a2e119d9ea6e7"
+    },
+    "protocol": {
+      "path": "dev_plans/report_comparison_v1/01_protocol.md",
+      "sha256": "bbe5b41c0ef0ab719c741e066817f715b3f2175d338d14e51d3fc40fabe4a66c"
+    },
+    "split": {
+      "path": "reproducibility/track1/subject_holdout_80_20_seed42.json",
+      "sha256": "57a84f3927aee0e4c241b004d5d0c4a0204844b65714d0c1ee81b498560d267a"
+    }
+  },
+  "postprocessing_definitions": {
+    "high_bp_stretch": "Where corrected prediction exceeds training target median m: m+k*(prediction-m); otherwise unchanged.",
+    "round_offset_apply": "Add fitted round offset, centered by the mean offset across the recipient subject's available rounds; unseen round offset is zero.",
+    "round_offset_fit": "For each training round and target, median of target minus that training subject's recording mean target.",
+    "score": "Retain original targets and all original recordings; no subject-target averaging for scoring.",
+    "subject_average": "Every recording receives the mean prediction across that recipient subject's available recordings.",
+    "target_median": "Median across development-training recordings, separately for SBP and DBP."
+  },
+  "schema_version": 1,
+  "settings": {
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 20261022,
+    "bootstrap_unit": "whole subject",
+    "interval_scope": "conditional pointwise development intervals; not selection-adjusted or training-uncertainty intervals",
+    "metric_weights": [
+      0.6,
+      0.4
+    ],
+    "percentile_method": "linear",
+    "percentiles": [
+      2.5,
+      97.5
+    ],
+    "resampled_subjects_per_draw": 180,
+    "selection_changed": false,
+    "stretch_factors": [
+      1.3,
+      1.7
+    ],
+    "subject_order": "sorted"
+  },
+  "study": "report_comparison_v1"
+}

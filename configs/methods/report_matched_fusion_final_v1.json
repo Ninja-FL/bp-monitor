@@ -1,0 +1,50 @@
+{
+  "exploratory_stretch_provenance": {
+    "1.3": "Fixed historical pipeline factor; exploratory in this study; not used to select a model or blend weight.",
+    "1.7": "Fixed factor with upstream public-leaderboard provenance; exploratory, not a new tuning result or competition-test estimate."
+  },
+  "phase": 4,
+  "pins": {
+    "protocol": {
+      "path": "dev_plans/report_comparison_v1/07_matched_fusion_protocol.md",
+      "sha256": "859c5bee8a7d487088e7fc06a83ad214e35526054931cf3249b3ca290ece6778"
+    },
+    "split": {
+      "path": "reproducibility/track1/subject_holdout_80_20_seed42.json",
+      "sha256": "57a84f3927aee0e4c241b004d5d0c4a0204844b65714d0c1ee81b498560d267a"
+    }
+  },
+  "postprocessing_definitions": {
+    "high_bp_stretch": "Where corrected prediction exceeds training target median m: m+k*(prediction-m); otherwise unchanged.",
+    "round_offset_apply": "Add fitted round offset, centered by the mean offset across the recipient subject's available rounds; unseen round offset is zero.",
+    "round_offset_fit": "For each training round and target, median of target minus that training subject's recording mean target.",
+    "score": "Retain original targets and all original recordings; no subject-target averaging for scoring.",
+    "subject_average": "Every recording receives the mean prediction across that recipient subject's available recordings.",
+    "target_median": "Median across development-training recordings, separately for SBP and DBP."
+  },
+  "schema_version": 1,
+  "settings": {
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 20261022,
+    "bootstrap_unit": "whole subject",
+    "interval_scope": "conditional pointwise development intervals; not selection-adjusted or training-uncertainty intervals",
+    "metric_weights": [
+      0.6,
+      0.4
+    ],
+    "percentile_method": "linear",
+    "percentiles": [
+      2.5,
+      97.5
+    ],
+    "resampled_subjects_per_draw": 180,
+    "selection_changed": false,
+    "stretch_factors": [
+      1.3,
+      1.7
+    ],
+    "subject_order": "sorted"
+  },
+  "stage": "final_analysis",
+  "study": "report_matched_fusion_v1"
+}

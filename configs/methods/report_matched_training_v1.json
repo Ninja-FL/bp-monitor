@@ -1,0 +1,83 @@
+{
+  "cache": "data/processed/track1/hybrid_upstream/f746ab28e8401e7d538bb82906e7c9b96823f74d1fba91f52c5233b0379d5d72",
+  "data_root": "/home/hshi/Documents/MyRepos/bp-monitor/data/bhi-2026-data-challenge-competition-track1",
+  "historical_predictions": "results/track1/report_comparison_v1/20261022_raw/predictions.npz",
+  "pins": {
+    "03_train_fusion": {
+      "path": "src/bp_monitor_hybrid/upstream/03_train_fusion.py",
+      "sha256": "b7e11acee70892c69431053484b0a3f56c1124775293d48fbd68d00bede0c7f9"
+    },
+    "cache_features": {
+      "path": "data/processed/track1/hybrid_upstream/f746ab28e8401e7d538bb82906e7c9b96823f74d1fba91f52c5233b0379d5d72/features.csv",
+      "sha256": "aaed5f58c43e1d674feaad2408ad5b71d375c546194d394c38ee514bf655b115"
+    },
+    "cache_manifest": {
+      "path": "data/processed/track1/hybrid_upstream/f746ab28e8401e7d538bb82906e7c9b96823f74d1fba91f52c5233b0379d5d72/manifest.json",
+      "sha256": "00a2305228d80694d6ed019be1c1f03059e5a66a19370db404178e66ae4f6675"
+    },
+    "cache_templates": {
+      "path": "data/processed/track1/hybrid_upstream/f746ab28e8401e7d538bb82906e7c9b96823f74d1fba91f52c5233b0379d5d72/templates.npz",
+      "sha256": "a04c3d0af87ffdfd6e97f7c568444f62d6ec940b97598bed35d4286e4d6d9693"
+    },
+    "data": {
+      "path": "src/bp_monitor_att_fusion/data.py",
+      "sha256": "b6f71941f65fb5e71b43e4dbb8e3fa7dc288b4d432c973a27f76632b52b00d24"
+    },
+    "engine": {
+      "path": "src/bp_monitor_att_fusion/engine.py",
+      "sha256": "5e846298f5582e0d68c9f60c7a387da4eaeb6c9162b52784e15e23dbf3d8cad2"
+    },
+    "exploration_engine": {
+      "path": "src/bp_monitor_att_fusion/exploration_engine.py",
+      "sha256": "ad0d54b188221471f030b4deddc73abfa7e5e9889c9073187d6deac4735a43be"
+    },
+    "historical_predictions": {
+      "path": "results/track1/report_comparison_v1/20261022_raw/predictions.npz",
+      "sha256": "1130b1ad5a3400beceb72310754ff8c285121793d492049f1df5183d9a6a00ab"
+    },
+    "m2_verification": {
+      "path": "results/track1/att_fusion/temporal_patch_v1/m2_20261015_prepared/verification.json",
+      "sha256": "e2e3f1dcb756e5165fcae00ac75a85e30834d78e0a38cf5e7c75f08ddb002950"
+    },
+    "matched_fusion": {
+      "path": "src/bp_monitor_report/matched_fusion.py",
+      "sha256": "4b81cb1fec439792fe78e0642564b73b6ecd9e88920103a54455b850b9bf8aa9"
+    },
+    "preprocessing": {
+      "path": "results/track1/att_fusion/temporal_patch_v1/m2_20261015_prepared/preprocessing.json",
+      "sha256": "beab0611e0fb21333981bbcddd45d59193aa4a63a6a51981d687c2b43d20e14a"
+    },
+    "protocol": {
+      "path": "dev_plans/report_comparison_v1/07_matched_fusion_protocol.md",
+      "sha256": "859c5bee8a7d487088e7fc06a83ad214e35526054931cf3249b3ca290ece6778"
+    },
+    "sampling": {
+      "path": "src/bp_monitor_att_fusion/sampling.py",
+      "sha256": "9d8d4206e6cb4ffb45c330ab19f96ae83b759375fcab38ec60469b3fa771fa98"
+    },
+    "split": {
+      "path": "reproducibility/track1/subject_holdout_80_20_seed42.json",
+      "sha256": "57a84f3927aee0e4c241b004d5d0c4a0204844b65714d0c1ee81b498560d267a"
+    }
+  },
+  "preprocessing": "results/track1/att_fusion/temporal_patch_v1/m2_20261015_prepared/preprocessing.json",
+  "schema_version": 1,
+  "stage": "training",
+  "study": "report_matched_fusion_v1",
+  "training": {
+    "batch_size": 64,
+    "checkpoint_selection": "best_validation_WMAE",
+    "epochs": 32,
+    "gradient_clip_norm": 1,
+    "inference_batch_size": 512,
+    "max_lr": 0.002,
+    "optimizer": "AdamW",
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "total_updates": 1472,
+    "weight_decay": 0.05
+  }
+}

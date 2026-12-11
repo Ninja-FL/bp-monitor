@@ -1,0 +1,179 @@
+{
+  "checks": {
+    "aggregate_is_exact_generated_summary_copy": true,
+    "aggregate_matches_source_metrics": true,
+    "fit_counts_agree": true,
+    "git_diff_check": "passed",
+    "local_markdown_links_checked": 35,
+    "phase1_documents_preserved": [
+      "dev_plans/report_comparison_v1/01_protocol.md",
+      "dev_plans/report_comparison_v1/02_inventory.md",
+      "dev_plans/report_comparison_v1/03_remaining_experiments.md",
+      "dev_plans/report_comparison_v1/README.md",
+      "dev_plans/report_comparison_v1/artifact_audit.json",
+      "dev_plans/report_comparison_v1/inventory.json"
+    ],
+    "protocol_inventory_audit_split_pins_unchanged": true,
+    "python_syntax_json_and_whitespace": "passed",
+    "scientific_artifact_checksums_rechecked": 158,
+    "training_sources_unchanged": true,
+    "verifier_source_unchanged": true
+  },
+  "completed_run": {
+    "path": "results/track1/report_classical_v1/20261022_development/complete.json",
+    "sha256": "271b439c5d3ddf2eb115a0f3f2f4f3bb2fe12d2188ff85a7f5244ab94fcb9752"
+  },
+  "completed_tasks": [
+    "P2.1",
+    "P2.2",
+    "P2.3",
+    "P2.4",
+    "P2.5",
+    "P2.6"
+  ],
+  "created_utc": "2026-10-22T13:13:17.626156+00:00",
+  "fit_counts": {
+    "age_full_models": 13,
+    "age_oof_models": 65,
+    "final_bp_models": 54,
+    "new_age_models": 78,
+    "new_bp_models": 64,
+    "new_models": 142,
+    "new_primary_jobs": 26,
+    "primary_configuration_seed_jobs": 27,
+    "reused_models": 2,
+    "reused_primary_jobs": 1,
+    "sbp_oof_models": 12,
+    "standard_bp_models": 48,
+    "total_model_records": 144
+  },
+  "independent_verification": {
+    "checks": {
+      "C07_original_seed0_replay": "passed",
+      "C09_training_metric_uses_full_fitted_inference_pipeline": "passed",
+      "artifact_checksums": 158,
+      "canonical_shared_values": "passed",
+      "diagnostic_arrays": 30,
+      "fit_event_ledger": "passed",
+      "fitting_matrix_and_target_hashes": 144,
+      "float64_equal_seed_ensembles": "passed",
+      "historical_preservation": {
+        "existing_files_checked": 602,
+        "expected_absent_files": 9,
+        "status": "passed"
+      },
+      "nested_subject_folds": "passed",
+      "no_selection": "passed",
+      "prediction_arrays": 74,
+      "raw_metric_sets_recomputed": 74,
+      "saved_models_replayed": 144,
+      "source_pins": "passed",
+      "training_only_fitting_populations": "passed"
+    },
+    "max_prediction_difference": 0.0,
+    "path": "results/track1/report_classical_v1/20261022_development_verification/verification.json",
+    "sha256": "455f5f3287ed5fba7b3492040ff048fc936399535d435df6d64b8c5900809943",
+    "status": "passed"
+  },
+  "notes": [
+    "Root README navigation intentionally extends the historical Phase 1 snapshot; frozen Phase 1 scientific inputs and documents are unchanged.",
+    "Generated reports and model/prediction artifacts remain local under existing Git exclusions.",
+    "Unit tests and independent verification perform no model fitting."
+  ],
+  "output_identities": [
+    {
+      "path": "src/bp_monitor_report/__init__.py",
+      "sha256": "a11c557577d97a3325c4c09d08ad9ef884ec714a26db696d8c631a23e8d1f0e3"
+    },
+    {
+      "path": "src/bp_monitor_report/classical_data.py",
+      "sha256": "ebada96b6baa030ae14310e393c1c35216c88063e0fcd1e53ea19efb90e29076"
+    },
+    {
+      "path": "src/bp_monitor_report/classical_reporting.py",
+      "sha256": "b4206e9d6f3c61d62b18143bd4d605d23201cb278fa827a3158967dc24d5a13b"
+    },
+    {
+      "path": "src/bp_monitor_report/classical_training.py",
+      "sha256": "38c2c00ee02baa2a1f2d8ccaf49425e0accb3af9944b0870b6fa6ce9b454b78b"
+    },
+    {
+      "path": "src/bp_monitor_report/classical_utils.py",
+      "sha256": "c333304fae80e6db0270703d0460d0eacdf1083f6723494a27d6360e51d1b5c3"
+    },
+    {
+      "path": "src/bp_monitor_report/classical_verify.py",
+      "sha256": "5c4c60b213e5e479dd3fa43bba059b81b0c4c1429b6e111c08664dd4ec63787f"
+    },
+    {
+      "path": "src/bp_monitor_report/tests/__init__.py",
+      "sha256": "2c617ee5480971b002a4f02c40182623651b54a7ef31858358c648a089252748"
+    },
+    {
+      "path": "src/bp_monitor_report/tests/test_classical_reporting.py",
+      "sha256": "68799e31aa72302153ff4322e84802ed3f4f1e86c905f119d5da9c6e949613af"
+    },
+    {
+      "path": "src/bp_monitor_report/tests/test_classical_training.py",
+      "sha256": "07537334857b1c63a1fe372a6e1a3fda5f795d21eb925817eae6fd5cee66be71"
+    },
+    {
+      "path": "src/bp_monitor_report/tests/test_classical_verify.py",
+      "sha256": "feff00d76701592fb12f1cbe81c1b3053fdeea7a4ef5f19b80d5b9fb41beb12a"
+    },
+    {
+      "path": "scripts/report_track1_report_classical.py",
+      "sha256": "b20eaba24d817feda75333135d44e2a2d021883e47ba694d6228f3cbcc9a8be6"
+    },
+    {
+      "path": "scripts/run_track1_report_classical.py",
+      "sha256": "1a4294ab4d5501c6a10c5f6fa29b7e67b42b8a62a2cda734cd1be86f0df974ee"
+    },
+    {
+      "path": "scripts/verify_track1_report_classical.py",
+      "sha256": "16a2e3271ea0af9bfd1276bb21e2c1878671a1dc621ea48d0aaa87ccca692bb5"
+    },
+    {
+      "path": "tests/test_report_classical_data.py",
+      "sha256": "8c7f7041d13480799cd4ce7a973482f04f15acdbe061eaf9994ba62e8b2c5438"
+    },
+    {
+      "path": "configs/methods/report_classical_v1.json",
+      "sha256": "3c21df5ddffa90f6bd9bc48f1da044a13b1d92b4017404f8a9d1e022f5822d27"
+    },
+    {
+      "path": "dev_plans/report_comparison_v1/04_phase2_results.md",
+      "sha256": "31f86320488eb9a5dbd5b23457e871a5aaf6d003fb4e5b8a84caacbdeac04d81"
+    },
+    {
+      "path": "dev_plans/report_comparison_v1/phase2_results.json",
+      "sha256": "3c39be148a80d2afd34550bd0450fb63a4ea40e63ec0d0eeaab4af8b092feaa0"
+    },
+    {
+      "path": "README.md",
+      "sha256": "194a82ca1c8fdeb533e57b86e588b5bcfb61aedea5da3dadd01f7aae9e8a6272"
+    }
+  ],
+  "phase": 2,
+  "phase3_started": false,
+  "phase4_started": false,
+  "schema_version": 1,
+  "selection_performed": false,
+  "self_hash_excluded": true,
+  "status": "passed",
+  "study": "report_comparison_v1",
+  "unit_tests": {
+    "errors": 0,
+    "failures": 0,
+    "new_model_fits": 0,
+    "skipped": 0,
+    "status": "passed",
+    "test_sources": {
+      "src/bp_monitor_report/tests/test_classical_reporting.py": "68799e31aa72302153ff4322e84802ed3f4f1e86c905f119d5da9c6e949613af",
+      "src/bp_monitor_report/tests/test_classical_training.py": "07537334857b1c63a1fe372a6e1a3fda5f795d21eb925817eae6fd5cee66be71",
+      "src/bp_monitor_report/tests/test_classical_verify.py": "feff00d76701592fb12f1cbe81c1b3053fdeea7a4ef5f19b80d5b9fb41beb12a",
+      "tests/test_report_classical_data.py": "8c7f7041d13480799cd4ce7a973482f04f15acdbe061eaf9994ba62e8b2c5438"
+    },
+    "tests_run": 31
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "study": "report_comparison_v1",
+  "phase": 1,
+  "status": "passed",
+  "client_date": "2026-10-22",
+  "timezone": "Europe/London",
+  "checks": {
+    "classical_row_ids": true,
+    "dnn_architecture_ids": true,
+    "sixteen_unique_conditions": true,
+    "candidate_pool_complete": true,
+    "all_conditions_eligible": true,
+    "fifteen_three_seed_conditions": true,
+    "cnn_seed_plan": true,
+    "other_seed_plans": true,
+    "no_phase1_model_or_blend_selection": true,
+    "eleven_alpha_candidates": true,
+    "nine_classical_contenders": true,
+    "metric_arithmetic": true,
+    "future_fit_counts": true,
+    "frozen_split_digest": true,
+    "split_counts": true,
+    "split_disjoint": true,
+    "upstream_split_identical": true,
+    "no_model_execution": true,
+    "audited_historical_files_unchanged": true,
+    "artifact_counts": true,
+    "markdown_links_resolve": true,
+    "markdown_whitespace_clean": true,
+    "all_dnn_table_scores_match_inventory": true,
+    "tracked_edits_scoped": true,
+    "git_diff_check": true,
+    "root_navigation_link": true
+  },
+  "check_count": 26,
+  "local_markdown_links_checked": 38,
+  "existing_artifact_files_rehashed": 602,
+  "expected_absent_files_confirmed": 9,
+  "artifact_failures": [],
+  "link_errors": [],
+  "whitespace_errors": [],
+  "phase1_model_fits": 0,
+  "phase1_model_forward_passes": 0,
+  "independent_reviews": [
+    {
+      "scope": "Protocol and remaining-experiment checklist",
+      "outcome": "Passed after clarifying float64 ensemble accumulation and fixed-checkpoint candidate eligibility"
+    },
+    {
+      "scope": "DNN inventory against source audit",
+      "outcome": "Passed: ten architecture mappings, sixteen candidates, scores, policies and references agree"
+    }
+  ],
+  "output_identities": [
+    {
+      "path": "dev_plans/report_comparison_v1/01_protocol.md",
+      "bytes": 15956,
+      "sha256": "bbe5b41c0ef0ab719c741e066817f715b3f2175d338d14e51d3fc40fabe4a66c"
+    },
+    {
+      "path": "dev_plans/report_comparison_v1/02_inventory.md",
+      "bytes": 12729,
+      "sha256": "f3409a55fc66feac986da87c307628befbd0237c4a0183a7f669281368e2040a"
+    },
+    {
+      "path": "dev_plans/report_comparison_v1/03_remaining_experiments.md",
+      "bytes": 8696,
+      "sha256": "86f5048ba5a50ae23e19a35c7312bc922fdbde1654402e7f4deda012740a709b"
+    },
+    {
+      "path": "dev_plans/report_comparison_v1/README.md",
+      "bytes": 2927,
+      "sha256": "9915bbe8073c8f927e8cca7a32ab5f5a4f67bccd999e032e66054861a728d533"
+    },
+    {
+      "path": "dev_plans/report_comparison_v1/artifact_audit.json",
+      "bytes": 301628,
+      "sha256": "4d790dbabb4c97320442fc9a606fb62b951b418fc486cdc05760d8e863734f5d"
+    },
+    {
+      "path": "dev_plans/report_comparison_v1/inventory.json",
+      "bytes": 294635,
+      "sha256": "57a6a6ef1731901d683549e65052e4584074f18dc538dd647a9008f68d4375f5"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2105,
+      "sha256": "9b17ed3f13a8b2ee699cd76f02ab49bb284f5aebd000e57cbfc3cf0ef64fd34d"
+    }
+  ],
+  "self_hash_excluded": true,
+  "limitations": [
+    "This verification checks metadata, arithmetic, file hashes and documentation links; it does not execute models or training tests.",
+    "The nine absent named files are recorded historical/seed gaps; other semantic gaps such as missing updated estimators are described in the inventory.",
+    "Pre-existing untracked BHI_KAGGLE_CONVERSATION_2026-10-05.md was outside the edit scope."
+  ]
+}
